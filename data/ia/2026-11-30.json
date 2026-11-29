@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.5-flash",
+ "generado": "2026-11-29T04:06:48.993Z",
+ "signos": {
+  "aries": {
+   "titular": "Ordena tu espacio y avanza",
+   "general": "Es un momento ideal para estructurar tu rutina diaria y poner al día los pendientes que habías descuidado. La Luna menguante te invita a depurar y simplificar tus tareas para ganar tranquilidad. Aprovecha el impulso de Júpiter para revitalizar tus proyectos personales.",
+   "amor": "Venus favorece la armonía en la pareja, abriendo espacio para reconciliaciones o planes compartidos. Si estás a solas, la calidez en el trato atraerá a la persona adecuada.",
+   "dinero": "Tu minuciosidad actual rinde frutos y destaca tu capacidad de organización en el trabajo. Es momento de entregar resultados limpios y bien terminados.",
+   "salud": "Procura mantener un ritmo constante sin exigirte más de la cuenta. Respeta tus pausas para alimentarte y descansar adecuadamente.",
+   "consejo": "Una conversación honesta despejará cualquier duda en tu entorno."
+  },
+  "tauro": {
+   "titular": "Dale espacio a tu creatividad",
+   "general": "La energía de hoy enciende tu lado más expresivo y apasionado. Disfruta de lo que te hace feliz y date permiso para dedicarle tiempo a tus hobbies. El cuarto menguante te sugiere soltar las exigencias superfluas para conectar con el disfrute genuino.",
+   "amor": "El afecto verdadero se demuestra con presencia y pequeños gestos cotidianos. Acompañar a quien quieres fortalecerá la confianza mutua.",
+   "dinero": "Apoyarte en tus talentos creativos puede abrirte caminos para generar nuevos recursos. Confía en las ideas que te entusiasman.",
+   "salud": "Cuentas con un excelente nivel de energía para realizar actividad física. Un paseo al aire libre renovará tu vitalidad.",
+   "consejo": "Sigue avanzando aunque no percibas resultados inmediatos."
+  },
+  "geminis": {
+   "titular": "Calma y refugio en el hogar",
+   "general": "La jornada te pide volver la mirada hacia tu ámbito privado y reorganizar tu espacio vital. Un rato de tranquilidad en casa te permitirás recuperar el centro y aclarar tus pensamientos. Usa el cuarto menguante para depurar ambientes y resolver asuntos pendientes.",
+   "amor": "Venus despierta la alegría y las ganas de compartir momentos divertidos con alguien especial. Un toque de ligereza renovará la química en el corazón.",
+   "dinero": "Se mueven cuestiones relacionadas con la vivienda o la gestión de bienes familiares. Toma decisiones ponderadas y sin prisas.",
+   "salud": "Evita sobrecargarte de compromisos y prioriza tus momentos de reposo. Escucha lo que tu cuerpo necesita para estar bien.",
+   "consejo": "Mantener la paz interior vale más que ganar cualquier discusión."
+  },
+  "cancer": {
+   "titular": "Claridad para comunicar tus ideas",
+   "general": "Tu mente se muestra ágil y lista para resolver trámites, estudiar o mantener diálogos pendientes. Es un gran día para organizar tus comunicaciones y aclarar malos entendidos. El cuarto menguante te ayuda a soltar pensamientos repetitivos que no aportan nada.",
+   "amor": "Disfrutar de la intimidad del hogar será más valioso que cualquier salida ostentosa. Un ambiente sereno afianzará el cariño.",
+   "dinero": "Las gestiones y negociaciones avanzan si hablas con precisión y transparencia. La influencia de Júpiter respalda una visión próspera a mediano plazo.",
+   "salud": "Te sientes con buen nivel energético y motivación. Procura balancear tu actividad con horas de sueño reparador.",
+   "consejo": "Confía en lo que sientes antes de buscar la aprobación ajena."
+  },
+  "leo": {
+   "titular": "Tu autoestima guía tus pasos",
+   "general": "La jornada pone el foco en la gestión de tus recursos y la valoración de tus propios talentos. Con Júpiter en tu signo, atraviesas un ciclo de gran optimismo y crecimiento personal. La fase menguante te invita a revisar tus gastos y desprenderte de consumos innecesarios.",
+   "amor": "Una comunicación empática y afectuosa será clave para conectar con quienes amas. Un mensaje sincero en el momento justo puede marcar la diferencia.",
+   "dinero": "Evita compras impulsivas y revisa con atención tus finanzas antes de realizar un movimiento. Es momento de cuidar la estabilidad conquistada.",
+   "salud": "Mantén un ritmo sostenido de trabajo y no olvides pausar para estirar las piernas. La moderación será tu mejor aliada.",
+   "consejo": "Define tus límites con firmeza pero sin perder la amabilidad."
+  },
+  "virgo": {
+   "titular": "Un impulso de renovación personal",
+   "general": "Con la Luna transitando por tu signo, tienes el impulso necesario para centrarte en tus propias necesidades. La fase menguante te facilita cerrar un ciclo personal y dejar ir antiguos hábitos que estancaban tu energía. Escucha lo que tu intuición te pide y actúa en consonancia.",
+   "amor": "Buscas coherencia y hechos concretos antes que palabras grandilocuentes. La estabilidad emocional se construye paso a paso.",
+   "dinero": "Tu determinación está en un punto alto para tomar la iniciativa en proyectos laborales. Tu proactividad dará buenos frutos.",
+   "salud": "Excelente momento para incorporar hábitos alimenticios más conscientes. Tu organismo responderá positivamente al cuidado personal.",
+   "consejo": "Cierra el día reconociendo al menos un logro alcanzado."
+  },
+  "libra": {
+   "titular": "Introspección y renovación interior",
+   "general": "Es un día ideal para desacelerar y regalarte espacios de silencio antes de que la Luna visite tu signo. El cuarto menguante favorece la liberación de cargas emocionales que ya no te corresponde llevar. Al mismo tiempo, Júpiter expande tus redes de colaboración y amistades.",
+   "amor": "Con Venus en tu signo, irradias una simpatía natural que atrae miradas de manera espontánea. Muéstrate tal cual eres, sin poses.",
+   "dinero": "Actúa con prudencia en los asuntos laborales y resguarda la información confidencial. Mantén tus decisiones al margen de rumores.",
+   "salud": "El cansancio acumulado pide que te tomes pausas prolongadas. Dedica unos minutos a estirarte o meditar.",
+   "consejo": "Agradece lo vivido para abrirle la puerta a lo nuevo."
+  },
+  "escorpio": {
+   "titular": "Alianzas que impulsan tus sueños",
+   "general": "El trabajo en equipo y la colaboración con amigos cobran un papel protagónico hoy. La fase menguante es perfecta para filtrar tus planes a futuro y quedarte con los más viables. El respaldo de Júpiter en tu zona profesional te augura progresos sólidos en tu carrera.",
+   "amor": "Quizá prefieras mantener tus emociones en la intimidad mientras procesas lo que sientes. Date tiempo para entender tu corazón.",
+   "dinero": "Participar en redes y contactos clave te ayudará a concretar metas laborales. Apóyate en las personas adecuadas para avanzar.",
+   "salud": "Cuentas con buen ánimo y vitalidad para encarar tus deberes. No descuides el descanso nocturno para mantenerte firme.",
+   "consejo": "Aprende a distinguir las verdaderas prioridades de lo secundario."
+  },
+  "sagitario": {
+   "titular": "Destaca con firmeza y visión",
+   "general": "El Sol en tu signo recarga tus energías, mientras la Luna en tu cima zodiacal te pide atender responsabilidades clave. La fase de cuarto menguante te ayuda a depurar proyectos profesionales para enfocar tu ambición en lo constructivo. Júpiter expande tus metas a largo plazo.",
+   "amor": "La complicidad con amigos puede transformarse en algo más profundo si hay apertura. Mantén los ojos abiertos a tu entorno.",
+   "dinero": "Tu determinación y esfuerzo en el trabajo se vuelven muy visibles ante superiores. Es un gran día para consolidar tus avances.",
+   "salud": "Necesitas desconectar de las pantallas por momentos y respirar aire fresco. Un paseo te devolverá la claridad.",
+   "consejo": "Mide el alcance de tus palabras antes de expresarte."
+  },
+  "capricornio": {
+   "titular": "Amplía tus horizontes y aprende",
+   "general": "La jornada te invita a buscar nuevas perspectivas e intercambiar conocimientos. La energía menguante favorece la revisión de creencias o planes de estudio para darles una forma más práctica. Abrirte a puntos de vista diferentes enriquecerá tu criterio.",
+   "amor": "Tu desempeño profesional y tu carisma atraen miradas de admiración sincera. Alguien valora mucho tu forma de actuar.",
+   "dinero": "Invertir tiempo en capacitarte o perfeccionar una técnica será de gran provecho para tu futuro profesional.",
+   "salud": "Es un momento favorable para iniciar disciplinas corporales o hábitos de vida más sanos. Tu cuerpo reaccionará con vigor.",
+   "consejo": "Cumple aquello que prometes para fortalecer tu credibilidad."
+  },
+  "acuario": {
+   "titular": "Transformación y acuerdos profundos",
+   "general": "La Luna te propone ir a lo profundo y soltar viejos apegos o temores para renovarte. El cuarto menguante es una oportunidad excelente para sanar y ordenar cuentas o asuntos compartidos. Júpiter en tu zona de asociaciones fortalece tus vínculos más cercanos.",
+   "amor": "Te inclinas por relaciones inspiradoras que enriquezcan tu mente y tu mundo interior. Busca intercambios de valor real.",
+   "dinero": "Buen momento para reestructurar compromisos financieros o recursos compartidos. Ordena tus papeles con calma.",
+   "salud": "Tu energía pide bajar la velocidad y buscar momentos de relajación. Descansa temprano para reparar tus fuerzas.",
+   "consejo": "Tómate un respiro reflexivo antes de reaccionar."
+  },
+  "piscis": {
+   "titular": "Equilibrio y escucha en tus relaciones",
+   "general": "Los vínculos interpersonales requieren tu atención y una comunicación paciente. La Luna menguante ayuda a resolver diferencias en la pareja o con socios mediante el diálogo reflexivo. Además, Júpiter impulsa mejoras en tus rutinas laborales y estilo de vida.",
+   "amor": "La búsqueda de intimidad auténtica fortalecerá tus lazos afectivos. Prefiere la honestidad antes que el disimulo.",
+   "dinero": "Negocia tus acuerdos con claridad y firmeza pero evitando posturas rígidas. La colaboración respetuosa dará los mejores frutos.",
+   "salud": "Buen día para comprometerte con tu bienestar físico a través de pequeñas acciones diarias. Tu energía irá en ascenso.",
+   "consejo": "Entiende que cada cierre es la puerta de entrada a algo mejor."
+  }
+ },
+ "frases": {
+  "1": "Redefine quién eres hoy liberando las expectativas ajenas que solías cargar.",
+  "2": "Organiza lo que tienes para darle un valor real a lo que verdaderamente sustenta tu vida.",
+  "3": "Aclara tus pensamientos antes de hablar y verás cómo tu entorno responde con comprensión.",
+  "4": "Haz de tu espacio personal un santuario de paz donde puedas recargar el espíritu.",
+  "5": "Dedica un tiempo del día a crear algo único guiado solo por la alegría de hacerlo.",
+  "6": "Simplifica tu lista de pendientes para avanzar con liviandad y sin agotamiento.",
+  "7": "Escucha a quien tienes enfrente sin juzgar y descubrirás una nueva forma de conectar.",
+  "8": "Acepta las transformaciones necesarias para liberar espacio y renovar tu fuerza interior.",
+  "9": "Abre tu mente a una perspectiva distinta que amplíe tu visión del mundo.",
+  "10": "Enfoca tus esfuerzos en metas duraderas y camina hacia ellas con firmeza.",
+  "11": "Nutre los proyectos colectivos compartiendo tu visión con quienes suman en tu vida.",
+  "12": "Regálate un momento de silencio para reconectar con tu tranquilidad interior."
+ }
+}
