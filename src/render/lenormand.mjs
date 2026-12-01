@@ -47,17 +47,14 @@ export const cartaDelDia = (fechaISO) => CARTAS[clave(`lenormand:${fechaISO}`) %
 export function paginaTarot(ctx) {
   const hoy = cartaDelDia(ctx.fechaISO);
   const contenido = `
-<section class="sky"><div class="wrap tarot-hero">
-  <div>
+<section class="sky mesa"><div class="wrap">
+  <div class="tarot-intro">
     <div class="eyebrow">Tarot Lenormand</div>
     <h1>Tirada de 3 cartas</h1>
     <p>El Lenormand es un mazo de 36 cartas con imágenes simples (un barco, una llave, un corazón) que se leen de corrido, como una frase. Es directo y fácil de interpretar.</p>
     ${PASOS}
   </div>
-</div></section>
-
-<div class="wrap">
-  <section class="section">
+  <div>
     <form class="tirada" id="tirada">
       <fieldset class="temas"><legend>Tu consulta es sobre</legend>
         ${Object.entries(TEMAS).map(([id, txt], i) => `<label><input type="radio" name="tema" value="${id}"${i === 0 ? ' checked' : ''}> ${txt}</label>`).join('')}
@@ -67,8 +64,11 @@ export function paginaTarot(ctx) {
     <div class="spread" id="spread" aria-live="polite">
       ${POSICIONES.map((p) => `<div class="slot"><div class="pos">${p}</div><div class="lflip"><div class="back" aria-hidden="true"><span class="glyph">${g('✦')}</span></div></div><div class="sig"></div></div>`).join('')}
     </div>
-    <div class="reading" id="reading" hidden></div>
-  </section>
+  </div>
+</div></section>
+
+<div class="wrap">
+  <div class="reading" id="reading" hidden></div>
 
   ${adSlot('tarot', 'ad-wide')}
 

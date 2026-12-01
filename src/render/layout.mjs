@@ -5,18 +5,18 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 // Variación de texto para que los símbolos del zodíaco no se dibujen como emoji en celulares.
 export const g = (s) => `${s}︎`;
 
-const FUENTES = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;500;600;700&display=swap';
+const FUENTES = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap';
 
-// Páginas de lectura y formularios van en la variante clara (Almanaque astral); el resto, en Medianoche dorada.
-const CLARAS = /^(index|compatibilidad|carta-natal|calendario-astral|privacidad)\.html$|^compatibilidad\//;
+// Estrella de cuatro puntas con rayos secundarios (marca).
+export const ESTRELLA = `<svg class="estrella" viewBox="0 0 64 64" aria-hidden="true"><g fill="#D4A24A"><path d="M32 0L36 28L64 32L36 36L32 64L28 36L0 32L28 28Z"/><path d="M32 14L33.6 30.4L50 32L33.6 33.6L32 50L30.4 33.6L14 32L30.4 30.4Z" transform="rotate(45 32 32)" opacity=".75"/></g><circle cx="32" cy="32" r="3.2" fill="#FFF8E6"/></svg>`;
 
 const NAV = [
-  ['index.html', 'Horóscopo de hoy', 'inicio'],
+  ['index.html', 'Horóscopo', 'inicio'],
   ['luna-hoy.html', 'Luna hoy', 'luna'],
+  ['calendario-astral.html', 'Calendario astral', 'calendario'],
   ['compatibilidad.html', 'Compatibilidad', 'compat'],
   ['carta-natal.html', 'Carta natal', 'natal'],
   ['tarot-lenormand.html', 'Tarot', 'tarot'],
-  ['calendario-astral.html', 'Calendario astral', 'calendario'],
 ];
 
 // Google Analytics: páginas vistas automáticas y un evento por cada clic en un link del sitio,
@@ -90,7 +90,7 @@ export function pagina(opts) {
 <meta property="og:image:alt" content="${esc(titulo.split(' | ')[0])}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#101D2C">
+<meta name="theme-color" content="#0F2E47">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FUENTES}">
@@ -99,16 +99,21 @@ ${datosEstructurados({ ruta, titulo, canonical, jsonld })}
 ${adsense}
 ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
 
-  const cuerpo = `<header class="top"><div class="wrap">
-  <a class="brand" href="${base}index.html"><b>${esc(CONFIG.nombre)}</b><span class="glyph" aria-hidden="true">${g('✦')}</span></a>
-  <nav class="nav" aria-label="Secciones">${NAV.map(([href, txt, id]) => `<a href="${base}${href}"${id === seccion ? ' aria-current="page"' : ''}>${txt}</a>`).join('')}</nav>
+  const cuerpo = `<div class="hoja">
+<header class="top"><div class="wrap">
+  <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span> Menú</button>
+  <nav class="nav" id="menu" aria-label="Secciones">${NAV.map(([href, txt, id]) => `<a href="${base}${href}"${id === seccion ? ' aria-current="page"' : ''}>${txt}</a>`).join('')}</nav>
 </div></header>
+<script>(function(){var b=document.querySelector('.menu-btn');b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a);document.body.classList.toggle('menu-abierto',a);});})();</script>
 <main>${contenido}</main>
 <footer class="foot"><div class="wrap">
+  <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
   <nav aria-label="Pie">${NAV.map(([href, txt]) => `<a href="${base}${href}">${txt}</a>`).join('')}<a href="${base}privacidad.html">Privacidad</a></nav>
   <p style="margin:0">${esc(CONFIG.nombre)} calcula cada día la posición real del Sol, la Luna y los planetas, y a partir de ese cielo escribe el horóscopo de cada signo. Contenido de entretenimiento.</p>
   <p style="margin:0" class="mono">Actualizado: ${esc(actualizado)} (hora de ${esc(CONFIG.pais)})</p>
-</div></footer>`;
+</div></footer>
+</div>`;
 
   if (fragmento) return `${meta}\n${cuerpo}\n`;
   return `<!doctype html>
@@ -118,7 +123,7 @@ ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${meta}
 </head>
-<body${CLARAS.test(ruta) ? ' class="claro"' : ''}>
+<body>
 ${cuerpo}
 <script type="module" src="${base}js/src/cliente/mi-signo.mjs"></script>
 </body>
