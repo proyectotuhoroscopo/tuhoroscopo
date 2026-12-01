@@ -106,7 +106,7 @@ ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
   <nav class="nav" id="menu" aria-label="Secciones">${NAV.map(([href, txt, id]) => `<a href="${base}${href}"${id === seccion ? ' aria-current="page"' : ''}>${txt}</a>`).join('')}</nav>
 </div></header>
 <script>(function(){var b=document.querySelector('.menu-btn');b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a);document.body.classList.toggle('menu-abierto',a);});})();</script>
-<main>${contenido}</main>
+<main>${ruta === 'index.html' ? '' : `<div class="volver-zona"><a class="btn btn-2 volver" href="${base}index.html"><span aria-hidden="true">‹</span> Volver al inicio</a></div>`}${contenido}</main>
 <footer class="foot"><div class="wrap">
   <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
   <nav aria-label="Pie">${NAV.map(([href, txt]) => `<a href="${base}${href}">${txt}</a>`).join('')}<a href="${base}privacidad.html">Privacidad</a></nav>

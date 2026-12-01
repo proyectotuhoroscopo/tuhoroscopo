@@ -1,7 +1,7 @@
 // Configuración del sitio. Para clonar a otro país o marca, se cambia acá.
 export default {
   nombre: 'Tu Horóscopo',
-  lema: 'Tu horóscopo de hoy, calculado con el cielo real',
+  lema: 'Tus estrellas, tu camino',
   url: 'https://tuhoroscopo.com.ar',
   zonaHoraria: 'America/Argentina/Buenos_Aires',
   idioma: 'es',

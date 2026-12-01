@@ -115,7 +115,6 @@ main { display: block; flex: 1 0 auto; }
   .nav { display: none; width: 100%; flex-direction: column; gap: 0; padding-bottom: 6px; }
   .menu-abierto .nav { display: flex; }
   .nav a { padding-block: 12px; border-top: 1px solid var(--line); }
-  .brand small { display: none; }
 }
 @media (max-width: 380px) { .brand .estrella { width: 36px; height: 36px; } }
 
@@ -510,3 +509,15 @@ a.lcard:hover { border-color: var(--copper-dark); }
 .mi-signo-btn { font: 600 .9rem var(--font-body); border: 1px dashed var(--accent); background: none; color: var(--accent); border-radius: var(--radius-pill); padding: 7px 13px; cursor: pointer; min-height: 36px; }
 .mi-signo-btn:disabled { border-style: solid; background: var(--accent-soft); cursor: default; }
 @media (max-width: 560px) { .mi-signo { grid-template-columns: 1fr; } }
+
+/* Botón "Volver al inicio" en las páginas internas */
+.volver-zona { max-width: 1280px; margin-inline: auto; padding-top: 16px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.volver-zona + .sky { margin-top: 16px; }
+@media (min-width: 900px) { .volver-zona { padding-top: 20px; padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)); } }
+.btn.volver { font-size: 1.05rem; min-height: 44px; padding: 8px 20px 8px 16px; }
+.btn.volver span { font-size: 1.3em; line-height: 1; margin-top: -2px; }
+/* En pantallas anchas, si la página es de columna angosta, el botón va en el margen izquierdo */
+@media (min-width: 1200px) {
+  main:has(> .volver-zona + .narrow) { position: relative; }
+  .volver-zona:has(+ .narrow) { position: absolute; z-index: 5; top: 26px; left: 0; max-width: none; padding-top: 0; }
+}
