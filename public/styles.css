@@ -126,7 +126,7 @@ td.num, .mono { font-family: var(--font-data); font-variant-numeric: tabular-num
 .stars { color: var(--accent); letter-spacing: 2px; font-size: 1.15rem; margin-top: 4px; }
 .stars .off { color: var(--field); }
 .areas { display: grid; gap: 22px; }
-.area h2 { font: 600 1.45rem/1.2 var(--font-display); margin: 0 0 6px; }
+.area h2 { font: 600 1.45rem/1.2 var(--font-display); color: var(--accent); margin: 0 0 6px; }
 .area p { margin: 0; max-width: 65ch; }
 .lucky { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); margin: 28px 0; }
 .lucky > div { padding: 14px 16px; border-right: 1px solid var(--line); }
