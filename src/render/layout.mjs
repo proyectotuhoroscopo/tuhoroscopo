@@ -5,7 +5,10 @@ export const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
 // Variación de texto para que los símbolos del zodíaco no se dibujen como emoji en celulares.
 export const g = (s) => `${s}︎`;
 
-const FUENTES = 'https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&display=swap';
+const FUENTES = 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@400;500;600;700&display=swap';
+
+// Páginas de lectura y formularios van en la variante clara (Almanaque astral); el resto, en Medianoche dorada.
+const CLARAS = /^(index|compatibilidad|carta-natal|calendario-astral|privacidad)\.html$|^compatibilidad\//;
 
 const NAV = [
   ['index.html', 'Horóscopo de hoy', 'inicio'],
@@ -87,6 +90,7 @@ export function pagina(opts) {
 <meta property="og:image:alt" content="${esc(titulo.split(' | ')[0])}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#101D2C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FUENTES}">
@@ -114,7 +118,7 @@ ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 ${meta}
 </head>
-<body>
+<body${CLARAS.test(ruta) ? ' class="claro"' : ''}>
 ${cuerpo}
 <script type="module" src="${base}js/src/cliente/mi-signo.mjs"></script>
 </body>

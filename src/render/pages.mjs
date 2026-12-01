@@ -279,12 +279,12 @@ export function paginaCalendario(ctx) {
 <div class="wrap narrow">
   <section class="section">
     <div class="eyebrow" style="color:var(--accent)">Próximos 12 meses</div>
-    <h1 style="font:600 clamp(2rem,5vw,2.8rem)/1.05 var(--font-display);margin:8px 0 10px">Calendario astral</h1>
+    <h1 style="font:600 clamp(2.3rem,4.8vw,3.2rem)/1.04 var(--font-display);margin:8px 0 10px">Calendario astral</h1>
     <p class="lead">Retrógrados, cambios de signo, lunas nuevas, lunas llenas y eclipses, calculados con efemérides reales. Horarios de ${esc(CONFIG.pais)}.</p>
   </section>
   ${[...meses].map(([mes, lista], i) => `
   <section class="section">
-    <h2 style="text-transform:capitalize">${mes}</h2>
+    <h2>${mes[0].toUpperCase() + mes.slice(1)}</h2>
     <div class="table-wrap"><table><tbody>
     ${lista.map((e) => `<tr><td class="num">${fmt(e.fecha, { weekday: 'short', day: 'numeric' })}</td><td class="num">${hora(e.fecha)}</td><td><span class="tag">${etiquetaEvento[e.tipo]}</span></td><td>${esc(textoEvento(e))}</td></tr>`).join('')}
     </tbody></table></div>
@@ -322,7 +322,7 @@ export function paginaCompatibilidadIndice(ctx) {
   const contenido = `
 <div class="wrap">
   <section class="section">
-    <h1 style="font:600 clamp(2rem,5vw,2.8rem)/1.05 var(--font-display);margin:0 0 10px">Compatibilidad de signos</h1>
+    <h1 style="font:600 clamp(2.3rem,4.8vw,3.2rem)/1.04 var(--font-display);margin:0 0 10px">Compatibilidad de signos</h1>
     <p class="lead">Elige los dos signos y descubre cómo se llevan en el amor, la amistad y el trabajo. En cada pareja puedes tocar cada área para leer el detalle.</p>
     ${selector('')}
   </section>
@@ -397,7 +397,7 @@ export function paginaPrivacidad(ctx) {
 <div class="wrap narrow">
   <section class="section prose">
     <div class="eyebrow" style="color:var(--accent)">Última actualización: 13 de noviembre de 2026</div>
-    <h1 style="font:400 clamp(1.76rem,4.4vw,2.46rem)/1.1 var(--font-display);margin:8px 0 18px">Política de privacidad</h1>
+    <h1 style="font:600 clamp(2.3rem,4.8vw,3.2rem)/1.04 var(--font-display);margin:8px 0 18px">Política de privacidad</h1>
     <p>${esc(CONFIG.nombre)} no pide registrarse ni crear una cuenta. Esta página explica qué datos se usan y para qué.</p>
 
     <h2>Tu carta natal queda en tu dispositivo</h2>

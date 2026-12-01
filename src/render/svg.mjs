@@ -42,17 +42,17 @@ export function ruedaZodiacal(posiciones, { asc = null, etiqueta = 'Rueda zodiac
     const [tx, ty] = punto(cx, cy, r1, p.lon);
     const [ux, uy] = punto(cx, cy, r1 - 9, p.lon);
     const [px, py] = punto(cx, cy, rp, p.lon);
-    const color = p.body === 'Sun' || p.body === 'Moon' ? 'var(--gold)' : 'currentColor';
+    const color = p.body === 'Sun' || p.body === 'Moon' ? 'var(--accent)' : 'currentColor';
     s += `<line x1="${f(tx)}" y1="${f(ty)}" x2="${f(ux)}" y2="${f(uy)}" stroke="${color}" stroke-width="2"/>`;
     s += `<text x="${f(px)}" y="${f(py)}" text-anchor="middle" dominant-baseline="central" font-size="${p.body === 'Sun' || p.body === 'Moon' ? 19 : 15}" class="glyph" fill="${color}"><title>${PLANETA_NOMBRE[p.body]} en ${SIGNOS[p.signo].nombre}${p.retro ? ' (retrógrado)' : ''}</title>${g(PLANETA_SIMBOLO[p.body])}</text>`;
   });
   if (asc !== null) {
     const [ax, ay] = punto(cx, cy, R + 2, asc); const [bx, by] = punto(cx, cy, r2 - 14, asc);
-    s += `<line x1="${f(ax)}" y1="${f(ay)}" x2="${f(bx)}" y2="${f(by)}" stroke="var(--gold)" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+    s += `<line x1="${f(ax)}" y1="${f(ay)}" x2="${f(bx)}" y2="${f(by)}" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 3"/>`;
     const [lx, ly] = punto(cx, cy, r2 - 4, asc - 8);
-    s += `<text x="${f(lx)}" y="${f(ly)}" text-anchor="middle" dominant-baseline="central" font-size="10" font-family="var(--font-data)" fill="var(--gold)">AC</text>`;
+    s += `<text x="${f(lx)}" y="${f(ly)}" text-anchor="middle" dominant-baseline="central" font-size="10" font-family="var(--font-data)" fill="var(--accent)">AC</text>`;
   }
-  s += `<circle cx="${cx}" cy="${cy}" r="3" fill="var(--gold)"/>`;
+  s += `<circle cx="${cx}" cy="${cy}" r="3" fill="var(--accent)"/>`;
   return s + '</svg>';
 }
 
@@ -66,9 +66,9 @@ export function dibujoLuna(luna, { size = 120, hemisferioSur = true, clase = '' 
   const sweep = k < 0.5 ? 0 : 1;
   const lit = `M${cx},${cy - r} A${r},${r} 0 0 1 ${cx},${cy + r} A${f(rx)},${r} 0 0 ${sweep} ${cx},${cy - r} Z`;
   return `<svg class="${clase}" width="${size}" height="${size}" viewBox="0 0 100 100" role="img" aria-label="${luna.fase.nombre}, ${Math.round(k * 100)}% iluminada">
-<defs><radialGradient id="lg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#fbf3dc"/><stop offset="1" stop-color="#d9c99f"/></radialGradient></defs>
-<circle cx="${cx}" cy="${cy}" r="${r}" fill="#2a2e52"/>
+<defs><radialGradient id="lg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#F5EFE4"/><stop offset="1" stop-color="#D9C8A6"/></radialGradient></defs>
+<circle cx="${cx}" cy="${cy}" r="${r}" fill="#203247"/>
 <g transform="${derecha ? '' : `translate(100,0) scale(-1,1)`}"><path d="${lit}" fill="url(#lg)"/></g>
-<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#fbf3dc" stroke-opacity=".25"/>
+<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#F5EFE4" stroke-opacity=".25"/>
 </svg>`;
 }
