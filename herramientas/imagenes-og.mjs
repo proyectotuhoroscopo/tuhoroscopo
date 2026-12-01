@@ -14,7 +14,7 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'og-'));
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 
 // Paleta del manual de identidad (Medianoche dorada).
-const C = { noche: '#101D2C', profundo: '#203247', marfil: '#F5EFE4', dorado: '#C9A66B', gris: '#A9BACB', linea: '#43566A' };
+const C = { noche: '#0F2E47', profundo: '#123B5A', marfil: '#FFF8E6', dorado: '#D4A24A', gris: '#C3CED8', linea: '#36618A' };
 const ELEMENTO = { fuego: '#D68B73', tierra: '#A6B77B', aire: '#A7BFD4', agua: '#76B5B4' };
 const VS = '︎';
 const orden = Object.keys(SIGNOS);

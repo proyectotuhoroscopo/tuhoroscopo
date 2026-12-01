@@ -1,10 +1,21 @@
 // Contenido de cada página del sitio.
+import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import CONFIG from '../../config.mjs';
 import { SIGNOS_ORDEN } from '../astro.mjs';
 import { SIGNOS, PLANETA_NOMBRE, PLANETA_SIMBOLO, ELEMENTO, CASA_TEMA } from '../data/signos.mjs';
 import { compatibilidad, resumen } from '../textgen.mjs';
 import { pagina, adSlot, esc, g } from './layout.mjs';
-import { ruedaZodiacal, dibujoLuna } from './svg.mjs';
+import { ruedaAstral, dibujoLuna } from './svg.mjs';
+
+// Ilustraciones decorativas: si hay una versión pintada (.webp, .jpg o .png) se usa esa; si no, el SVG.
+const CARPETA_ILU = fileURLToPath(new URL('../../public/img/ilustraciones/', import.meta.url));
+const ilustracion = (nombre, base = '') => {
+  const ext = ['webp', 'jpg', 'png'].find((e) => fs.existsSync(`${CARPETA_ILU}${nombre}.${e}`)) || 'svg';
+  return `${base}img/ilustraciones/${nombre}.${ext}`;
+};
+// Medallón de signo: disco azul, doble aro dorado y el glifo.
+export const medallon = (id, clase = '') => `<span class="disco ${clase}" aria-hidden="true"><span class="glyph">${g(SIGNOS[id].simbolo)}</span></span>`;
 
 const tz = CONFIG.zonaHoraria;
 export const fmt = (d, o) => new Intl.DateTimeFormat('es-AR', { timeZone: tz, ...o }).format(d);
@@ -57,19 +68,57 @@ export function portada(ctx, opts = {}) {
 
   const proximos = listaEventos(ctx, ctx.ahora, new Date(ctx.ahora.getTime() + 60 * 864e5)).slice(0, 6);
 
+  const P = Object.fromEntries(cielo.posiciones.map((p) => [p.body, p]));
+  const DESTACADAS = [
+    ['luna-hoy.html', 'luna', 'Luna hoy', 'Fase, signo e iluminación actual.'],
+    ['calendario-astral.html', 'calendario', 'Calendario astral', 'Próximos eventos, retrógrados y eclipses.'],
+    ['compatibilidad.html', 'compatibilidad', 'Compatibilidad', 'Cómo se llevan dos signos.'],
+    ['carta-natal.html', 'carta-natal', 'Carta natal', 'Tu mapa astral personalizado.'],
+    ['tarot-lenormand.html', 'tarot', 'Tarot Lenormand', 'Tira tus cartas y recibe tu mensaje.'],
+  ];
+  const astro = (icono, arriba, abajo) => `<li class="astro"><span class="astro-med" aria-hidden="true">${icono}</span><span><small>${arriba}</small><b>${abajo}</b></span></li>`;
+  const disco = (simbolo) => `<span class="astro-glifo glyph">${g(simbolo)}</span>`;
+
   const contenido = `
-<section class="sky"><div class="wrap">
-  <div>
-    <div class="eyebrow">${esc(ctx.fechaLarga)}</div>
-    <h1>Horóscopo de hoy</h1>
-    <p>La Luna está en <strong>${N(L.signo)}</strong>, ${L.fase.nombre.toLowerCase()} y ${Math.round(L.iluminacion * 100)}% iluminada${cambioHoy ? `. A las ${hora(L.cambioSigno)} pasa a <strong>${N(L.proximoSigno)}</strong>` : ''}.</p>
-    <p>El Sol recorre <strong>${N(sol.signo)}</strong>. ${retros.length ? `Hay ${retros.length} planetas retrógrados: ${retros.map((p) => PLANETA_NOMBRE[p.body]).join(', ')}.` : 'No hay planetas retrógrados.'}</p>
-    <ul class="sky-facts">${cielo.posiciones.map((p) => `<li><span class="glyph">${g(PLANETA_SIMBOLO[p.body])}</span> ${PLANETA_NOMBRE[p.body]} en ${N(p.signo)}${p.retro ? ' <span class="r">℞</span>' : ''}</li>`).join('')}</ul>
+<section class="hero">
+  <img class="hero-sol" src="${ilustracion('sol')}" alt="" width="600" height="600" aria-hidden="true">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <div class="eyebrow">${esc(ctx.fechaLarga)}</div>
+      <h1>Tu horóscopo de hoy</h1>
+      <p class="sub">Las predicciones para los 12 signos, con la energía real de la Luna, el Sol y los planetas.</p>
+      <div class="ctas"><a class="btn" href="#signos">Elige tu signo <span aria-hidden="true">›</span></a><a class="btn btn-2" href="#cielo">Ver el cielo de hoy</a></div>
+    </div>
+    <div class="hero-rueda">${ruedaAstral(cielo.posiciones)}</div>
   </div>
-  <div class="wheel-box">${ruedaZodiacal(cielo.posiciones)}</div>
+  <div class="hero-nubes" aria-hidden="true"></div>
+</section>
+
+<section class="signos-sec" id="signos" aria-labelledby="t-signos"><div class="wrap">
+  <div class="divisor" aria-hidden="true"><span>${g('✦')}</span></div>
+  <h2 class="sr-only" id="t-signos">Elige tu signo</h2>
+  <ul class="medallones">${SIGNOS_ORDEN.map((id) => `<li><a class="medallon" data-signo="${id}" href="horoscopo/${id}.html">${medallon(id)}<span class="n">${N(id)}</span></a></li>`).join('')}</ul>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="destacadas-sec" aria-label="Secciones destacadas"><div class="wrap">
+  <ul class="destacadas">${DESTACADAS.map(([href, ilu, t, d]) => `<li><a class="dest" href="${href}"><img src="${ilustracion(ilu)}" alt="" width="800" height="480" loading="lazy" decoding="async"><span class="dest-txt"><b>${t}</b><span>${d}</span></span><span class="flecha" aria-hidden="true">›</span></a></li>`).join('')}</ul>
+</div></section>
+
+<section class="section cielo-sec" id="cielo"><div class="wrap">
+  <h2 class="titulo-orn"><span>El cielo de hoy</span></h2>
+  <div class="cielo-banda">
+    <ul class="astros">
+      ${astro(dibujoLuna(L, { size: 44, hemisferioSur: true }), 'Luna en', N(L.signo))}
+      ${astro(disco('☉'), 'Sol en', N(sol.signo))}
+      ${astro(disco('☿'), `Mercurio en ${N(P.Mercury.signo)}`, P.Mercury.retro ? 'retrógrado' : 'directo')}
+      ${astro(disco('♀'), 'Venus en', N(P.Venus.signo))}
+    </ul>
+    <a class="btn" href="#transitos">Ver análisis completo <span aria-hidden="true">›</span></a>
+  </div>
+  <p class="cielo-nota">La Luna está ${L.fase.nombre.toLowerCase()} y ${Math.round(L.iluminacion * 100)}% iluminada${cambioHoy ? `; a las ${hora(L.cambioSigno)} pasa a <strong>${N(L.proximoSigno)}</strong>` : ''}. ${retros.length ? `Hay ${retros.length} planetas retrógrados: ${retros.map((p) => PLANETA_NOMBRE[p.body]).join(', ')}.` : 'No hay planetas retrógrados.'}</p>
+</div></section>
+
+<section class="section" id="horoscopos"><div class="wrap">
   <h2>Los 12 signos hoy</h2>
   <p class="lead">Elige tu signo y lee cómo te afecta el cielo de hoy en el amor, el dinero y la salud.</p>
   <div id="mi-signo" class="mi-signo" data-luna="${L.signo}" hidden></div>
@@ -77,21 +126,14 @@ export function portada(ctx, opts = {}) {
   ${SIGNOS_ORDEN.map((id) => {
     const s = SIGNOS[id]; const h = horoscopos[id];
     return `<a class="sign-card ${s.elemento}" data-signo="${id}" href="horoscopo/${id}.html">
-      <span class="g glyph" aria-hidden="true">${g(s.simbolo)}</span><h3>${s.nombre}</h3><span class="d">${rangoSigno(ctx, id)}</span>
+      ${medallon(id, 'g')}<h3>${s.nombre}</h3><span class="d">${rangoSigno(ctx, id)}</span>
       <p class="t">${esc(h.titular)}</p><p class="s">${esc(resumen(h))}</p></a>`;
   }).join('')}
   </div>
   ${adSlot('portada', 'ad-wide')}
 </div></section>
 
-<section class="section"><div class="wrap">
-  <div class="promos">
-    <a class="promo" href="carta-natal.html"><span class="eyebrow">Nuevo · Carta natal</span><h3>Tu frase personal de cada día</h3><p>Ingresa tu fecha, hora y lugar de nacimiento: calculamos tu Sol, tu Luna y tu Ascendente, y cada día te damos una frase según tu carta.</p><span class="go">Calcular mi carta ›</span></a>
-    <a class="promo" href="tarot-lenormand.html"><span class="eyebrow">Nuevo · Tarot Lenormand</span><h3>Tira 3 cartas</h3><p>Una tirada rápida con interpretación simple para el amor, el trabajo o en general. Hoy la carta del día es ${esc(ctx.cartaDelDia.nombre)}.</p><span class="go">Tirar las cartas ›</span></a>
-  </div>
-</div></section>
-
-<section class="section"><div class="wrap">
+<section class="section" id="transitos"><div class="wrap">
   <h2>Tránsitos de hoy</h2>
   <p class="lead">Posición de cada planeta en el zodíaco tropical, calculada para el mediodía de hoy.</p>
   <div class="table-wrap"><table>
@@ -130,7 +172,7 @@ export function paginaSigno(ctx, id, { manana = false } = {}) {
 <div class="wrap narrow">
   <section class="sign-hero">
     <div class="crumbs"><a href="../index.html">Horóscopo</a> › ${s.nombre} › ${manana ? 'Mañana' : 'Hoy'}</div>
-    <div class="head"><span class="big glyph ${s.elemento}" style="color:var(--${s.elemento})" aria-hidden="true">${g(s.simbolo)}</span>
+    <div class="head">${medallon(id, 'grande')}
       <div><h1>Horóscopo de ${s.nombre} ${cuando}</h1><p class="date">${esc(fechaTxt)} · ${rangoSigno(ctx, id)}</p></div></div>
     <nav class="chips" aria-label="Día" style="margin-top:18px">
       <a href="${id}.html"${manana ? '' : ' aria-current="page" style="border-color:var(--accent);color:var(--accent)"'}>Hoy</a>
@@ -193,7 +235,7 @@ export function paginaSigno(ctx, id, { manana = false } = {}) {
 
   <section class="section">
     <h2>Otros signos</h2>
-    <div class="signs-strip">${SIGNOS_ORDEN.map((o) => `<a href="${o}${manana ? '-manana' : ''}.html"${o === id ? ' aria-current="page"' : ''}><span class="glyph">${g(SIGNOS[o].simbolo)}</span>${N(o)}</a>`).join('')}</div>
+    <ul class="medallones chicos">${SIGNOS_ORDEN.map((o) => `<li><a class="medallon" href="${o}${manana ? '-manana' : ''}.html"${o === id ? ' aria-current="page"' : ''}>${medallon(o)}<span class="n">${N(o)}</span></a></li>`).join('')}</ul>
   </section>
 </div>`;
 
@@ -355,7 +397,7 @@ export function paginaPareja(ctx, a, b) {
   <section class="sign-hero">
     <div class="crumbs"><a href="../compatibilidad.html">Compatibilidad</a> › ${titulo}</div>
     <div class="pair-head">
-      <span class="big glyph" style="color:var(--${A.elemento})">${g(A.simbolo)}</span><span class="big glyph" style="color:var(--${B.elemento})">${g(B.simbolo)}</span>
+      <span class="par">${medallon(a)}${medallon(b)}</span>
       <h1>Compatibilidad ${titulo}</h1>
       <span class="pct mono">${c.total}%</span>
     </div>

@@ -24,7 +24,7 @@ function olvidar() {
 function portada(mio) {
   const caja = document.getElementById('mi-signo');
   if (!caja) return;
-  document.querySelectorAll('.sign-card').forEach((a) => a.classList.toggle('mine', a.dataset.signo === mio));
+  document.querySelectorAll('.sign-card, .medallon[data-signo]').forEach((a) => a.classList.toggle('mine', a.dataset.signo === mio));
   caja.hidden = !mio;
   if (!mio) return;
   const s = SIGNOS[mio];

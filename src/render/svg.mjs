@@ -56,6 +56,62 @@ export function ruedaZodiacal(posiciones, { asc = null, etiqueta = 'Rueda zodiac
   return s + '</svg>';
 }
 
+// Rueda grande de la portada, estilo astrolabio: anillos decorativos y, adentro, los planetas
+// en su posición real de hoy (Aries a la izquierda, como en la rueda de siempre).
+export function ruedaAstral(posiciones) {
+  const c = 260;
+  const P = (r, lon) => puntoBase(c, c, r, lon);
+  const anillo = (r1, r2, relleno, extra = '') => `<path d="M${c - r1} ${c}a${r1} ${r1} 0 1 0 ${2 * r1} 0a${r1} ${r1} 0 1 0 ${-2 * r1} 0ZM${c - r2} ${c}a${r2} ${r2} 0 1 1 ${2 * r2} 0a${r2} ${r2} 0 1 1 ${-2 * r2} 0Z" fill="${relleno}" fill-rule="evenodd"${extra}/>`;
+  const linea = (r1, r2, lon, color, w = 1, op = 1) => { const [a, b] = P(r1, lon); const [x, y] = P(r2, lon); return `<line x1="${f(a)}" y1="${f(b)}" x2="${f(x)}" y2="${f(y)}" stroke="${color}" stroke-width="${w}" stroke-opacity="${op}"/>`; };
+  let s = `<svg class="rueda-astral" viewBox="0 0 520 520" role="img" aria-label="Rueda zodiacal con la posición real de los planetas hoy">
+<defs>
+<radialGradient id="ra-oro" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#FFE9B0"/><stop offset=".5" stop-color="#F4C76F"/><stop offset="1" stop-color="#B8773E"/></radialGradient>
+<radialGradient id="ra-azul" cx="45%" cy="40%" r="70%"><stop offset="0" stop-color="#1D4E73"/><stop offset="1" stop-color="#0B2337"/></radialGradient>
+<radialGradient id="ra-perg" cx="50%" cy="50%" r="50%"><stop offset=".55" stop-color="#FFF8E6"/><stop offset="1" stop-color="#EBD3A3"/></radialGradient>
+</defs>
+<circle cx="${c}" cy="${c}" r="258" fill="#0B2337" stroke="#D4A24A" stroke-width="2"/>`;
+  // Anillo exterior azul con marcas de grados.
+  for (let d = 0; d < 360; d += 2) s += linea(256, d % 10 ? 250 : 244, d, '#D4A24A', d % 10 ? 0.7 : 1.1, 0.85);
+  s += anillo(238, 230, 'url(#ra-oro)');
+  // Signos en pergamino.
+  s += anillo(230, 192, 'url(#ra-perg)');
+  SIGNOS_ORDEN.forEach((id, i) => {
+    s += linea(230, 192, i * 30, '#B8773E', 1.2);
+    const [gx, gy] = P(211, i * 30 + 15);
+    s += `<text x="${f(gx)}" y="${f(gy)}" text-anchor="middle" dominant-baseline="central" font-size="21" class="glyph" fill="#5A2E12">${g(SIGNOS[id].simbolo)}</text>`;
+  });
+  s += `<circle cx="${c}" cy="${c}" r="192" fill="none" stroke="#B8773E" stroke-width="1.5"/>`;
+  // Anillo cobre con medallones.
+  s += anillo(192, 162, '#9C6232');
+  for (let i = 0; i < 12; i++) {
+    const [mx, my] = P(177, i * 30);
+    s += `<circle cx="${f(mx)}" cy="${f(my)}" r="10.5" fill="${i % 2 ? 'url(#ra-perg)' : 'url(#ra-azul)'}" stroke="#D4A24A" stroke-width="1.5"/>`;
+    if (!(i % 2)) s += `<circle cx="${f(mx)}" cy="${f(my)}" r="1.8" fill="#F4C76F"/>`;
+  }
+  s += `<circle cx="${c}" cy="${c}" r="162" fill="url(#ra-perg)" stroke="#D4A24A" stroke-width="2"/>`;
+  for (let d = 0; d < 360; d += 5) s += linea(162, d % 30 ? 156 : 150, d, '#9C6232', d % 30 ? 0.7 : 1.2);
+  for (let i = 0; i < 12; i++) s += linea(150, 74, i * 30, '#B8773E', 0.7, 0.55);
+  [128, 100].forEach((r) => { s += `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="#B8773E" stroke-opacity=".4"/>`; });
+  // Planetas reales: si quedan muy juntos se escalonan hacia adentro.
+  const orden = [...posiciones].sort((a, b) => a.lon - b.lon);
+  const niveles = [];
+  orden.forEach((p, i) => { const prev = orden[i - 1]; niveles[i] = prev && p.lon - prev.lon < 9 ? (niveles[i - 1] + 1) % 3 : 0; });
+  orden.forEach((p, i) => {
+    const luz = p.body === 'Sun' || p.body === 'Moon';
+    const [px, py] = P(138 - niveles[i] * 24, p.lon);
+    s += linea(162, 150, p.lon, '#0F2E47', 2.2);
+    s += `<text x="${f(px)}" y="${f(py)}" text-anchor="middle" dominant-baseline="central" font-size="${luz ? 22 : 17}" class="glyph" fill="${luz ? '#854719' : '#0F2E47'}"><title>${PLANETA_NOMBRE[p.body]} en ${SIGNOS[p.signo].nombre}${p.retro ? ' (retrógrado)' : ''}</title>${g(PLANETA_SIMBOLO[p.body])}</text>`;
+  });
+  // Centro azul y dorado.
+  s += `<circle cx="${c}" cy="${c}" r="74" fill="url(#ra-azul)" stroke="#D4A24A" stroke-width="3"/>`;
+  for (let i = 0; i < 24; i++) s += linea(72, 44, i * 15, '#D4A24A', i % 2 ? 0.6 : 1.1, 0.8);
+  s += `<circle cx="${c}" cy="${c}" r="42" fill="url(#ra-oro)" stroke="#9C6232" stroke-width="1.5"/>
+<circle cx="${c}" cy="${c}" r="30" fill="none" stroke="#9C6232" stroke-width="3" stroke-dasharray="2 4"/>
+<circle cx="${c}" cy="${c}" r="20" fill="#FFF8E6" stroke="#B8773E"/>
+<circle cx="${c}" cy="${c}" r="4" fill="#0F2E47"/>`;
+  return s + '</svg>';
+}
+
 // Luna dibujada con su iluminación real. En el hemisferio sur la parte iluminada se ve invertida.
 export function dibujoLuna(luna, { size = 120, hemisferioSur = true, clase = '' } = {}) {
   const r = 46, cx = 50, cy = 50;
@@ -66,9 +122,9 @@ export function dibujoLuna(luna, { size = 120, hemisferioSur = true, clase = '' 
   const sweep = k < 0.5 ? 0 : 1;
   const lit = `M${cx},${cy - r} A${r},${r} 0 0 1 ${cx},${cy + r} A${f(rx)},${r} 0 0 ${sweep} ${cx},${cy - r} Z`;
   return `<svg class="${clase}" width="${size}" height="${size}" viewBox="0 0 100 100" role="img" aria-label="${luna.fase.nombre}, ${Math.round(k * 100)}% iluminada">
-<defs><radialGradient id="lg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#F5EFE4"/><stop offset="1" stop-color="#D9C8A6"/></radialGradient></defs>
-<circle cx="${cx}" cy="${cy}" r="${r}" fill="#203247"/>
+<defs><radialGradient id="lg" cx="40%" cy="38%" r="70%"><stop offset="0" stop-color="#FFF8E6"/><stop offset="1" stop-color="#F4C76F"/></radialGradient></defs>
+<circle cx="${cx}" cy="${cy}" r="${r}" fill="#123B5A"/>
 <g transform="${derecha ? '' : `translate(100,0) scale(-1,1)`}"><path d="${lit}" fill="url(#lg)"/></g>
-<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#F5EFE4" stroke-opacity=".25"/>
+<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#D4A24A" stroke-opacity=".5"/>
 </svg>`;
 }
