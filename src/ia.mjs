@@ -301,3 +301,93 @@ export async function compatibilidadesIA({ parejas, carpeta }) {
   console.log(`IA: compatibilidad con texto de IA en ${Object.keys(validas).length} parejas${faltantes ? ` (faltan ${faltantes}, usan textos por reglas)` : ''}`);
   return validas;
 }
+
+// ---------- Horóscopo semanal, mensual y anual ----------
+// Se pide una vez por período y queda guardado en data/ia/<tipo>-<clave>.json
+// (por ejemplo semana-2026-11-30.json, mes-2026-12.json, anio-2027.json).
+const CAMPOS_PERIODO = {
+  semana: { titular: [3, 70], general: [120, 1000], amor: [50, 650], dinero: [50, 650], salud: [40, 500], consejo: [5, 150] },
+  mes: { titular: [3, 70], general: [150, 1200], amor: [60, 750], dinero: [60, 750], salud: [40, 550], consejo: [5, 150] },
+  anio: { titular: [3, 80], general: [250, 1600], amor: [120, 1000], dinero: [120, 1000], salud: [80, 750], consejo: [5, 170] },
+};
+const LARGOS_PERIODO = {
+  semana: 'titular de 2 a 6 palabras; general de 3 a 5 oraciones; amor, dinero y salud de 2 a 3 oraciones cada uno; consejo de una frase corta',
+  mes: 'titular de 2 a 6 palabras; general de 4 a 6 oraciones; amor, dinero y salud de 2 a 4 oraciones cada uno; consejo de una frase corta',
+  anio: 'titular de 2 a 7 palabras; general de 5 a 8 oraciones; amor, dinero y salud de 3 a 5 oraciones cada uno; consejo de una frase corta',
+};
+const NOMBRE_PERIODO = { semana: 'semanal', mes: 'mensual', anio: 'anual' };
+const POR_PEDIDO_PERIODO = { semana: 6, mes: 6, anio: 4 };
+
+const instruccionesPeriodo = (tipo, signos) => `Eres el redactor de un sitio de horóscopo en español para toda Latinoamérica.
+Escribes el horóscopo ${NOMBRE_PERIODO[tipo]} de cada signo.
+Recibes, para cada signo, un borrador armado por reglas y los datos astronómicos reales del período:
+fechas, fases lunares, ingresos y retrógrados, con la casa solar del signo donde caen y su tema.
+Reescribe cada texto con tus palabras para que suene natural, cálido, concreto y distinto entre signos.
+
+Reglas:
+- Español neutro, tratando al lector de "tú". Sin regionalismos.
+- Usa los datos del período: menciona fechas concretas cuando aporten (por ejemplo, el día de una Luna llena o de un ingreso).
+- No inventes fechas, posiciones, retrógrados, eclipses ni fases que no estén en los datos.
+- Tono constructivo: nada catastrófico, sin promesas de dinero, sin consejos médicos ni financieros concretos.
+- No uses emojis, HTML, enlaces, listas ni comillas tipográficas raras.
+- Largos: ${LARGOS_PERIODO[tipo]}.
+
+Responde SOLO con un objeto JSON con esta forma exacta:
+{"signos": {"${signos[0]}": {"titular": "...", "general": "...", "amor": "...", "dinero": "...", "salud": "...", "consejo": "..."}, "...": {}}}
+Debe incluir exactamente estos signos: ${signos.join(', ')}.`;
+
+const validarPeriodo = (tipo, signos) => (obj) => {
+  const s = obj?.signos;
+  if (!s || typeof s !== 'object') return 'falta "signos"';
+  for (const id of signos) {
+    if (!s[id]) return `falta el signo ${id}`;
+    for (const [campo, [min, max]] of Object.entries(CAMPOS_PERIODO[tipo])) {
+      const v = s[id][campo];
+      if (typeof v !== 'string') return `${id}.${campo} no es texto`;
+      const t = v.trim();
+      if (t.length < min || t.length > max) return `${id}.${campo} tiene ${t.length} caracteres`;
+      if (/[<>]|https?:/i.test(t)) return `${id}.${campo} tiene HTML o enlaces`;
+    }
+  }
+  return null;
+};
+
+/**
+ * tipo: 'semana' | 'mes' | 'anio'; clave: identifica el período; etiqueta: texto para la IA
+ * (por ejemplo "semana del 30 de noviembre al 6 de diciembre de 2026").
+ * signos: { id: { borrador, datos } }. Devuelve { textos: { id: {titular, general, ...} }, fuente }.
+ * Si la IA no responde, cada signo sin texto guardado usa su borrador por reglas.
+ */
+export async function reescribirPeriodo({ tipo, clave, etiqueta, signos, carpeta }) {
+  const archivo = path.join(carpeta, `${tipo}-${clave}.json`);
+  let guardado = {};
+  try { guardado = JSON.parse(fs.readFileSync(archivo, 'utf8')).signos || {}; } catch { /* todavía no existe */ }
+  const validos = Object.fromEntries(Object.entries(guardado).filter(([id, v]) => signos[id] && !validarPeriodo(tipo, [id])({ signos: { [id]: v } })));
+  const faltan = SIGNOS_ORDEN.filter((id) => !validos[id]);
+
+  if (faltan.length && process.env.IA_API_KEY) {
+    const lote = POR_PEDIDO_PERIODO[tipo];
+    for (let i = 0; i < faltan.length; i += lote) {
+      const ids = faltan.slice(i, i + lote);
+      const contenido = JSON.stringify({
+        periodo: etiqueta,
+        signos: Object.fromEntries(ids.map((id) => [id, { signo: SIGNOS[id].nombre, datos: signos[id].datos, borrador: signos[id].borrador }])),
+      });
+      const r = await pedirJSON(instruccionesPeriodo(tipo, ids), contenido, validarPeriodo(tipo, ids), `${tipo} ${clave} (${ids.join(', ')})`);
+      if (!r) break; // se reintenta en la próxima publicación
+      for (const id of ids) {
+        validos[id] = Object.fromEntries(Object.keys(CAMPOS_PERIODO[tipo]).map((c) => [c, r.obj.signos[id][c].trim()]));
+        validos[id].modelo = r.modelo;
+      }
+      fs.mkdirSync(carpeta, { recursive: true });
+      fs.writeFileSync(archivo, JSON.stringify({ periodo: etiqueta, generado: new Date().toISOString(), signos: validos }, null, 1));
+    }
+  }
+  const conIA = Object.keys(validos).length;
+  console.log(`IA: ${tipo} ${clave} con texto de IA en ${conIA} de 12 signos`);
+  const textos = Object.fromEntries(SIGNOS_ORDEN.map((id) => {
+    const v = validos[id];
+    return [id, v ? Object.fromEntries(Object.keys(CAMPOS_PERIODO[tipo]).map((c) => [c, v[c]])) : signos[id].borrador];
+  }));
+  return { textos, fuente: conIA === 12 ? 'ia' : conIA ? 'mixto' : 'reglas' };
+}

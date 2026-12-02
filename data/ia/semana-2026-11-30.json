@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 30 de noviembre al 6 de diciembre de 2026",
+ "generado": "2026-12-02T17:48:28.089Z",
+ "signos": {
+  "aries": {
+   "titular": "Espacio para la expansión personal",
+   "general": "Esta semana el Sol en Sagitario ilumina tu casa novena, impulsándote a buscar nuevas metas, viajes o aprendizajes. El 1 de diciembre, el cuarto menguante en Virgo toca tu casa sexta, invitándote a soltar hábitos pesados y reorganizar tu rutina diaria. Más adelante, el 6 de diciembre, Mercurio ingresa a Sagitario para despejar tu mente y proyectar tu futuro. Mantén la calma hacia el domingo 6 y aprovecha la mitad de la semana para ordenar tus compromisos.",
+   "amor": "Con Venus en tu casa de la pareja al inicio del período, las alianzas se sienten fluidas y conciliadoras. Luego, el 4 de diciembre, Venus pasa a Escorpio para profundizar la complicidad y la intimidad en tu relación.",
+   "dinero": "Marte en tu casa sexta activa un ritmo laboral exigente pero muy productivo. Organiza bien tus tareas para no saturarte y aprovecha el impulso para cerrar pendientes importantes.",
+   "salud": "El nivel de actividad puede tensar tus músculos si no haces pausas conscientes. Dedica minutos a estirarte y dormir las horas necesarias para mantener la vitalidad.",
+   "consejo": "Date un momento para disfrutar lo avanzado.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "tauro": {
+   "titular": "Conexión honda y paz interior",
+   "general": "El Sol recorre tu casa octava durante este ciclo, invitándote a revisar acuerdos profundos e intimidad. El 1 de diciembre, el cuarto menguante en Virgo en tu casa quinta te ayuda a dejar ir expectativas creativas o románticas que ya no suman. Hacia el 6 de diciembre, Mercurio ingresa en Sagitario, facilitando conversaciones francas sobre bienes o proyectos compartidos. Tómate el jueves 3 con cierta calma y busca mantener la serenidad.",
+   "amor": "Tu vida afectiva gana ternura en la rutina diaria durante los primeros días. A partir del 4 de diciembre, el ingreso de Venus a Escorpio renovará el compromiso y encenderá la pasión con tu pareja.",
+   "dinero": "Con Marte animando tus iniciativas, es un buen momento para canalizar la creatividad en tus proyectos. Procura evitar movimientos apresurados o riesgos innecesarios con tus ahorros.",
+   "salud": "Cuentas con una energía física favorable para mantenerte activo durante la semana. Solo recuerda escuchar a tu cuerpo y evitar esfuerzos exagerados al final del día.",
+   "consejo": "Escucha tu intuición antes de decidir.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "geminis": {
+   "titular": "Renovación en tus relaciones principales",
+   "general": "Con el Sol en Sagitario transitando tu casa séptima, el foco principal se sitúa en los vínculos estrechos y las asociaciones. El 1 de diciembre, el cuarto menguante en Virgo dentro de tu casa cuarta te impulsa a resolver o limpiar asuntos del hogar. El 6 de diciembre, tu regente Mercurio llega a Sagitario para agilizar el diálogo directo con las personas que amas. Aprovecha la buena vibra del jueves 3 y viernes 4 para compartir con alegría.",
+   "amor": "Los primeros días de la semana son ideales para la diversión, los coqueteos y los encuentros espontáneos. El panorama se vuelve más estable y cotidiano cuando Venus entre en Escorpio el 4 de diciembre.",
+   "dinero": "Hay movimiento en temas relacionados con la vivienda o el espacio personal que requieran inversión. Evalúa bien tus opciones antes de concretar pactos o gastos imprevistos.",
+   "salud": "Mantener horarios regulares para tus comidas te dará la estabilidad física que necesitas. No satures tu agenda el domingo 6 y descansa adecuadamente.",
+   "consejo": "Agradece cada pequeño logro del día.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "cancer": {
+   "titular": "Orden cotidiano y alegría sincera",
+   "general": "El Sol recorre tu casa sexta durante estos días, poniendo atención en el bienestar físico y la organización laboral. El 1 de diciembre se produce el cuarto menguante en Virgo en tu casa tercera, perfecto para cerrar malentendidos y limpiar tu bandeja de entrada. A partir del 6 de diciembre, Mercurio entra en Sagitario para ayudarte a estructurar tus pendientes diarios con mayor optimismo. El fin de semana del 5 y 6 se presenta especialmente propicio para el descanso y el disfrute.",
+   "amor": "Al principio buscarás refugio en la calidez de tu entorno familiar o privado. Todo cambia el 4 de diciembre con la llegada de Venus a Escorpio, reactivando el romanticismo y el entusiasmo en el corazón.",
+   "dinero": "La presencia de Júpiter en tu casa de recursos impulsa tu crecimiento económico a paso firme. Las gestiones y firmas fluirán mejor si te expresas de forma clara y transparente.",
+   "salud": "Tu nivel de vitalidad es elevado, lo que te permitirá encarar tus tareas con solvencia. Evita recargarte de responsabilidades ajenas el jueves 3 para no agotarte.",
+   "consejo": "Establece tus límites con amable firmeza.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "leo": {
+   "titular": "Expresión creativa y claridad práctica",
+   "general": "Esta semana tu regente, el Sol, ilumina tu casa quinta, llenándote de ganas de expresarte, crear y pasarla bien. El 1 de diciembre, el cuarto menguante en Virgo toca tu casa segunda, lo que favorece el orden de tus cuentas y la depuración de gastos. Más adelante, el 6 de diciembre, Mercurio ingresa en Sagitario para encender tu ingenio y mejorar tus conversaciones románticas. Disfruta de la fluidez que te traen los días 3 y 4 de diciembre.",
+   "amor": "La comunicación cariñosa y las conversaciones amables abrirán puertas importantes en tu vida afectiva. A partir del 4 de diciembre, con Venus en Escorpio, el ámbito del hogar será la escena de momentos entrañables.",
+   "dinero": "Marte en tu casa de los recursos te empuja a tomar la iniciativa para generar nuevos ingresos. Es vital controlar las compras por impulso para mantener tu presupuesto equilibrado.",
+   "salud": "Gozas de buena energía personal gracias al paso favorable de Júpiter por tu signo. Canaliza esa fuerza en actividades al aire libre y no abuses de tus fuerzas el domingo 6.",
+   "consejo": "Respira profundo antes de dar una respuesta.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "virgo": {
+   "titular": "Renovación personal y calor hogareño",
+   "general": "El Sol transita tu casa cuarta, invitándote a poner la atención en tu refugio familiar y tu tranquilidad interior. El 1 de diciembre, el cuarto menguante ocurre en tu propio signo, marcando un momento ideal para soltar viejos patrones y renovar tu imagen personal. Posteriormente, el 6 de diciembre, Mercurio entra en Sagitario para facilitar la comunicación en casa y resolver temas domésticos. Los días 5 y 6 de diciembre se sienten armoniosos y muy fértiles.",
+   "amor": "Un gesto considerado o un detalle especial ayudará a fortalecer el entendimiento con quien quieres. A partir del 4 de diciembre, Venus en Escorpio suavizará la forma en que expresas tus sentimientos más íntimos.",
+   "dinero": "Con Marte activo en tu signo tienes el impulso necesario para poner en marcha tus planes de trabajo. Dirige esa potencia hacia objetivos realistas sin engancharte en discusiones menores.",
+   "salud": "Tu energía física está alta, pero debes evitar la autoexigencia excesiva durante la semana. Tómate el viernes 4 con calma para recargar pilas de cara al fin de semana.",
+   "consejo": "Ordena tu entorno para acallar tu mente.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "libra": {
+   "titular": "Tiempo de conectar y reflexionar",
+   "general": "El Sol recorre tu casa tres, llenando tu semana de dinamismo en la comunicación y en tu entorno cercano. El 1 de diciembre llega el cuarto menguante en tu casa doce, ofreciéndote un espacio ideal para hacer pausas, liberar cargas mentales y descansar. Hacia el 6 de diciembre, Mercurio ingresa a Sagitario y agiliza tus conversaciones diarias. Aprovecha el jueves 3 y el viernes 4 para recargar tu energía personal.",
+   "amor": "Con Venus en tu signo al inicio de la semana, proyectas un atractivo natural e irresistible. Muéstrate tal como eres y deja que los demás se acerquen espontáneamente.",
+   "dinero": "El 4 de diciembre Venus pasa a tu casa del dinero, activando tu valoración personal e ingresos. Trabaja con paciencia detrás de escena porque lo que siembres hoy dará excelentes frutos.",
+   "salud": "Marte en tu casa doce pide que respetes tus descansos y momentos de soledad. Evita sobreexigirte física o mentalmente y cuida tus horarios de sueño.",
+   "consejo": "No todo lo urgente es importante.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "escorpio": {
+   "titular": "Renovación y atracción personal",
+   "general": "El Sol ilumina tu zona de recursos propios, enfocando tu atención en la estabilidad material. El 1 de diciembre, el cuarto menguante en tu casa once invita a depurar proyectos colectivos e identificar quiénes son tus verdaderos aliados. Tu momento estelar llega el 4 de diciembre cuando Venus ingresa a tu signo, potenciando tu carisma al máximo. Los días 5 y 6 de diciembre serán tus mejores jornadas para avanzar con confianza.",
+   "amor": "Es una fase excelente para cerrar ciclos dolientes del pasado. Con el ingreso de Venus a tu signo el día 4, renuevas tu imagen y abres el corazón con mayor magnetismo.",
+   "dinero": "El trabajo en equipo será clave para impulsar tus proyectos actuales. Además, Júpiter respalda tu carrera profesional para ayudarte a consolidar metas más elevadas.",
+   "salud": "Tu vitalidad va en aumento a lo largo de la semana. Es un gran período para empezar una rutina deportiva reconfortante y sostener nuevos hábitos saludables.",
+   "consejo": "Date un gusto merecido.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "sagitario": {
+   "titular": "Tu temporada de brillar",
+   "general": "Estás en tu época del año y el Sol en tu signo te brinda una fuerza vital renovada para fijar objetivos. El 1 de diciembre, el cuarto menguante en tu casa diez te pide soltar presiones profesionales y reordenar tus prioridades de trabajo. El 6 de diciembre Mercurio entra a tu signo, devolviéndote la agilidad mental y las ganas de expresarte. El miércoles 2 y el jueves 3 destacan como tus días más propicios.",
+   "amor": "Los proyectos compartidos y los planes grupales benefician mucho tu vida afectiva. Salir con amistades renovará la complicidad y traerá gratas sorpresas.",
+   "dinero": "Marte en tu zona profesional despierta una gran ambición y ganas de destacar. Mantén la constancia en tus labores cotidianas para cosechar el reconocimiento que buscas.",
+   "salud": "Realizar actividades al aire libre y desconectarte un rato de las pantallas mantendrá tu mente despejada. Busca momentos para descansar el domingo 6.",
+   "consejo": "Aprende a poner límites con cariño.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "capricornio": {
+   "titular": "Reflexión y diplomacia profesional",
+   "general": "Con el Sol transitando tu casa doce, esta semana invita al recogimiento, al orden interno y al descanso reparador. La Luna en su fase de cuarto menguante el 1 de diciembre te ayuda a cerrar creencias o estudios que ya no aportan a tu crecimiento. El 4 de diciembre Venus ingresa a tu área social, favoreciendo los contactos de valor. Reserva el viernes 4 para ir con calma y aprovecha el domingo 6 para reencontrarte con tus metas.",
+   "amor": "Tu profesionalismo y gracia atraen miradas en el ámbito laboral o público. Alguien en tu entorno cercano valora tu presencia más de lo que imaginas.",
+   "dinero": "Invertir en tu formación profesional o actualizar conocimientos resultará sumamente provechoso. Tus colaboraciones se benefician a partir de la llegada de Venus a tu casa once.",
+   "salud": "Te encuentras con buena disposición física para afrontar la rutina semanal. No obstante, respeta los momentos de silencio para no agotar tus reservas de energía.",
+   "consejo": "Una charla sincera puede cambiar tu semana.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "acuario": {
+   "titular": "Proyectos colectivos y orden interior",
+   "general": "Tu casa de los amigos y metas a futuro se llena de vitalidad gracias al recorrido del Sol en Sagitario. El 1 de diciembre ocurre el cuarto menguante en tu casa ocho, ideal para dejar ir tensiones emocionales y resolver pendientes financieros. Hacia el 6 de diciembre, el ingreso de Mercurio a tu casa once impulsará tus planes grupales y la comunicación con tus pares. Tus mejores días para avanzar con fluidez serán el jueves 3 y el viernes 4.",
+   "amor": "Buscas una conexión profunda que expanda tus horizontes y comparta tus ideales. Júpiter en tu zona de pareja favorece el entendimiento y el crecimiento en conjunto.",
+   "dinero": "El tránsito del cuarto menguante te motiva a saldar compromisos económicos y reestructurar tu presupuesto. A partir del 4 de diciembre, Venus en lo alto de tu carta mejora tu proyección profesional.",
+   "salud": "Desconectar del mundo digital te ayudará a calmar cualquier agobio mental. Un paseo breve en contacto con la naturaleza renovará tus ánimos.",
+   "consejo": "Agradece algo antes de dormir.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "piscis": {
+   "titular": "Claridad profesional y alianzas sólidas",
+   "general": "El Sol en tu casa diez ilumina tus ambiciones y el camino de tu proyección social. El cuarto menguante del 1 de diciembre en tu casa siete te invita a depurar acuerdos y soltar tensiones en tus relaciones. El 6 de diciembre Mercurio entra en tu zona profesional para darte soltura en presentaciones o decisiones laborales importantes. Los días 5 y 6 de diciembre tendrás un viento a favor ideal para conectar con tus aspiraciones.",
+   "amor": "Marte en tu zona de vinculación directa exige paciencia y diálogo honesto con tu pareja o socios. A partir del 4 de diciembre, Venus favorece los encuentros románticos llenos de complicidad espiritual.",
+   "dinero": "Revisa con cuidado tus convenios y busca alianzas equitativas donde ambas partes ganen. Júpiter en tu casa seis protege tus esfuerzos cotidianos y mejora tu entorno laboral.",
+   "salud": "Cuidar tu cuerpo mediante pausas conscientes te permitirá mantener un ritmo constante sin sobrecargas. Tómate el jueves 3 con la mayor tranquilidad posible.",
+   "consejo": "Di lo que sientes con amabilidad.",
+   "modelo": "gemini-3.6-flash"
+  }
+ }
+}

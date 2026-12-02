@@ -40,6 +40,8 @@ function adSlot(nombre, clase = '') {
   return verEspacios ? `<div class="ad ${clase}" aria-hidden="true">Espacio publicitario · ${esc(nombre)}</div>` : '';
 }
 export { adSlot };
+// Enlaces que dependen de la fecha (el año del horóscopo anual). Los completa build.mjs.
+export const ENLACES = { anio: null };
 
 // Instagram: logo (dibujo simple de la cámara) y bloque para invitar a seguir la cuenta.
 export const IG_URL = CONFIG.instagram ? `https://www.instagram.com/${CONFIG.instagram}/` : '';
@@ -121,7 +123,7 @@ ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
 <main>${ruta === 'index.html' ? '' : `<div class="volver-zona"><a class="btn btn-2 volver" href="${base}index.html"><span aria-hidden="true">‹</span> Volver al inicio</a></div>`}${contenido}</main>
 <footer class="foot"><div class="wrap">
   <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
-  <nav aria-label="Pie">${NAV.map(([href, txt]) => `<a href="${base}${href}">${txt}</a>`).join('')}<a href="${base}privacidad.html">Privacidad</a></nav>
+  <nav aria-label="Pie">${NAV.map(([href, txt]) => `<a href="${base}${href}">${txt}</a>`).join('')}${ENLACES.anio ? `<a href="${base}horoscopo-semanal.html">Horóscopo semanal</a><a href="${base}horoscopo-mensual.html">Horóscopo mensual</a><a href="${base}horoscopo-${ENLACES.anio}.html">Horóscopo ${ENLACES.anio}</a>` : ''}<a href="${base}privacidad.html">Privacidad</a></nav>
   ${IG_URL ? `<a class="foot-ig" href="${IG_URL}" target="_blank" rel="noopener">${IG_ICONO}<span>Síguenos en Instagram: <b>@${CONFIG.instagram}</b></span></a>` : ''}
   <p style="margin:0">${esc(CONFIG.nombre)} calcula cada día la posición real del Sol, la Luna y los planetas, y a partir de ese cielo escribe el horóscopo de cada signo. Contenido de entretenimiento.</p>
   <p style="margin:0" class="mono">Actualizado: ${esc(actualizado)} (hora de ${esc(CONFIG.pais)})</p>

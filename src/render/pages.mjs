@@ -29,8 +29,18 @@ export const rangoSigno = (ctx, id) => {
   const t = ctx.temporadas[id];
   return `${diaMes(t.inicio)} – ${diaMes(new Date(t.fin.getTime() - 864e5))}`;
 };
-const estrellas = (n) => `<span class="stars" aria-label="${n} de 5">${'★'.repeat(n)}<span class="off">${'★'.repeat(5 - n)}</span></span>`;
 
+
+// Pestañas del signo: hoy, mañana, semana, mes y año. "actual" marca la página en la que se está.
+export const estrellas = (n) => `<span class="stars" aria-label="${n} de 5">${'★'.repeat(n)}<span class="off">${'★'.repeat(5 - n)}</span></span>`;
+export function pestanasSigno(ctx, id, actual) {
+  const items = [['hoy', `${id}.html`, 'Hoy'], ['manana', `${id}-manana.html`, 'Mañana'], ['semana', `${id}-semanal.html`, 'Semana'],
+    ['mes', `${id}-mensual.html`, 'Mes'], ['anio', `${id}-${ctx.anual.anio}.html`, String(ctx.anual.anio)]];
+  return `<nav class="chips" aria-label="Período" style="margin-top:18px">
+      ${items.map(([k, href, txt]) => `<a href="${href}"${k === actual ? ' aria-current="page"' : ''}>${txt}</a>`).join('\n      ')}
+      <button class="mi-signo-btn" type="button" data-mi-signo="${id}" hidden></button>
+    </nav>`;
+}
 
 const pairSlug = (a, b) => {
   const [x, y] = [a, b].sort((p, q) => SIGNOS_ORDEN.indexOf(p) - SIGNOS_ORDEN.indexOf(q));
@@ -98,6 +108,7 @@ export function portada(ctx, opts = {}) {
   <div class="divisor" aria-hidden="true"><span>${g('✦')}</span></div>
   <h2 class="sr-only" id="t-signos">Elige tu signo</h2>
   <ul class="medallones">${SIGNOS_ORDEN.map((id) => `<li><a class="medallon" data-signo="${id}" href="horoscopo/${id}.html">${medallon(id)}<span class="n">${N(id)}</span></a></li>`).join('')}</ul>
+  <nav class="chips periodos centro" aria-label="Más horóscopos"><a href="horoscopo-semanal.html">Horóscopo semanal</a><a href="horoscopo-mensual.html">Horóscopo mensual</a><a href="horoscopo-${ctx.anual.anio}.html">Horóscopo ${ctx.anual.anio}</a></nav>
 </div></section>
 
 <section class="destacadas-sec" aria-label="Secciones destacadas"><div class="wrap">
@@ -121,6 +132,7 @@ export function portada(ctx, opts = {}) {
 <section class="section" id="horoscopos"><div class="wrap">
   <h2>Los 12 signos hoy</h2>
   <p class="lead">Elige tu signo y lee cómo te afecta el cielo de hoy en el amor, el dinero y la salud.</p>
+  <nav class="chips periodos" aria-label="Período"><a href="#horoscopos" aria-current="page">Hoy</a><a href="horoscopo-semanal.html">Horóscopo semanal</a><a href="horoscopo-mensual.html">Horóscopo mensual</a><a href="horoscopo-${ctx.anual.anio}.html">Horóscopo ${ctx.anual.anio}</a></nav>
   <div id="mi-signo" class="mi-signo" data-luna="${L.signo}" hidden></div>
   <div class="signs">
   ${SIGNOS_ORDEN.map((id) => {
@@ -175,11 +187,7 @@ export function paginaSigno(ctx, id, { manana = false } = {}) {
     <div class="crumbs"><a href="../index.html">Horóscopo</a> › ${s.nombre} › ${manana ? 'Mañana' : 'Hoy'}</div>
     <div class="head">${medallon(id, 'grande')}
       <div><h1>Horóscopo de ${s.nombre} ${cuando}</h1><p class="date">${esc(fechaTxt)} · ${rangoSigno(ctx, id)}</p></div></div>
-    <nav class="chips" aria-label="Día" style="margin-top:18px">
-      <a href="${id}.html"${manana ? '' : ' aria-current="page" style="border-color:var(--accent);color:var(--accent)"'}>Hoy</a>
-      <a href="${id}-manana.html"${manana ? ' aria-current="page" style="border-color:var(--accent);color:var(--accent)"' : ''}>Mañana</a>
-      <button class="mi-signo-btn" type="button" data-mi-signo="${id}" hidden></button>
-    </nav>
+    ${pestanasSigno(ctx, id, manana ? 'manana' : 'hoy')}
     <p class="verdict">${esc(h.titular)}</p>
     <div class="prose"><p>${esc(h.general)}</p></div>
     <div class="scores">

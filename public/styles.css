@@ -540,3 +540,16 @@ a.lcard:hover { border-color: var(--copper-dark); }
   .ig-cta { grid-template-columns: auto minmax(0, 1fr); padding: 20px; }
   .ig-cta .btn { grid-column: 1 / -1; justify-self: stretch; }
 }
+
+/* Horóscopo semanal, mensual y anual */
+.chips.periodos { margin: 4px 0 20px; }
+.dias { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 10px; }
+.dia { display: grid; gap: 2px; padding: 14px 16px; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 12px; background: var(--surface); }
+.dia b { font: 700 1.25rem/1.2 var(--font-display); color: var(--accent); }
+.dia span { color: var(--muted); font-size: .92rem; }
+.dias-calma { margin: 12px 0 0; color: var(--muted); }
+.dias-calma b { color: var(--ink); }
+tbody th[scope="row"] { text-align: left; font-weight: 700; white-space: nowrap; vertical-align: top; }
+@media (max-width: 560px) { tbody th[scope="row"] { white-space: normal; } }
+table.claves td { white-space: normal; min-width: 220px; }
+.chips.periodos.centro { justify-content: center; margin: 18px 0 0; }

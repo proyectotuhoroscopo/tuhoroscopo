@@ -1,6 +1,6 @@
 // Avisa a los buscadores que usan IndexNow (Bing, Yandex, etc.) qué páginas cambiaron.
 // Se corre después de publicar, leyendo el sitemap ya publicado. Uso:
-//   node src/indexnow.mjs          → solo las páginas con fecha de hoy (las que cambian cada día)
+//   node src/indexnow.mjs          → solo las páginas con la fecha de hoy (las que cambiaron)
 //   node src/indexnow.mjs --todas  → todas las páginas del sitemap (cuando cambia el código)
 import CONFIG from '../config.mjs';
 
@@ -13,9 +13,9 @@ const todas = process.argv.includes('--todas');
 const r = await fetch(`${CONFIG.url}/sitemap.xml?v=${Date.now()}`);
 if (!r.ok) throw new Error(`No se pudo leer el sitemap: ${r.status}`);
 const xml = await r.text();
-const urls = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(<lastmod>)?/g)]
-  .filter(([, , conFecha]) => todas || conFecha)
-  .map(([, loc]) => loc);
+const entradas = [...xml.matchAll(/<url><loc>([^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)];
+const ultima = entradas.map(([, , f]) => f || '').sort().at(-1);
+const urls = entradas.filter(([, , fecha]) => todas || (fecha && fecha === ultima)).map(([, loc]) => loc);
 
 const host = new URL(CONFIG.url).host;
 const resp = await fetch('https://api.indexnow.org/indexnow', {
