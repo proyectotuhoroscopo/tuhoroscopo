@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "generado": "2026-12-02T05:07:47.758Z",
+ "signos": {
+  "aries": {
+   "titular": "Fuerza compartida",
+   "general": "Hoy notarás que avanzar en compañía te rinde mucho más que intentar hacerlo todo por tu cuenta. La Luna en tu zona de vínculos sugiere buscar acuerdos justos y tomarte una pausa para recuperar el equilibrio interno. Apóyate en quienes te inspiran confianza para dar los pasos necesarios.",
+   "amor": "El paso de Venus favorece el diálogo franco y abre la puerta a momentos de complicidad sincera.",
+   "dinero": "El ritmo laboral exige bastante de ti; organiza tus prioridades para cuidar tu tiempo con sensatez.",
+   "salud": "Descarga las tensiones acumuladas con estiramientos suaves y respiraciones conscientes al final de la tarde.",
+   "consejo": "Aprende a decir que no con amabilidad."
+  },
+  "tauro": {
+   "titular": "Bienestar en lo cotidiano",
+   "general": "Tu rutina te pide una tregua para que atiendas las señales de cansancio antes de que se acumulen. La Luna menguante te invita a depurar pendientes y simplificar tus tareas diarias con calma. Si bajas un poco el ritmo, verás con mayor claridad qué asuntos merecen tu dedicación.",
+   "amor": "Un gesto cordial en tu entorno de siempre puede despertar una simpatía inesperada.",
+   "dinero": "Canaliza tu inventiva hacia actividades prácticas que sumen valor a tu labor.",
+   "salud": "Regálate una pausa sin pantallas para descansar la vista y despejar la mente.",
+   "consejo": "Elige la simplicidad antes que la prisa."
+  },
+  "geminis": {
+   "titular": "Inspiración en movimiento",
+   "general": "La creatividad y el buen humor se hacen presentes para cambiarle el tono a tu jornada. La influencia lunar en un signo afín te invita a disfrutar los momentos sencillos y a soltar exigencias innecesarias. Aprovecha esta pausa menguante para seleccionar los proyectos que de verdad te entusiasman.",
+   "amor": "El ambiente se presta para conversaciones ligeras, sonrisas y encuentros agradables.",
+   "dinero": "Resolver asuntos laborales desde un entorno tranquilo te ayudará a concentrarte mejor.",
+   "salud": "Tu vitalidad está en buen nivel; aprovecha para dar una caminata a paso firme.",
+   "consejo": "Retoma hoy ese proyecto que dejaste de lado."
+  },
+  "cancer": {
+   "titular": "Refugio y claridad",
+   "general": "El ambiente del hogar y tus raíces emocionales cobran protagonismo durante este día. Escucha lo que sientes sin aferrarte a nostalgias del pasado, entendiendo que cerrar ciclos te renueva. Es un momento propicio para buscar armonía en tu espacio íntimo y ordenar tus prioridades personales.",
+   "amor": "Prioriza los vínculos que te brinden calma y serenidad por encima de cualquier dramatismo.",
+   "dinero": "La claridad al redactar o negociar acuerdos te evitará confusiones y protegerá tus recursos.",
+   "salud": "Baja la intensidad al anochecer con una bebida tibia y un descanso reparador.",
+   "consejo": "Suelta aquello que escapa de tus manos."
+  },
+  "leo": {
+   "titular": "Palabras que conectan",
+   "general": "Tu entorno inmediato se llena de movimiento, mensajes y gestos que facilitan el entendimiento mutuo. La energía actual te impulsa a expresar lo que piensas con elegancia y a resolver pequeños trámites pendientes. Mantén la mesura antes de iniciar cosas nuevas mientras la Luna va cerrando su ciclo.",
+   "amor": "Una palabra dicha con ternura puede resolver un malentendido y acercar voluntades.",
+   "dinero": "Modera los impulsos al comprar y revisa bien tus cuentas antes de hacer gastos imprevistos.",
+   "salud": "Cuentas con buen ánimo, pero te conviene no desatender tus horas de sueño.",
+   "consejo": "Una conversación franca aclara cualquier panorama."
+  },
+  "virgo": {
+   "titular": "Equilibrio y seguridad",
+   "general": "El día te pide evaluar qué cosas te dan verdadera estabilidad y cómo administras tu energía. Con la Luna menguante es tiempo de ordenar tus cuentas y despojarte de gastos o cargas que ya no necesitas sostener. Enfócate en consolidar lo que tienes en lugar de apresurarte por abarcar de más.",
+   "amor": "Prefieres las demostraciones tangibles y la presencia real antes que las promesas sin fundamento.",
+   "dinero": "Tienes la determinación necesaria para tomar la delantera en tus tareas cotidianas.",
+   "salud": "Un momento al aire libre te ayudará a despejar la mente y renovar el aire.",
+   "consejo": "Resuelve hoy el trámite que vienes postergando."
+  },
+  "libra": {
+   "titular": "Protagonismo sereno",
+   "general": "La presencia de la Luna y Venus en tu signo realza tu presencia y te ayuda a definir qué necesitas para sentirte en paz. Aunque sientas la mirada puesta en ti, el ciclo menguante te sugiere no sobrecargarte de compromisos sociales. Date el espacio necesario para reflexionar sobre tus metas más auténticas.",
+   "amor": "Tu encanto natural se percibe sin esfuerzo; comparte momentos con quien aprecie tu calidez.",
+   "dinero": "Mantén la discreción con tus planes laborales y evita involucrarte en debates ajenos.",
+   "salud": "Canaliza tu energía física en una actividad agradable que te ayude a mantener la vitalidad.",
+   "consejo": "Reconoce un motivo de gratitud antes de dormir."
+  },
+  "escorpio": {
+   "titular": "Silencio reparador",
+   "general": "Tu intuición se agudiza y te conviene prestar atención a los detalles sutiles que suelen pasar inadvertidos. Este tránsito lunar te pide retirarte un poco del bullicio para descansar y renovar tus fuerzas internas. Si atiendes lo que tu voz interior te sugiere, tomarás mejores decisiones en los próximos días.",
+   "amor": "Quizá prefieras guardar tus sentimientos en reserva hasta tener total certeza de lo que buscas.",
+   "dinero": "Tus redes de apoyo y el trabajo en equipo son el mejor respaldo para tus metas actuales.",
+   "salud": "Haz pausas para respirar profundo y liberar la tensión acumulada en el cuello.",
+   "consejo": "Al ordenar tu entorno exterior calmas tu mente."
+  },
+  "sagitario": {
+   "titular": "Horizontes compartidos",
+   "general": "El Sol en tu signo te llena de vitalidad mientras la Luna resalta el valor de la amistad y los planes comunes. Reconoce a quienes han estado a tu lado y descarta expectativas que ya no van con la etapa que comienzas. Es un excelente período para planear a largo plazo sin desgastarte en el día a día.",
+   "amor": "Compartir actividades con amistades o en grupo renueva el entusiasmo y la confianza afectiva.",
+   "dinero": "Tu constancia en el trabajo te otorga una visibilidad favorable para tus aspiraciones.",
+   "salud": "Tu estado de ánimo es positivo; acompáñalo con alimentos frescos y descanso adecuado.",
+   "consejo": "Honra el compromiso de tu palabra."
+  },
+  "capricornio": {
+   "titular": "Cosecha de esfuerzos",
+   "general": "Tus compromisos profesionales demandan orden y templanza para que muestres lo mejor de tu capacidad. La fase menguante te recuerda que la verdadera productividad también incluye saber cuándo soltar el control y descansar. Evalúa con calma los resultados obtenidos antes de asumir nuevas obligaciones.",
+   "amor": "El respeto mutuo y la admiración sincera consolidan los lazos que te importan.",
+   "dinero": "Aprender una nueva herramienta de trabajo resultará muy provechoso para tu desempeño.",
+   "salud": "Libera el cansancio mental a través de una caminata o un estiramiento prolongado.",
+   "consejo": "Da hoy ese paso que habías aplazado."
+  },
+  "acuario": {
+   "titular": "Nuevas perspectivas",
+   "general": "Se despierta en ti el deseo de aprender algo distinto o de ampliar tus horizontes a través del diálogo. La energía lunar favorece la revisión de tus ideales para quedarte con las ideas que de verdad resuenan contigo. Busca la armonía en tus reflexiones y evita discutir sobre puntos de vista irreconciliables.",
+   "amor": "Una afinidad de pensamientos o valores compartidos fortalecerá el vínculo con esa persona especial.",
+   "dinero": "Es un momento propicio para revisar cuentas pendientes y organizar compromisos compartidos.",
+   "salud": "Incorporar una pequeña costumbre saludable hoy traerá beneficios duraderos a tu bienestar.",
+   "consejo": "Establece tus límites con serenidad."
+  },
+  "piscis": {
+   "titular": "Intensidad y desapego",
+   "general": "La jornada se presenta profunda y te lleva a reflexionar sobre la confianza y los acuerdos que compartes con otros. Es propicio dejar ir viejos rencores para dar paso a una mayor tranquilidad emocional. Aprovecha la Luna menguante para depurar lo que pesa y renovar tus pactos más significativos.",
+   "amor": "Una plática serena y sin evasivas ayudará a devolver la confianza en tu relación.",
+   "dinero": "Escucha las propuestas de tus colaboradores y busca soluciones que beneficien a ambas partes.",
+   "salud": "Baja las revoluciones con una tarde apacible y un descanso sin interrupciones.",
+   "consejo": "Una conversación honesta puede sanar muchas dudas."
+  }
+ },
+ "frases": {
+  "1": "Permítete empezar de nuevo escuchando primero lo que tu propio cuerpo te pide.",
+  "2": "Valora lo que posees y administra tus recursos con la serenidad de quien confía en su esfuerzo.",
+  "3": "Una palabra amable a quien tienes cerca puede transformar el tono de toda tu jornada.",
+  "4": "Haz de tu casa un espacio de serenidad donde tus pensamientos puedan hallar calma.",
+  "5": "Dedica un instante del día al placer de crear algo que solo responda a tu alegría.",
+  "6": "Organiza tus tareas con paciencia y recuerda que el descanso también forma parte del deber.",
+  "7": "Escuchar con atención sincera es el mejor puente para construir acuerdos duraderos.",
+  "8": "Acepta soltar lo que ya cumplió su ciclo para abrirle paso a una confianza renovada.",
+  "9": "Cambia de perspectiva frente a un dilema cotidiano y descubrirás una salida más amplia.",
+  "10": "Cumple con tu labor con paso firme, sin descuidar la calma que sostiene tu constancia.",
+  "11": "Rodéate de personas que respeten tus tiempos y alienten tus metas más nobles.",
+  "12": "Regálate unos minutos de silencio para reencontrarte con tu paz más profunda."
+ }
+}
