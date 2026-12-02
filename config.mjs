@@ -16,4 +16,8 @@ export default {
   indexnow: '3ff191657fdba2a233f95443d45dc7f3',
   // Mail de contacto que figura en la página de privacidad.
   contacto: '',
+  // Cuenta de Instagram (sin @). Vacío = no se muestra.
+  instagram: 'tuhoroscopo.latam',
+  // Verificación del dominio en Meta Business Suite (va en el <head> de la portada).
+  verificacionFacebook: 'tk7dy1oz6ozl89lahfnspimqo40wul',
 };

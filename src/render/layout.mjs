@@ -41,6 +41,18 @@ function adSlot(nombre, clase = '') {
 }
 export { adSlot };
 
+// Instagram: logo (dibujo simple de la cámara) y bloque para invitar a seguir la cuenta.
+export const IG_URL = CONFIG.instagram ? `https://www.instagram.com/${CONFIG.instagram}/` : '';
+export const IG_ICONO = `<svg class="ig" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.25" fill="currentColor" stroke="none"/></svg>`;
+export function bloqueInstagram(titulo, texto) {
+  if (!IG_URL) return '';
+  return `<aside class="ig-cta" aria-label="Instagram">
+  <span class="ig-disco">${IG_ICONO}</span>
+  <div class="ig-txt"><h2>${titulo}</h2><p>${texto}</p></div>
+  <a class="btn" href="${IG_URL}" target="_blank" rel="noopener">Seguir @${CONFIG.instagram}</a>
+</aside>`;
+}
+
 /**
  * opts: { titulo, descripcion, ruta, base, seccion, contenido, css, fragmento, jsonld }
  * - base: prefijo relativo hasta la raíz ('' o '../')
@@ -52,7 +64,7 @@ const PADRES = { 'compatibilidad/': ['Compatibilidad', 'compatibilidad'], 'lenor
 // Datos estructurados: sitio y organización en la portada, migas de pan en el resto.
 function datosEstructurados({ ruta, titulo, canonical, jsonld }) {
   const raiz = `${CONFIG.url}/`;
-  const org = { '@type': 'Organization', '@id': `${raiz}#org`, name: CONFIG.nombre, url: raiz };
+  const org = { '@type': 'Organization', '@id': `${raiz}#org`, name: CONFIG.nombre, url: raiz, ...(IG_URL ? { sameAs: [IG_URL] } : {}) };
   const datos = [];
   if (ruta === 'index.html') {
     datos.push({ '@type': 'WebSite', '@id': `${raiz}#web`, name: CONFIG.nombre, url: raiz, inLanguage: CONFIG.idioma, publisher: { '@id': org['@id'] } }, org);
@@ -90,7 +102,7 @@ export function pagina(opts) {
 <meta property="og:image:alt" content="${esc(titulo.split(' | ')[0])}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0F2E47">
+<meta name="theme-color" content="#0F2E47">${ruta === 'index.html' && CONFIG.verificacionFacebook ? `\n<meta name="facebook-domain-verification" content="${esc(CONFIG.verificacionFacebook)}">` : ''}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="${FUENTES}">
@@ -103,13 +115,14 @@ ${CONFIG.analytics && !fragmento ? analytics(CONFIG.analytics) : ''}`;
 <header class="top"><div class="wrap">
   <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
   <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span> Menú</button>
-  <nav class="nav" id="menu" aria-label="Secciones">${NAV.map(([href, txt, id]) => `<a href="${base}${href}"${id === seccion ? ' aria-current="page"' : ''}>${txt}</a>`).join('')}</nav>
+  <nav class="nav" id="menu" aria-label="Secciones">${NAV.map(([href, txt, id]) => `<a href="${base}${href}"${id === seccion ? ' aria-current="page"' : ''}>${txt}</a>`).join('')}${IG_URL ? `<a class="nav-ig" href="${IG_URL}" target="_blank" rel="noopener" aria-label="Instagram @${CONFIG.instagram}">${IG_ICONO}<span>Instagram</span></a>` : ''}</nav>
 </div></header>
 <script>(function(){var b=document.querySelector('.menu-btn');b.addEventListener('click',function(){var a=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',a);document.body.classList.toggle('menu-abierto',a);});})();</script>
 <main>${ruta === 'index.html' ? '' : `<div class="volver-zona"><a class="btn btn-2 volver" href="${base}index.html"><span aria-hidden="true">‹</span> Volver al inicio</a></div>`}${contenido}</main>
 <footer class="foot"><div class="wrap">
   <a class="brand" href="${base}index.html">${ESTRELLA}<span><b>${esc(CONFIG.nombre)}</b><small>${esc(CONFIG.lema)}</small></span></a>
   <nav aria-label="Pie">${NAV.map(([href, txt]) => `<a href="${base}${href}">${txt}</a>`).join('')}<a href="${base}privacidad.html">Privacidad</a></nav>
+  ${IG_URL ? `<a class="foot-ig" href="${IG_URL}" target="_blank" rel="noopener">${IG_ICONO}<span>Síguenos en Instagram: <b>@${CONFIG.instagram}</b></span></a>` : ''}
   <p style="margin:0">${esc(CONFIG.nombre)} calcula cada día la posición real del Sol, la Luna y los planetas, y a partir de ese cielo escribe el horóscopo de cada signo. Contenido de entretenimiento.</p>
   <p style="margin:0" class="mono">Actualizado: ${esc(actualizado)} (hora de ${esc(CONFIG.pais)})</p>
 </div></footer>

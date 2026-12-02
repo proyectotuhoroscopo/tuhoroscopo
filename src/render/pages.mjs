@@ -5,7 +5,7 @@ import CONFIG from '../../config.mjs';
 import { SIGNOS_ORDEN } from '../astro.mjs';
 import { SIGNOS, PLANETA_NOMBRE, PLANETA_SIMBOLO, ELEMENTO, CASA_TEMA } from '../data/signos.mjs';
 import { compatibilidad, resumen } from '../textgen.mjs';
-import { pagina, adSlot, esc, g } from './layout.mjs';
+import { pagina, adSlot, esc, g, bloqueInstagram } from './layout.mjs';
 import { ruedaAstral, dibujoLuna } from './svg.mjs';
 
 // Ilustraciones decorativas: si hay una versión pintada (.webp, .jpg o .png) se usa esa; si no, el SVG.
@@ -131,6 +131,7 @@ export function portada(ctx, opts = {}) {
   }).join('')}
   </div>
   ${adSlot('portada', 'ad-wide')}
+  ${bloqueInstagram('Síguenos en Instagram', 'Cada día publicamos el cielo, la Luna y los mensajes para los 12 signos. Súmate a la comunidad.')}
 </div></section>
 
 <section class="section" id="transitos"><div class="wrap">
@@ -212,6 +213,8 @@ export function paginaSigno(ctx, id, { manana = false } = {}) {
       ${retros.map((p) => `<li>${PLANETA_NOMBRE[p.body]} está retrógrado en ${N(p.signo)}.</li>`).join('')}
     </ul>
   </aside>
+
+  ${bloqueInstagram(`${s.nombre} en Instagram`, 'Recibe cada día tu mensaje y lo que trae el cielo. Síguenos y compártelo con quien quieras.')}
 
   <section class="section profile" style="padding-top:36px">
     <h2>Cómo es ${s.nombre}</h2>
