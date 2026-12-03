@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 28 de diciembre al 3 de enero de 2027",
+ "generado": "2026-12-03T17:11:07.250Z",
+ "signos": {
+  "aries": {
+   "titular": "Constancia ante todo",
+   "general": "Esta semana el Sol transita tu zona de carrera y metas, impulsando tu ambición profesional. El cuarto menguante del 30 de diciembre en tu área de pareja y asociaciones te invita a soltar viejas dinámicas y cerrar pendientes. Aprovecha el lunes y el martes para ordenar tus tareas cotidianas con mayor eficiencia.",
+   "amor": "La intensidad se apodera de tus vínculos más cercanos gracias a la influencia astral. Es un momento ideal para buscar profundidad y hablar con honestidad, dejando de lado la superficialidad.",
+   "dinero": "Tu capacidad de organización y enfoque se nota en el ámbito laboral. Muestra tus resultados con confianza y constancia.",
+   "salud": "El cansancio acumulado puede hacerse notar hacia el final de la semana, especialmente el sábado. Prioriza el descanso y aprende a bajar el ritmo cuando el cuerpo te lo pida.",
+   "consejo": "Suelta lo que no puedes controlar.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "tauro": {
+   "titular": "Momento de avanzar",
+   "general": "Los astros iluminan tu zona de expansión, estudios y viajes, invitándote a mirar más allá. El cuarto menguante del 30 de diciembre cae en tu casa de la rutina y la salud, facilitando el cierre de ciclos y el orden. Los días lunes y martes resultan especialmente favorables para conectar con actividades creativas y placenteras.",
+   "amor": "El clima afectivo se vuelve cálido y propicio para disfrutar de la compañía de quienes te rodean. Si te encuentras en busca de romance, mantén los ojos abiertos porque la complicidad puede surgir de forma inesperada.",
+   "dinero": "Un proyecto de índole creativa tiene el potencial de marchar sobre ruedas y dar frutos positivos. Apuesta por aquello que enciende tu entusiasmo.",
+   "salud": "Tu nivel de energía acompaña de manera óptima para incorporar nuevos hábitos saludables a tu día a día. Intenta mantener la calma, sobre todo hacia el domingo.",
+   "consejo": "Ordena tu espacio y se ordenará tu cabeza.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "geminis": {
+   "titular": "Equilibrio y ajustes",
+   "general": "La energía de la semana concentra su atención en tu sector de intimidad y recursos compartidos. El cuarto menguante del 30 de diciembre se da en tu casa de la creatividad y el romance, un momento perfecto para soltar expectativas y ordenar pendientes. El miércoles y el jueves son tus mejores jornadas para conectar con el disfrute y el entorno.",
+   "amor": "Las conversaciones cotidianas y el ámbito laboral pueden convertirse en escenarios de sorpresas románticas. Permítete expresar lo que sientes sin sobrepensar tanto.",
+   "dinero": "Trabajar desde la comodidad de tu hogar o resolver asuntos administrativos rinde mucho más de lo habitual. Administra tus recursos con prudencia.",
+   "salud": "Te invade un buen estado de ánimo y una vitalidad renovada para encarar los días. Aprovecha este impulso, pero recuerda reservar momentos para desconectar el martes.",
+   "consejo": "Rodéate de quien te suma.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "cancer": {
+   "titular": "La energía está de tu lado",
+   "general": "El Sol transita de lleno por tu zona de pareja y asociaciones, poniendo el foco en los vínculos cercanos. El cuarto menguante del 30 de diciembre en tu área del hogar te ayuda a ordenar la casa y soltar cargas familiares. El martes y el viernes se perfilan como tus jornadas más armónicas y dinámicas.",
+   "amor": "El romance cuenta con un respaldo excelente que favorece tanto a quienes están en pareja como a quienes buscan enamorarse. Es una etapa para reavivar la llama y mostrar tu afecto con total apertura.",
+   "dinero": "Una idea que compartas con colegas o socios puede abrirte puertas muy interesantes. Confía en tu intuición para tomar decisiones financieras acertadas.",
+   "salud": "Tu vitalidad se mantiene firme, siendo un período propicio para sumar movimiento físico a tu rutina. Cuida especialmente tu bienestar emocional el jueves.",
+   "consejo": "No todo lo urgente es importante.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "leo": {
+   "titular": "Tiempo de ordenar",
+   "general": "Esta semana la prioridad se instala en tu rutina, el trabajo diario y el cuidado personal. El cuarto menguante del 30 de diciembre en tu sector de la comunicación te invita a aclarar malos entendidos y cerrar trámites. El lunes y el jueves son ideales para avanzar con tus proyectos y conectar con los demás.",
+   "amor": "Necesitas sentirte seguro y contenido por las personas que te acompañan. Busca refugio en aquellos vínculos que te aportan paz y evita los dramas innecesarios.",
+   "dinero": "Tu esfuerzo constante comienza a dar frutos palpables y se abre una ventana favorable para negociaciones. Mantén la constancia en tus labores habituales.",
+   "salud": "Regálate momentos de pausa lejos de las pantallas y disfruta de un poco de aire libre. Presta atención a tu descanso, especialmente durante el domingo.",
+   "consejo": "Escucha más de lo que hablas.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "virgo": {
+   "titular": "Tiempo de cosechar",
+   "general": "El Sol transita por tu zona de romance, creatividad y disfrute, invitándote a pasarlo bien. El cuarto menguante del 30 de diciembre en tu casa del dinero te ayuda a revisar cuentas y soltar gastos innecesarios. El lunes y el martes son días excelentes, con la Luna en tu signo potenciando tu energía personal.",
+   "amor": "El coqueteo fluye con naturalidad y las charlas cotidianas adquieren un tono muy estimulante. Alguien cercano podría mostrarte un interés que no esperabas.",
+   "dinero": "Tu iniciativa y capacidad de acción impresionan a quienes te rodean. Canaliza toda esa energía en metas concretas y evita entrar en discusiones estériles.",
+   "salud": "Disfrutas de un gran caudal de ánimo y vitalidad para encarar tus jornadas. Asegúrate de descansar lo suficiente para no agotar tus reservas el domingo.",
+   "consejo": "Agradece algo antes de dormir.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "libra": {
+   "titular": "Constancia ante todo",
+   "general": "Esta semana el Sol transita tu casa cuatro, poniendo el foco en el hogar y la familia. El cuarto menguante del treinta de diciembre cae en tu primera casa, la de la identidad y la energía personal, lo que favorece soltar, ordenar y cerrar pendientes. Apóyate en el bienestar que te brindan los tuyos para transitar estos días.",
+   "amor": "Un detalle sencillo o una charla íntima fortalecen el vínculo afectivo de manera profunda. Disfruta de la compañía sin exigencias.",
+   "dinero": "Trabaja en silencio y con constancia. Lo que prepares ahora en tus recursos propios dará frutos sólidos más adelante.",
+   "salud": "Un poco de aire libre y pausas sin pantallas te ayudan a mantener el equilibrio físico y mental.",
+   "consejo": "Elige la paz antes que tener la razón.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "escorpio": {
+   "titular": "El cielo te acompaña",
+   "general": "Esta semana el Sol recorre tu casa tres, centrando tu atención en la comunicación y en tu entorno cercano. El cuarto menguante del treinta de diciembre se ubica en tu casa doce, invitándote al descanso y a la introspección para cerrar ciclos. Es un gran momento para ordenar tus pensamientos y prepararte para lo nuevo.",
+   "amor": "Te muestras con un magnetismo especial y las personas se acercan de forma natural. Es el momento ideal para mostrarte tal cual eres.",
+   "dinero": "Un proyecto en equipo puede despegar si todos colaboran hacia el mismo objetivo. Júpiter respalda tu carrera profesional.",
+   "salud": "Te sientes con muy buen ánimo y vitalidad durante estos días. Aprovecha este impulso, pero recuerda respetar tus momentos de pausa.",
+   "consejo": "Confía en el proceso, aunque todavía no veas el resultado.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "sagitario": {
+   "titular": "Tiempo de ordenar",
+   "general": "Esta semana el Sol transita tu casa dos, colocando el foco principal en el dinero y en tus recursos propios. El cuarto menguante del treinta de diciembre cae en tu casa once, la de los amigos y proyectos a futuro, lo que favorece soltar y ordenar tus metas. Es una etapa excelente para revisar qué deseas construir a largo plazo.",
+   "amor": "Pueden surgir momentos de complicidad muy especiales o sentimientos que prefieres guardar con discreción. Date el tiempo necesario para sentir.",
+   "dinero": "Tu carrera y tus ambiciones piden acción concreta de tu parte. Organiza tus prioridades financieras con cabeza fría.",
+   "salud": "Un poco de aire libre y pausas sin pantallas te ayudan a mantener el equilibrio. Cuida tus horas de descanso.",
+   "consejo": "Confía en el proceso, aunque todavía no veas el resultado.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "capricornio": {
+   "titular": "Tu momento de brillar",
+   "general": "Esta semana el Sol transita tu primera casa, renovando por completo tu identidad y tu energía personal. El cuarto menguante del treinta de diciembre se ubica en tu casa diez, la de la carrera y las metas, favoreciendo soltar lo que ya no sirve. Al ser tu temporada, recargas vitalidad y es el momento ideal para fijar tus propósitos.",
+   "amor": "El amor se disfruta en grupo y las salidas compartidas con amigos traen muy buenas sorpresas. Abre tu corazón a nuevos momentos.",
+   "dinero": "Capacitarte y adquirir nuevos conocimientos es la mejor inversión que puedes hacer en este momento.",
+   "salud": "Tu energía acompaña de maravilla, por lo que es un gran período para sumar movimiento y sostener hábitos saludables.",
+   "consejo": "Celebra los avances, por pequeños que sean.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "acuario": {
+   "titular": "Equilibrio y ajustes",
+   "general": "Esta semana el Sol recorre tu casa doce, poniendo el foco en el descanso y en la profunda introspección. El cuarto menguante del treinta de diciembre cae en tu casa nueve, la de los viajes, estudios y expansión, favoreciendo soltar y cerrar pendientes. Es una etapa para escuchar tu voz interna.",
+   "amor": "Un vínculo cercano puede brindarte un apoyo muy valioso también en el ámbito profesional o de proyectos. Cultiva la complicidad.",
+   "dinero": "Los temas vinculados a recursos compartidos o gestiones pendientes requieren de tu atención cuidadosa. Paciencia y constancia.",
+   "salud": "Tu energía se mantiene estable. Respeta tus horarios de sueño y de alimentación para no exigirte de más.",
+   "consejo": "Tu intuición sabe algo que tu mente todavía no.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "piscis": {
+   "titular": "La energía está de tu lado",
+   "general": "Esta semana el Sol transita tu casa once, centrando tu atención en los amigos y en los proyectos a futuro. El cuarto menguante del treinta de diciembre se ubica en tu casa ocho, la de la intimidad y los recursos compartidos, favoreciendo soltar y ordenar. Júpiter trae mejoras muy favorables en tu ambiente laboral.",
+   "amor": "Buscas conexiones genuinas con personas que te inspiren a crecer y a ver el mundo desde otra perspectiva. Comparte tus sueños.",
+   "dinero": "Las colaboraciones y los acuerdos son clave en este momento. Negocia con firmeza, claridad y apertura.",
+   "salud": "Te sientes con ánimo renovado y buena vitalidad. Aprovecha este buen estado, pero recuerda no descuidar el descanso.",
+   "consejo": "Tu palabra tiene valor: cuídala.",
+   "modelo": "gemini-3.5-flash-lite"
+  }
+ }
+}

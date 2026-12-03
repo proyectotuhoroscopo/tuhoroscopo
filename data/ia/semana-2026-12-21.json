@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 21 al 27 de diciembre de 2026",
+ "generado": "2026-12-03T17:14:06.965Z",
+ "signos": {
+  "aries": {
+   "titular": "Constancia ante todo",
+   "general": "Esta semana el ingreso del Sol en Capricornio el 21 de diciembre pone el foco en tu carrera y tus metas profesionales. La Luna llena del 23 de diciembre en Cáncer ilumina tu hogar y tu familia, trayendo definiciones emocionales muy necesarias. Aprovecha el impulso del fin de semana cuando la Luna visite tu zona de romance y creatividad.",
+   "amor": "Un tema de confianza en pareja se puede sanar si te animas a hablar con honestidad. Escucha con atención lo que el otro tiene para decir.",
+   "dinero": "El ritmo de trabajo será intenso y requerirá toda tu organización. Mantén la calma el jueves para no quemar energías de más.",
+   "salud": "Tu energía se mantiene pareja, pero es fundamental que respetes tus horarios de sueño y comida. No te exijas más de lo prudente.",
+   "consejo": "Una charla sincera puede cambiar por completo el rumbo de tu semana.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "tauro": {
+   "titular": "Momento de avanzar",
+   "general": "El Sol entra en Capricornio el 21 de diciembre para iluminar tu zona de viajes, estudios y expansión personal. Hacia el 23 de diciembre, la Luna llena en Cáncer remueve tu entorno cercano y la comunicación con quienes te rodean. El ingreso de Mercurio a Capricornio el 25 consolidará tus planes a futuro.",
+   "amor": "Si estás sin pareja, una persona con la que compartes intereses profundos podría aparecer de sorpresa. Permítete conocer gente nueva.",
+   "dinero": "Un proyecto creativo vinculado a tus pasiones puede tomar vuelo propio. Confía en tu criterio para tomar decisiones acertadas.",
+   "salud": "Tu vitalidad acompaña de excelente manera este período. Es un momento propicio para sumar movimiento y sostener hábitos saludables.",
+   "consejo": "Cuida cada una de tus palabras, porque hoy tienen un gran peso.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "geminis": {
+   "titular": "Tiempo de ordenar",
+   "general": "Con el Sol ingresando en Capricornio el 21 de diciembre, la atención se dirige hacia la intimidad y los recursos compartidos. El 23 de diciembre, la Luna llena en Cáncer trae claridad sobre tu economía y tus valores propios. El sábado será un día para descansar y tomar distancia de las obligaciones cotidianas.",
+   "amor": "Una atracción inesperada puede surgir en tu entorno laboral o durante tus tareas diarias. Déjate llevar por lo que sientes.",
+   "dinero": "Los asuntos vinculados a viviendas o bienes compartidos se empiezan a mover con fuerza. Es hora de tomar decisiones maduras.",
+   "salud": "Te sientes con buen ánimo y vitalidad durante estos días. Disfruta de este bienestar sin descuidar las horas de descanso.",
+   "consejo": "Establece límites claros pero llenos de afecto.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "cancer": {
+   "titular": "El cielo te acompaña",
+   "general": "El Sol llega a tu signo opuesto, Capricornio, el 21 de diciembre, poniendo el foco absoluto en tus vínculos de pareja y sociedades. El 23 de diciembre vivirás la Luna llena en tu propio signo, un momento culminante para tu identidad y tus proyectos personales. Disfruta plenamente de las jornadas de jueves y viernes con la Luna en casa.",
+   "amor": "Venus transita tu zona romántica, creando un escenario ideal para enamorarte o avivar la llama en tu relación.",
+   "dinero": "Los trámites y negociaciones avanzan con fluidez si mantienes una postura directa. Es una etapa propicia para ver frutos en tus finanzas.",
+   "salud": "La energía fluye de manera armónica, dándote claridad mental y física. Mantén el equilibrio entre actividad y relajación.",
+   "consejo": "Date un gusto especial esta semana, te lo mereces.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "leo": {
+   "titular": "La energía está de tu lado",
+   "general": "El Sol se instala en Capricornio el 21 de diciembre para activar tu rutina, el trabajo diario y tu bienestar general. La Luna llena del 23 de diciembre en Cáncer te invita a una pausa necesaria para el descanso y la introspección. El sábado, con la Luna ya en tu signo, recuperarás todo tu brillo.",
+   "amor": "El romance se disfruta mejor en la intimidad del hogar. Una cena tranquila superará a cualquier salida multitudinaria.",
+   "dinero": "Tu esfuerzo cotidiano comienza a dar resultados concretos y se perfila un buen momento para dialogar sobre mejoras económicas.",
+   "salud": "Cuentas con el impulso necesario para incorporar nuevas rutinas saludables en tu día a día. Escucha las señales de tu cuerpo.",
+   "consejo": "Recuerda que no todo lo urgente es verdaderamente importante.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "virgo": {
+   "titular": "Tiempo de cosechar",
+   "general": "El Sol ingresa en Capricornio el 21 de diciembre, iluminando tu sector de romance, creatividad y diversión. Hacia el 23 de diciembre, la Luna llena en Cáncer movilizará tus vínculos sociales y proyectos a futuro. El sábado será un día para bajar el ritmo y evitar exigencias innecesarias.",
+   "amor": "El coqueteo y la complicidad fluyen con naturalidad en tus conversaciones cotidianas. Alguien cercano te demostrará su interés.",
+   "dinero": "Tu iniciativa personal y capacidad de acción te abrirán puertas en el ámbito profesional. Toma la delantera con confianza.",
+   "salud": "Tu vitalidad se encuentra en un punto alto que te permite rendir en lo que te propones. No olvides reservar tiempo para desconectar.",
+   "consejo": "Pon límites con cariño y cuida tu espacio personal.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "libra": {
+   "titular": "Escucha antes de actuar",
+   "general": "A partir del 21 de diciembre, el Sol ingresa en tu casa del hogar y la familia, guiándote hacia el refugio de tus seres queridos. El día 23, la Luna llena en Cáncer ilumina tu zona de carrera y metas, trayendo claridad sobre tus logros profesionales. Hacia el 25, Mercurio también se instala en tu espacio doméstico para fomentar un diálogo sincero en casa.",
+   "amor": "En el plano afectivo buscas seguridad y gestos concretos más que promesas vacías. Es un buen momento para demostrar tu cariño con hechos cotidianos que fortalezcan el vínculo.",
+   "dinero": "Trabaja en silencio y con constancia. Lo que organices y prepares en este momento dará frutos sólidos más adelante.",
+   "salud": "Un poco de aire libre y pausas conscientes sin pantallas te ayudarán a mantener la armonía emocional.",
+   "consejo": "Suelta lo que no puedes controlar.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "escorpio": {
+   "titular": "Viento a favor",
+   "general": "Desde el 21 de diciembre, el Sol recorre tu casa de la comunicación, estimulando tu entorno cercano y las conversaciones importantes. La Luna llena del 23 de diciembre cae en tu zona de expansión, invitándote a explorar nuevos horizontes y cerrar ciclos de aprendizaje. Con la llegada de Mercurio a este mismo sector el día 25, tus palabras tendrán un impacto muy positivo.",
+   "amor": "Venus en tu signo te vuelve una presencia magnética y cautivadora. Tu atractivo natural está en su punto más alto, facilitando el romance y la conexión profunda.",
+   "dinero": "Un proyecto en equipo puede despegar con fuerza si todos reman hacia la misma dirección. Además, cuentas con un gran respaldo para impulsar tus ambiciones profesionales.",
+   "salud": "Procura descansar lo suficiente y evita sobrecargar tu mente con preocupaciones ajenas. Un buen descanso nocturno renovará tu vitalidad.",
+   "consejo": "Pide ayuda cuando la necesites, pues no tienes que cargar con todo tú solo.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "sagitario": {
+   "titular": "Paso a paso",
+   "general": "El 21 de diciembre el Sol entra en tu casa de los recursos propios, centrando tu atención en la estabilidad material. La Luna llena del 23 de diciembre ilumina tu zona de intimidad y recursos compartidos, trayendo importantes revelaciones emocionales. El 25, Mercurio se suma al sector financiero para ayudarte a planificar tus próximos movimientos con mayor claridad.",
+   "amor": "Es un momento propicio para sanar heridas afectivas del pasado antes de abrirle la puerta a una nueva ilusión. La honestidad contigo mismo será tu mejor guía.",
+   "dinero": "Tu ámbito laboral pide acción directa y determinación de tu parte. No esperes aprobaciones externas para demostrar lo que vales.",
+   "salud": "Mantén una energía estable respetando tus horarios de descanso y alimentación. Evita exigirte más allá de tus límites físicos.",
+   "consejo": "Antes de responder impulsivamente, respira profundo.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "capricornio": {
+   "titular": "Constancia ante todo",
+   "general": "El 21 de diciembre el Sol ingresa en tu propio signo, marcando el inicio de tu temporada y renovando por completo tu energía vital. La Luna llena del 23 de diciembre se posiciona en tu zona de parejas y asociaciones, trayendo definiciones clave en tus vínculos. Hacia el 25, Mercurio también llega a tu signo para potenciar tu capacidad de expresión y tus proyectos personales.",
+   "amor": "Una amistad cercana podría dar un giro inesperado y transformarse en algo más. Abre los ojos y mira con atención a tu círculo.",
+   "dinero": "Capacitarte y adquirir nuevos conocimientos es la mejor inversión que puedes hacer en esta etapa. Tu enfoque disciplinado te abrirá puertas.",
+   "salud": "Tu vitalidad se encuentra en ascenso, pero es importante que mantengas rutinas equilibradas. No descuides tus momentos de pausa.",
+   "consejo": "Pide ayuda: no tienes que poder con todo.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "acuario": {
+   "titular": "Tiempo de introspección",
+   "general": "A partir del 21 de diciembre, el Sol transita tu casa del descanso y la introspección, invitándote a bajar el ritmo. La Luna llena del 23 de diciembre ilumina tu zona de trabajo diario y salud, ayudándote a cerrar una etapa en tus rutinas. El día 25, Mercurio se une a este sector de cierre para favorecer la meditación y el orden interno.",
+   "amor": "Un vínculo cercano puede brindarte apoyo y comprensión también en el plano profesional. Valora la complicidad de quienes te rodean.",
+   "dinero": "Revisa cuentas pendientes, deudas o colaboraciones económicas. Es un momento muy favorable para reestructurar tus finanzas personales.",
+   "salud": "Te sientes con buen ánimo y momentos de gran vitalidad. Aprovecha para conectar contigo, pero asegúrate de dormir lo necesario.",
+   "consejo": "Antes de responder, respira.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "piscis": {
+   "titular": "La energía está de tu lado",
+   "general": "Desde el 21 de diciembre, el Sol ilumina tu casa de los proyectos a futuro y la vida social, conectándote con personas afines. La Luna llena del 23 de diciembre se despliega en tu zona de romance, creatividad y diversión, trayendo momentos de profunda alegría y definición emocional. El 25, Mercurio ingresa en tu sector grupal para potenciar el intercambio de ideas.",
+   "amor": "El amor puede sorprenderte a través de un viaje, un curso o nuevos espacios de socialización. Déjate llevar por la espontaneidad.",
+   "dinero": "Las alianzas y los acuerdos comerciales son clave en este periodo. Negocia con firmeza, pero mantén la flexibilidad para llegar a buenos entendimientos.",
+   "salud": "Tu energía acompaña muy bien tus propósitos, siendo un ciclo excelente para incorporar hábitos saludables y movimiento físico.",
+   "consejo": "Lo que no se dice con claridad, no se resuelve.",
+   "modelo": "gemini-3.5-flash-lite"
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 14 al 20 de diciembre de 2026",
+ "generado": "2026-12-03T17:06:09.801Z",
+ "signos": {
+  "aries": {
+   "titular": "Escucha antes de actuar",
+   "general": "Esta semana el Sol transita por tu novena casa, impulsando tu deseo de aventura, estudios y expansión. El cuarto creciente del 17 de diciembre se instala en tu du hashedPassword, enfocándose en el descanso y la introspección. Aprovecha el impulso del jueves 17 y viernes 18 para conectar con tu energía personal, mientras que el martes 15 será mejor tomarte las cosas con calma.",
+   "amor": "La pasión y la intimidad se intensifican notablemente en este período. El vínculo que compartes pide profundidad y honestidad, dejando de lado la superficialidad.",
+   "dinero": "Tu eficiencia laboral se hace notar y es un excelente momento para mostrar resultados concretos. Mantén el ritmo constante en tus tareas diarias.",
+   "salud": "Un poco de aire fresco y pausas sin pantallas te ayudarán a mantener el equilibrio mental. Cuida tus momentos de desconexión.",
+   "consejo": "Una charla sincera puede cambiar positivamente tu semana.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "tauro": {
+   "titular": "Paso a paso",
+   "general": "El Sol recorre tu octava casa durante estos días, centrando tu atención en la intimidad y los recursos compartidos. El cuarto creciente del 17 de diciembre ilumina tu undécima casa, estimulando tus proyectos a futuro y amistades. Disfruta de los buenos augurios del martes 15 y del domingo 20, y reserva el viernes 18 para ir con mayor tranquilidad.",
+   "amor": "Venus favorece de manera especial el terreno de la pareja y los vínculos cercanos. Es un momento propicio para formalizar acuerdos, reconciliarse o hacer planes compartidos.",
+   "dinero": "Un proyecto creativo puede traer gratificaciones inesperadas; apuesta por aquello que realmente te apasiona. Los recursos compartidos requieren atención cuidadosa.",
+   "salud": "El contacto con la naturaleza y las pausas conscientes te devolverán la armonía necesaria. Escucha las señales de tu cuerpo.",
+   "consejo": "Pon límites con cariño y firmeza.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "geminis": {
+   "titular": "Equilibrio y ajustes",
+   "general": "Esta semana cuentas con el Sol transitando tu séptima casa, poniendo el foco principal en la pareja y los socios. El cuarto creciente del 17 de diciembre cae en tu décima casa, invitándote a destrabar asuntos vinculados con tu carrera y metas. El lunes 14 y el jueves 17 serán jornadas muy favorables, mientras que el domingo 20 convendrá bajar el ritmo.",
+   "amor": "La comunicación fluye y puede surgir una atractiva conexión dentro de tu entorno cotidiano o laboral. Es tiempo de escuchar las necesidades del otro.",
+   "dinero": "Los temas relacionados con la vivienda o el hogar se mueven con dinamismo. Es un buen momento para tomar decisiones importantes sobre tu espacio vital.",
+   "salud": "Te sientes con un gran nivel de ánimo y vitalidad general. Aprovecha esta energía sin descuidar las horas necesarias de descanso.",
+   "consejo": "Suelta aquello que no puedes controlar.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "cancer": {
+   "titular": "El cielo te acompaña",
+   "general": "El Sol se encuentra recorriendo tu sexta casa, de modo que el foco se dirige hacia la rutina, el trabajo diario y el bienestar físico. El cuarto creciente del 17 de diciembre se ubica en tu novena casa, abriendo caminos hacia nuevos horizontes y aprendizajes. El martes 15 y el miércoles 16 se perfilan como días excelentes, mientras que el viernes 18 pide prudencia y calma.",
+   "amor": "Venus en tu zona de romance trae una etapa ideal para enamorarte o reavivar la llama con tu pareja. Las muestras de afecto sinceras se multiplican.",
+   "dinero": "Los trámites y las negociaciones avanzan de manera fluida si mantienes una postura clara y directa. La expansión económica comienza a dar frutos.",
+   "salud": "Tu vitalidad acompaña perfectamente para incorporar nuevos hábitos saludables y sumar movimiento a tus días. La constancia será tu aliada.",
+   "consejo": "Tu intuición sabe algo que tu mente todavía no termina de comprender.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "leo": {
+   "titular": "La energía está de tu lado",
+   "general": "Esta semana el Sol transita por tu quinta casa, llenando de entusiasmo tu vida creativa, romántica y recreativa. El cuarto creciente del 17 de diciembre activa tu octava casa, pidiéndote acción en temas de intimidad y recursos compartidos. Disfruta plenamente del jueves 17 y del viernes 18, y sé paciente durante el miércoles 16.",
+   "amor": "El romance se disfruta mejor en la intimidad del hogar; una cena especial valdrá mucho más que cualquier salida pública. Demuestra tu afecto con gestos genuinos.",
+   "dinero": "Es importante cuidar tus finanzas y evitar los gastos impulsivos derivados de momentos de entusiasmo. Mantén el foco en tus prioridades presupuestarias.",
+   "salud": "La energía vital te acompaña con fuerza, siendo un periodo propicio para iniciar actividades físicas que te diviertan. Escucha las necesidades de tu cuerpo.",
+   "consejo": "Una charla sincera puede cambiar tu perspectiva semanal.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "virgo": {
+   "titular": "Tiempo de ordenar",
+   "general": "El Sol ilumina tu cuarta casa durante este ciclo, orientando tus prioridades hacia el hogar, la familia y las bases emocionales. El cuarto creciente del 17 de diciembre se posiciona en tu séptima casa, ideal para destrabar asuntos pendientes con socios o pareja. El lunes 14 y el domingo 20 te traerán grandes momentos, reservando el sábado 19 para la pausa.",
+   "amor": "Las palabras dulces y atentas son tu mejor herramienta para conectar profundamente. Un mensaje oportuno puede transformar por completo un vínculo.",
+   "dinero": "Cuentas con la iniciativa necesaria para ir por lo que deseas en el ámbito profesional y laboral. Tu capacidad de organización rinde frutos visibles.",
+   "salud": "Mantén una energía estable respetando tus horarios de sueño y alimentación sin exigirte de más. El descanso consciente es indispensable.",
+   "consejo": "Confía en tu voz interior para tomar decisiones acertadas.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "libra": {
+   "titular": "Prioriza tu bienestar cotidiano",
+   "general": "Con el Sol y Mercurio en tu zona de comunicación, las ideas fluyen con claridad en tu entorno cercano. El Cuarto creciente del 17 de diciembre en Piscis te invita a organizar mejor tus tareas diarias y salud. Es un momento ideal para destrabar asuntos laborales que se sentían estancados.",
+   "amor": "Un pequeño detalle material o un regalo especial será la clave para fortalecer el vínculo con quien quieres. Aprovecha los momentos compartidos para profundizar la complicidad.",
+   "dinero": "Es tiempo de trabajar en silencio y con paciencia. Lo que prepares ahora con dedicación dará sus mejores frutos en el futuro cercano.",
+   "salud": "Mantén una energía constante respetando tus horarios de sueño y alimentación. No te exijas más de lo necesario y escucha a tu cuerpo.",
+   "consejo": "Pide ayuda cuando la necesites, no tienes que cargar con todo solo.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "escorpio": {
+   "titular": "Brilla con luz propia",
+   "general": "Venus en tu signo realza tu encanto natural mientras el Sol ilumina tu sector de recursos propios. El 17 de diciembre, la Luna en Cuarto creciente activa tu área de romance y creatividad, impulsándote a expresar lo que sientes. Aprovecha la expansión que Júpiter ofrece actualmente en tus metas profesionales.",
+   "amor": "Te sientes especialmente atractivo y las personas se acercan a ti de forma natural. Simplemente muéstrate tal cual eres para atraer lo que mereces.",
+   "dinero": "Un proyecto en equipo puede despegar con éxito si todos mantienen la misma dirección. Tu carrera profesional se encuentra en una etapa de avances significativos.",
+   "salud": "Gozas de buena vitalidad y un ánimo renovado para enfrentar tus días. No descuides el descanso necesario para mantener este ritmo.",
+   "consejo": "Tu palabra tiene mucho valor, úsala con sabiduría.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "sagitario": {
+   "titular": "Tu momento de renovación",
+   "general": "Con el Sol y Mercurio en tu signo, irradias una vitalidad especial para definir tus propósitos personales. El Cuarto creciente del 17 de diciembre pone el foco en asuntos familiares o del hogar que requieren resolución inmediata. Es tu temporada para recargar energía y fijar metas claras de cara al futuro.",
+   "amor": "Es una etapa propicia para sanar viejas heridas afectivas del pasado. Solo cerrando esos ciclos podrás abrir la puerta a nuevas oportunidades sentimentales.",
+   "dinero": "La presencia de Marte te brinda la ambición necesaria para destacar en tu entorno laboral. Ve tras ese ascenso o reconocimiento que tanto deseas.",
+   "salud": "Tu ánimo es elevado y te sientes con la fuerza necesaria para todo. Recuerda equilibrar esa intensidad con momentos de calma y desconexión.",
+   "consejo": "Antes de responder a una provocación, respira profundamente.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "capricornio": {
+   "titular": "Reflexión y nuevas metas",
+   "general": "Mientras el Sol transita tu zona de introspección, es natural que busques momentos de soledad y descanso profundo. El 17 de diciembre, el Cuarto creciente en Piscis activa tu comunicación, facilitando conversaciones importantes con personas cercanas. Usa este tiempo para planificar tus pasos con calma antes de actuar.",
+   "amor": "Una relación de amistad podría transformarse en algo más profundo e inesperado. Mira con atención a las personas que ya forman parte de tu círculo social.",
+   "dinero": "La mejor inversión que puedes realizar en este momento es en tu propia capacitación. Adquirir nuevos conocimientos te abrirá puertas laborales muy interesantes.",
+   "salud": "Busca mantener una rutina equilibrada sin sobrepasarte en tus responsabilidades. El respeto por tus ritmos biológicos será fundamental esta semana.",
+   "consejo": "Duerme bien para que puedas decidir con mayor claridad.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "acuario": {
+   "titular": "Proyectos compartidos y finanzas",
+   "general": "El foco de estos días se encuentra en tus amistades y en los proyectos que planeas a futuro. La fase de Cuarto creciente el 17 de diciembre te motiva a poner orden en tus recursos y valorar más tu trabajo. Aprovecha el respaldo de Júpiter para fortalecer los vínculos con tus socios o pareja.",
+   "amor": "Tu imagen pública y tu vida amorosa se entrelazan de manera positiva esta semana. Alguien te admira profundamente por tus logros y por quién eres realmente.",
+   "dinero": "Asuntos relacionados con dinero de terceros o recursos compartidos podrían requerir tu atención. Es un buen momento para dialogar sobre finanzas comunes.",
+   "salud": "Te sientes con vitalidad y buen ánimo para cumplir con tus compromisos. Asegúrate de no agotar tus reservas de energía y descansa lo suficiente.",
+   "consejo": "Un buen descanso es la base para tomar mejores decisiones.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "piscis": {
+   "titular": "Liderazgo y avance personal",
+   "general": "Con el Sol en tu zona profesional, tu visibilidad en el trabajo aumenta y tus metas se vuelven más claras. El Cuarto creciente del 17 de diciembre ocurre en tu signo, marcando un punto de acción directa para tu crecimiento individual. Es una semana clave para demostrar tu capacidad y tomar las riendas.",
+   "amor": "El amor podría presentarse a través de un viaje, un curso o incluso en el entorno digital. Mantén una actitud abierta hacia personas que provienen de entornos diferentes al tuyo.",
+   "dinero": "Si surge una competencia o desafío con un socio, responde con estrategia y calma. Júpiter trae mejoras notables en tu ambiente de trabajo diario.",
+   "salud": "Tu energía te acompaña para iniciar o sostener nuevos hábitos saludables. Es un período ideal para sumar algo de movimiento físico a tu rutina.",
+   "consejo": "Tómate un momento para respirar antes de dar una respuesta importante.",
+   "modelo": "gemini-3-flash-preview"
+  }
+ }
+}

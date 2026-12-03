@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 7 al 13 de diciembre de 2026",
+ "generado": "2026-12-03T16:40:03.498Z",
+ "signos": {
+  "aries": {
+   "titular": "Nuevos rumbos en puerta",
+   "general": "Esta semana el Sol transita tu zona de viajes, estudios y expansión, impulsando tu deseo de aprender y explorar horizontes. La Luna nueva del 8 de diciembre cae precisamente en este sector, marcando un momento ideal para sembrar intenciones y dar inicio a proyectos educativos o aventuras. Hacia el final de la semana, Saturno y Neptuno retoman su marcha directa en tu signo, invitándote a consolidar tu identidad con madurez y sensibilidad.",
+   "amor": "La intensidad se apodera de tus vínculos afectivos gracias a la influencia astral. Es una etapa excelente para buscar conexiones profundas y dejar de lado las conversaciones superficiales.",
+   "dinero": "Las demandas laborales son intensas y constantes, por lo que requieres de una buena planificación diaria. Organiza tus tareas pendientes para evitar el desgaste físico y mental.",
+   "salud": "Regálate momentos de desconexión total y disfruta del aire libre para recargar tus energías vitales. Las pausas sin pantallas te ayudarán a encontrar la calma que buscas.",
+   "consejo": "Usa tus palabras con sabiduría porque tienen un gran poder.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "tauro": {
+   "titular": "Profundizar en lo compartido",
+   "general": "El tránsito del Sol por tu zona de intimidad y recursos compartidos te invita a mirar hacia adentro durante estos días. La Luna nueva del 8 de diciembre llega a este mismo espacio para ofrecerte un nuevo comienzo en asuntos financieros conjuntos y lazos profundos. Toma las cosas con calma especialmente al inicio de la semana y aprovecha el fin de semana para conectar con tu bienestar.",
+   "amor": "El clima estelar favorece enormemente a la pareja y a las asociaciones cercanas. Es un periodo muy propicio para formalizar compromisos, sanar diferencias del pasado o planificar el futuro juntos.",
+   "dinero": "Mantén la prudencia y evita asumir riesgos innecesarios o gastos impulsivos con tus ahorros. La mejor estrategia ahora es la cautela y la observación.",
+   "salud": "Tu vitalidad se encuentra en un buen momento para incorporar dinámicas saludables a tu rutina diaria. Sostener un hábito nuevo te resultará más sencillo si lo haces con constancia.",
+   "consejo": "Rodéate siempre de personas que aporten tranquilidad a tu vida.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "geminis": {
+   "titular": "Acuerdos y nuevos comienzos",
+   "general": "Las relaciones de pareja y las asociaciones comerciales cobran absoluto protagonismo con el Sol recorriendo tu sector correspondiente. La llegada de la Luna nueva el 8 de diciembre te brinda la oportunidad perfecta para iniciar una nueva etapa en tus vínculos más cercanos. Hacia el fin de semana, busca un espacio de tranquilidad para procesar los cambios que se avecinan en tu entorno.",
+   "amor": "El afecto se demuestra en los pequeños detalles cotidianos y en la disposición para acompañar al otro. Estar presente de forma genuina fortalecerá los lazos más importantes.",
+   "dinero": "Los asuntos vinculados a la vivienda o al espacio compartido requieren de tu atención y decisiones firmes. Es un buen momento para ordenar tus bases y buscar estabilidad.",
+   "salud": "Necesitas equilibrar tu mente hiperactiva con momentos de descanso en contacto con la naturaleza. Apagar los dispositivos por un rato renovará tu energía por completo.",
+   "consejo": "Mantén tu entorno ordenado para clarificar tus pensamientos.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "cancer": {
+   "titular": "Organización y bienestar diario",
+   "general": "Esta semana el foco se instala de lleno en tu rutina, el trabajo cotidiano y el cuidado de la salud. La Luna nueva del 8 de diciembre en este sector te anima a replantear tus hábitos y sembrar intenciones de orden para lo que viene. El lunes y el miércoles serán jornadas muy favorables para conectar con la creatividad y el disfrute personal.",
+   "amor": "La energía romántica se eleva considerablemente, propiciando momentos ideales para enamorarte o avivar la llama. Muéstrate tal como eres y deja que el afecto fluya sin miedos.",
+   "dinero": "La claridad mental te permitirá resolver trámites y negociaciones de manera favorable. Aprovecha este ciclo para estructurar tus recursos y potenciar tus proyectos laborales.",
+   "salud": "Tu nivel de energía se mantiene estable, pero es fundamental que respetes tus horas de descanso. No te sobreexijas con las obligaciones y cuida tus momentos de alimentación.",
+   "consejo": "Comunica lo que sientes porque lo callado no se resuelve.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "leo": {
+   "titular": "Brillo creativo y romance",
+   "general": "La energía de esta semana te invita a conectar con la alegría, la expresión creativa y los romances gracias al Sol en tu casa asociada. La Luna nueva del 8 de diciembre en este mismo espacio abre una puerta fantástica para iniciar proyectos lúdicos o renovar tu pasión. Recuerda tomarte el sábado con calma para procesar el inicio de la retrogradación de Júpiter en tu signo.",
+   "amor": "Buscas refugio en la complicidad y la paz emocional, alejándote por completo del drama innecesario. Rodéate de quienes te brinden contención sincera y afecto genuino.",
+   "dinero": "Tu capacidad de acción se activa con fuerza en el ámbito económico, favoreciendo las negociaciones. Es un periodo oportuno para buscar nuevas fuentes de ingresos o revalorizar tu trabajo.",
+   "salud": "Te sientes con un gran entusiasmo y una vitalidad renovada que contagia a los demás. Disfruta de este impulso sin descuidar los momentos necesarios de reposo.",
+   "consejo": "Una pequeña acción concreta vale más que mil planes complejos.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "virgo": {
+   "titular": "Bases firmes en el hogar",
+   "general": "El tránsito del Sol por tu zona hogareña dirige tu atención hacia la familia y los espacios íntimos. La Luna nueva del 8 de diciembre en este sector te invita a renovar las energías de tu casa y plantar nuevas semillas de convivencia. Jueves y viernes se perfilan como días excelentes para disfrutar de momentos de esparcimiento y creatividad.",
+   "amor": "La comunicación cotidiana se llena de coqueteo y complicidad con personas de tu entorno cercano. Alguien especial podría sorprenderte con gestos que despiertan tu interés.",
+   "dinero": "Tu empuje personal destaca en cada tarea que emprendes, atrayendo buenos resultados. Canaliza toda esa energía en metas precisas y evita desgastarte en discusiones menores.",
+   "salud": "Disfrutas de un buen caudal de ánimo y bienestar físico para encarar las responsabilidades. Asegúrate de alternar la actividad con espacios dedicados al descanso mental.",
+   "consejo": "Confía plenamente en el proceso, incluso cuando los frutos tarden en verse.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "libra": {
+   "titular": "Nuevas formas de comunicarte",
+   "general": "El Sol y Mercurio iluminan tu área de la comunicación, favoreciendo el diálogo en tu entorno cercano durante toda la semana. La Luna nueva del 8 de diciembre es el momento ideal para iniciar proyectos de escritura o estudio que tenías pendientes. Con el avance directo de Saturno y Neptuno los días 10 y 12, tus relaciones personales ganan claridad y estructura.",
+   "amor": "Buscarás gestos sólidos que respalden las palabras que recibes de los demás. El avance de los planetas en tu zona de pareja ayuda a disipar dudas y fortalecer los compromisos mutuos.",
+   "dinero": "Con Venus en tu zona de recursos propios, valorarás más tu esfuerzo y lo que posees. Cuida la discreción en tus planes futuros, especialmente a partir del 12 cuando Júpiter comience a retrogradar.",
+   "salud": "Marte te invita a la introspección y a buscar momentos de silencio reparador. Necesitas desconectarte de las pantallas con frecuencia para recuperar tu centro y descansar profundamente.",
+   "consejo": "Escucha con atención antes de dar una respuesta.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "escorpio": {
+   "titular": "Brillo propio y renovación",
+   "general": "Esta semana el foco se traslada a tus recursos y valores personales con el Sol recorriendo Sagitario. La Luna nueva del 8 de diciembre marca un nuevo ciclo para organizar tus prioridades y talentos naturales. Con Saturno y Neptuno retomando su marcha directa el 10 y 12, tu rutina diaria y bienestar encuentran un ritmo más ordenado.",
+   "amor": "Venus en tu signo potencia tu carisma y te hace sentir más seguro de tu identidad. Es un excelente período para mostrarte tal cual eres, permitiendo que los demás aprecien tu verdadera esencia.",
+   "dinero": "El trabajo en equipo será fundamental para alcanzar tus metas profesionales a largo plazo. Aunque Júpiter retrograde el 12 en tu zona de carrera, los esfuerzos previos comenzarán a rendir sus frutos.",
+   "salud": "Te sientes con una vitalidad renovada gracias al movimiento planetario en tu zona de autocuidado. Mantén el ánimo alto pero no ignores las señales de cansancio que emita tu cuerpo.",
+   "consejo": "Reconoce y valora tus propios logros personales.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "sagitario": {
+   "titular": "Tu momento de renovarte",
+   "general": "Con el Sol y Mercurio en tu signo, tu energía vital se encuentra en su punto más alto de la temporada. La Luna nueva del 8 de diciembre en tu propia casa es el evento ideal para sembrar intenciones personales y renovar tu imagen. A partir del 10 de diciembre, Saturno directo en tu zona creativa te permitirá dar forma real a tus pasiones.",
+   "amor": "Es posible que prefieras mantener ciertos sentimientos en la intimidad por ahora para procesarlos mejor. Date el tiempo necesario antes de compartir tus emociones más profundas con el mundo exterior.",
+   "dinero": "Marte en tu sector profesional te impulsa a buscar mayor visibilidad y liderazgo en lo que haces. Es una etapa de ambición positiva donde tu determinación será la mejor herramienta de progreso.",
+   "salud": "Aprovecha este impulso solar para establecer hábitos de vida mucho más activos y dinámicos. Tu cuerpo responderá bien al movimiento físico, siempre que respetes rigurosamente tus horas de sueño.",
+   "consejo": "Define tus metas personales con total claridad.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "capricornio": {
+   "titular": "Reflexión y nuevos comienzos",
+   "general": "El tránsito solar por tu zona de introspección te invita a bajar el ritmo y mirar hacia tu interior esta semana. La Luna nueva del 8 de diciembre es propicia para cerrar ciclos y prepararte espiritualmente para tu próximo ciclo. Los días 10 y 12 de diciembre, Saturno y Neptuno traen alivio y mayor orden a tus temas familiares.",
+   "amor": "Las actividades sociales con amigos serán tu mejor refugio y fuente de alegría durante estos días. Disfrutar del tiempo compartido sin presiones externas te ayudará a relajarte y conectar mejor con los otros.",
+   "dinero": "Surgen oportunidades interesantes relacionadas con el aprendizaje o proyectos que traspasan tus fronteras habituales. Mantén una mirada amplia sobre tus recursos compartidos ante el cambio de marcha de Júpiter el día 12.",
+   "salud": "Es un período favorable para incorporar disciplinas que unan el bienestar del cuerpo con el de la mente. Tu equilibrio general mejorará si logras balancear tus responsabilidades con momentos de ocio.",
+   "consejo": "Confía plenamente en los procesos de tu intuición.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "acuario": {
+   "titular": "Proyectos en comunidad",
+   "general": "El Sol en Sagitario pone el énfasis en tus amistades y metas compartidas durante toda esta semana. El 8 de diciembre, la Luna nueva te ofrece la oportunidad de iniciar un proyecto grupal con bases sólidas y visión de futuro. Con Saturno y Neptuno directos desde el 10 y 12, tu comunicación con el entorno cercano será más fluida.",
+   "amor": "Un vínculo afectivo podría tener una influencia muy positiva en tus metas de vida actuales. La retrogradación de Júpiter el 12 en tu zona de pareja sugiere revisar compromisos previos con total honestidad.",
+   "dinero": "Es un momento oportuno para revisar tus compromisos financieros y reestructurar cualquier acuerdo que esté pendiente. Tu visión estratégica te permitirá manejar con éxito los recursos que compartes con terceras personas.",
+   "salud": "Mantener una rutina estable de alimentación y descanso será la clave para sostener tu rendimiento diario. No te exijas más de lo necesario y aprende a escuchar lo que tu cuerpo necesita.",
+   "consejo": "El apoyo de tus amigos es un recurso valioso.",
+   "modelo": "gemini-3-flash-preview"
+  },
+  "piscis": {
+   "titular": "Crecimiento y metas claras",
+   "general": "Tu carrera y ambiciones profesionales cobran un gran protagonismo bajo la influencia del Sol en Sagitario. La Luna nueva del 8 de diciembre es el punto de partida ideal para lanzar nuevas iniciativas laborales. Desde el 10 de diciembre, el avance directo de Saturno te ayudará a estabilizar tus recursos y economía personal.",
+   "amor": "Las relaciones se benefician de una comunicación abierta y de establecer acuerdos mutuos muy claros. Podrías sentir una conexión especial con personas de otros entornos o a través de intereses intelectuales comunes.",
+   "dinero": "Marte favorece las negociaciones y los pactos con socios o colaboradores cercanos durante esta semana. Júpiter comienza a retrogradar el 12 en tu sector de trabajo, invitándote a revisar tus tareas cotidianas con mucha paciencia.",
+   "salud": "Tu vitalidad se mantiene constante, lo que te permite sostener y disfrutar de nuevos hábitos de ejercicio. No descuides el equilibrio necesario entre tus responsabilidades externas y tu bienestar personal.",
+   "consejo": "Persevera en tus objetivos con mucha paciencia.",
+   "modelo": "gemini-3-flash-preview"
+  }
+ }
+}
