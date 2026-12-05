@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "generado": "2026-12-05T04:05:47.863Z",
+ "signos": {
+  "aries": {
+   "titular": "Cuentas claras y calma interior",
+   "general": "Con la Luna menguante y Venus en tu casa de recursos compartidos, es un momento propicio para saldar cuentas o dialogar sobre acuerdos pendientes con serenidad. La fase lunar te invita a soltar tensiones y buscar equilibrio antes de iniciar nuevas metas. Además, Júpiter desde Leo sigue impulsando tu faceta más creativa y expresiva.",
+   "amor": "Una conversación sincera te permitirá disipar dudas y reconstruir la confianza mutua.",
+   "dinero": "Marte en tu sector laboral potencia tu disciplina; muestra tus avances con hechos concretos.",
+   "salud": "Tu cuerpo te pide bajar el ritmo: regálate una pausa, escucha música suave y descansa temprano.",
+   "consejo": "No permitas que lo urgente opaque lo verdaderamente importante."
+  },
+  "tauro": {
+   "titular": "Encuentros que transforman tu mirada",
+   "general": "La Luna menguante ilumina tu sector de relaciones e invita a observar qué te están reflejando las personas cercanas. Es un día para armonizar lo que entregas y lo que recibes sin desgastarte. La energía del cielo sugiere reposo reflexivo antes de abrir un nuevo ciclo.",
+   "amor": "Venus en tu zona de pareja propicia la ternura, los planes a futuro y la reconciliación sincera.",
+   "dinero": "Mantén la prudencia con tus gastos y evita tomar decisiones financieras arriesgadas el día de hoy.",
+   "salud": "Bebe suficiente agua y toma breves pausas conscientes para no acumular tensiones en el cuerpo.",
+   "consejo": "Valora cada pequeño paso que has dado hasta hoy."
+  },
+  "geminis": {
+   "titular": "Pequeños ajustes para tu bienestar",
+   "general": "Tu día fluirá mejor si ordenas tus prioridades y no te sobrecargas de tareas cotidianas. La Luna menguante transitando tu casa de las rutinas te sugiere simplificar hábitos para ganar vitalidad. Recuerda que pequeñas mejoras constantes generan grandes transformaciones a largo plazo.",
+   "amor": "Un gesto amable o una mirada atenta dentro de tu cotidianidad puede encender una chispa especial.",
+   "dinero": "Concentrarte en tus labores desde la tranquilidad de tu hogar te permitirá rendir al máximo.",
+   "salud": "Sal a respirar aire fresco y desconéctate un rato de los dispositivos electrónicos.",
+   "consejo": "Reconoce y celebra tus progresos cotidianos."
+  },
+  "cancer": {
+   "titular": "Inspiración y afecto sincero",
+   "general": "La Luna menguante y Venus transitan tu casa del romance y los talentos, potenciando tu carisma natural. Aprovecha para dedicarle tiempo a aquello que despierte tu alegría y te haga sentir pleno. Es una jornada para disfrutar sin prisa mientras el ciclo lunar se va cerrando.",
+   "amor": "Venus realza tu magnetismo personal, abriendo un espacio perfecto para reconectar o vivir momentos cómplices.",
+   "dinero": "Tu capacidad comunicativa está activa gracias a Marte; comparte tus propuestas con claridad y confianza.",
+   "salud": "Te acompaña una sensación de vitalidad serena, ideal para mantener tus rutinas de bienestar.",
+   "consejo": "Rodéate de personas que aporten luz y tranquilidad a tu vida."
+  },
+  "leo": {
+   "titular": "Refugio íntimo y calidez hogareña",
+   "general": "El foco del día se traslada hacia tu espacio personal y tu entorno familiar. Con la Luna menguante y Venus en tu casa del hogar, encontrarás bienestar al ordenar tus espacios y compartir con quienes te dan contención. Mientras tanto, Júpiter en tu signo continúa brindándote una visión expansiva de la vida.",
+   "amor": "Busca la complicidad que te ofrece calma y evita engancharte en dramas innecesarios.",
+   "dinero": "Marte dinamiza tu zona de ingresos, animándote a valorar tus talentos y buscar alternativas provechosas.",
+   "salud": "Dedica la tarde a desconectar del ruido exterior, tomar una infusión caliente y descansar profundo.",
+   "consejo": "Camina a tu propio ritmo sin medirte con nadie más."
+  },
+  "virgo": {
+   "titular": "Claridad en tus palabras y acciones",
+   "general": "Tu curiosidad y rapidez mental están especialmente afinadas hoy. La Luna menguante en tu casa de la comunicación te ayuda a expresar lo que sientes con empatía y tacto. Es un momento propicio para resolver malentendidos pendientes y ordenar tus pensamientos con calma.",
+   "amor": "Un mensaje afectuoso en el instante indicado puede acercarte mucho a quien te interesa.",
+   "dinero": "Con Marte en tu signo tienes iniciativa de sobra; enfócala en un propósito claro y evita discusiones laborales.",
+   "salud": "Tienes buena energía corporal, así que aprovéchala para salir a caminar o ejercitarte con moderación.",
+   "consejo": "Recuerda que tus palabras tienen el poder de construir."
+  },
+  "libra": {
+   "titular": "Valora lo que eres y posees",
+   "general": "La Luna menguante activa tu área de recursos propios, invitándote a revisar cómo gestionas tus prioridades y tu autoestima. Es un excelente momento para simplificar gastos y reconocer tu verdadero valor. Mientras el ciclo lunar concluye, busca serenar tus pensamientos antes de actuar.",
+   "amor": "Los gestos cotidianos y los detalles de cariño sincero fortalecerán el vínculo que estás cuidando.",
+   "dinero": "Trabaja de manera reservada y constante; los planes que prepares con paciencia darán frutos sólidos.",
+   "salud": "Haz una pausa para estirar el cuerpo y respirar hondo, liberando la tensión acumulada en la espalda.",
+   "consejo": "Respira un momento antes de emitir cualquier opinión."
+  },
+  "escorpio": {
+   "titular": "Renovación personal y magnetismo sereno",
+   "general": "La Luna menguante transita por tu signo junto a Venus, regalándote una presencia magnética y una profunda intuición. Aunque la energía invita al recogimiento previo a la Luna nueva, sientes la fuerza para definir qué cambios deseas en tu vida. Es una ocasión propicia para mimarte y atender tus necesidades auténticas.",
+   "amor": "Tu autenticidad resulta cautivadora; muéstrate tal como eres y deja que la cercanía fluya naturalmente.",
+   "dinero": "Tus redes de amigos y colegas pueden sugerirte proyectos interesantes; mantén abiertos tus canales de diálogo.",
+   "salud": "Es una jornada favorable para incorporar un hábito saludable que te devuelva el equilibrio.",
+   "consejo": "Hablar a tiempo evita confusiones futuras."
+  },
+  "sagitario": {
+   "titular": "Cierre de ciclos y reflexión",
+   "general": "Con el Sol en tu signo estás renovando intenciones anuales, pero la Luna menguante en tu casa doce te invita primero a soltar cargas viejas. Haz un balance silencioso de lo aprendido y regálate tiempo a solas. Dejar atrás lo que ya no te suma te dará el impulso necesario para lo que viene.",
+   "amor": "Permítete perdonar o soltar recuerdos pasados para recibir el amor con el corazón liviano.",
+   "dinero": "Marte en tu sector profesional exige decisión; avanza con paso seguro en tus metas prioritarias.",
+   "salud": "Tu cuerpo agradecerá que reduzcas el ritmo y te dediques a dormir las horas necesarias.",
+   "consejo": "Despejar tu entorno te ayudará a despejar tu mente."
+  },
+  "capricornio": {
+   "titular": "Lazos comunitarios y proyectos compartidos",
+   "general": "La Luna menguante y Venus armonizan tu casa de amistades y anhelos futuros, recordándote el valor de apoyarte en los demás. Un reencuentro o una charla sincera con amigos te brindará una nueva perspectiva sobre tus metas. Aprovecha la jornada para cultivar vínculos sanos sin exigirte de más.",
+   "amor": "Un lazo de amistad puede revelar una complicidad más profunda si te abres a la posibilidad.",
+   "dinero": "Nuevos horizontes de estudio o contactos a distancia pueden abrirte perspectivas interesantes de crecimiento.",
+   "salud": "Cuentas con una energía positiva para ejercitarte al aire libre o emprender una caminata revitalizante.",
+   "consejo": "Descansar adecuadamente te permitirá tomar decisiones más acertadas."
+  },
+  "acuario": {
+   "titular": "Claridad en tus metas profesionales",
+   "general": "La Luna menguante y Venus destacan tu zona de metas y vida pública, otorgándote gracia y diplomacia para tratar con colegas o superiores. Es una jornada adecuada para evaluar tus logros recientes y afinar los detalles de tus aspiraciones. Busca el balance entre el deber y tu vida interior.",
+   "amor": "El apoyo de una persona especial puede ser el estímulo que necesitas para avanzar con seguridad.",
+   "dinero": "Buen momento para revisar acuerdos financieros conjuntos, pólizas o pagos pendientes con serenidad.",
+   "salud": "Mantén una rutina ordenada y respeta tus pausas para comer sin prisa.",
+   "consejo": "Establece tus límites personales con amabilidad y firmeza."
+  },
+  "piscis": {
+   "titular": "Horizontes nuevos y mente abierta",
+   "general": "La Luna menguante en un signo afín te invita a ampliar tu visión del mundo y buscar inspiración en lecturas o filosofías que te renueven. Salir un poco de lo convencional te ayudará a encontrar respuestas a dudas recientes. Permítete contemplar el panorama general sin enredarte en los detalles.",
+   "amor": "Conversaciones con personas de otros entornos o con ideas distintas te resultarán sumamente atractivas.",
+   "dinero": "En tus colaboraciones y asociaciones, mantén una postura constructiva y dialogante sin imponer nada a la fuerza.",
+   "salud": "Tu bienestar físico se fortalece cuando encuentras actividades placenteras que te pongan en movimiento.",
+   "consejo": "A veces simplificar es el camino más directo a la paz."
+  }
+ },
+ "frases": {
+  "1": "Abraza tu autenticidad sin pedir permiso ni disculpas por ser quien eres.",
+  "2": "Tu verdadero valor comienza en la forma en que reconoces tus propios talentos.",
+  "3": "Una palabra dicha con amabilidad puede tender puentes donde antes había distancia.",
+  "4": "Encuentra en tu espacio íntimo el refugio seguro donde recargar tu espíritu.",
+  "5": "Permítete jugar y crear hoy sin juzgar el resultado de lo que sientes.",
+  "6": "El cuidado que dedicas a tus hábitos cotidianos es un acto de amor hacia ti.",
+  "7": "En el encuentro sincero con el otro descubres facetas valiosas de tu propio ser.",
+  "8": "Soltar lo que ya cumplió su ciclo te abre a una profunda transformación interior.",
+  "9": "Abre tu mente a nuevas ideas y descubrirás que el mundo es mucho más amplio de lo que creías.",
+  "10": "Cada paso constante y honesto te acerca con solidez a tus sueños más altos.",
+  "11": "Rodearte de quienes comparten tu visión hace que cualquier camino sea más inspirador.",
+  "12": "Regálate el silencio necesario para escuchar lo que tu alma te susurra en calma."
+ }
+}
