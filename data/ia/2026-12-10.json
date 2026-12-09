@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.6-flash",
+ "generado": "2026-12-09T16:26:10.753Z",
+ "signos": {
+  "aries": {
+   "titular": "Pasos firmes hacia tus metas",
+   "general": "Tu vida profesional pasa al primer plano y es momento de mostrar todo lo que vales ante quienes toman decisiones. La Luna nueva en Capricornio te invita a sembrar intenciones claras para tus proyectos más ambiciosos. Además, la expansión de Júpiter potencia tu creatividad y fortalece tu confianza en el plano afectivo.",
+   "amor": "La energía se vuelve intensa en la intimidad, pidiéndote conversaciones profundas y sinceras con tu pareja. Es tiempo de dejar de lado las superficialidades y construir desde la confianza.",
+   "dinero": "Tu nivel de eficiencia en las tareas diarias se destaca, así que aprovecha para mostrar avances concretos.",
+   "salud": "Si notas cierto cansancio, no lo ignores y dale a tu cuerpo el reposo que necesita para rendir bien.",
+   "consejo": "Aprende a soltar aquello que no depende directamente de ti."
+  },
+  "tauro": {
+   "titular": "Horizontes que inspiran tu mente",
+   "general": "La Luna te impulsa a romper con la monotonía y buscar nuevas perspectivas para tu vida personal. Un intercambio con alguien de diferente fondo o trayectoria puede abrirte los ojos de forma inspiradora. Aprovecha la Luna nueva para redactar tus propósitos de expansión y aprendizaje.",
+   "amor": "Si buscas compañía, tu receptividad te acerca a personas afines que aporten armonía a tus días.",
+   "dinero": "Mantén la prudencia con tu capital y evita arriesgar tus ahorros en decisiones apresuradas.",
+   "salud": "Cuentas con un excelente nivel de energía para realizar actividades físicas al aire libre.",
+   "consejo": "Prioriza tu tranquilidad interior por encima de cualquier discusión."
+  },
+  "geminis": {
+   "titular": "Renovación profunda desde el interior",
+   "general": "Las emociones te llevan a reflexionar sobre lo que ya cumplió su ciclo y necesita transformarse. Aceptar los cierres te permitirá recibir oportunidades mucho más valiosas en el futuro cercano. Esta Luna nueva es perfecta para escribir lo que deseas renovar en tu mundo emocional.",
+   "amor": "El afecto verdadero se demuestra con pequeñas acciones de ayuda y presencia constante.",
+   "dinero": "Organizar tus labores cotidianas desde un espacio sereno te aportará un gran rendimiento.",
+   "salud": "Libera la tensión acumulada en los músculos mediante estiramientos suaves o pausas para respirar.",
+   "consejo": "Expresa a tiempo lo que sientes para sanar tus vínculos."
+  },
+  "cancer": {
+   "titular": "Lazos que nutren tu camino",
+   "general": "Tus relaciones cercanas se convierten en el espejo ideal para entender mejor tus propias necesidades. La Luna nueva frente a tu signo invita a fijar compromisos claros y equilibrar el intercambio afectivo. Además, los aspectos favorables en tu entorno estimulan tus proyectos personales con gran optimismo.",
+   "amor": "El paso de Venus por tu zona de romance despierta tu carisma y favorece momentos inolvidables.",
+   "dinero": "Intercambiar ideas con otras personas puede dar forma a planes productivos para tus finanzas.",
+   "salud": "Regálate una caminata tranquila al aire libre para despejar la mente de las distracciones.",
+   "consejo": "Establece tus límites con claridad y mucha dulzura."
+  },
+  "leo": {
+   "titular": "Vitalidad y orden en marcha",
+   "general": "Es momento de reorganizar tus rutinas diarias para cuidar la energía que requieres en tus metas. La Luna nueva en Capricornio te da el impulso para establecer hábitos más saludables y eficientes. Con Júpiter transitando tu signo, sientes una renovación de entusiasmo que contagia a quienes te rodean.",
+   "amor": "Busca refugio en vínculos tranquilos que aporten calma a tu corazón en lugar de tensión.",
+   "dinero": "Modera los gastos por impulso y canaliza tu ambición en organizar mejor tus recursos.",
+   "salud": "Tienes una excelente disposición física para retomar el ejercicio y mantenerte en movimiento.",
+   "consejo": "Confía en que todo cambio abre la puerta a un nuevo comienzo."
+  },
+  "virgo": {
+   "titular": "Creatividad y encanto en acción",
+   "general": "Tu faceta más expresiva sale a la luz y te permite disfrutar de tus talentos y pasatiempos. La fase de Luna nueva es maravillosa para iniciar proyectos creativos o manifestar tus deseos del corazón. La vitalidad de Marte en tu signo te otorga una fuerza especial para tomar el mando de tus planes.",
+   "amor": "Tu manera de comunicarte conecta de inmediato; una palabra afectuosa logrará acercarte a quien quieres.",
+   "dinero": "Aprovecha la determinación que sientes para avanzar en metas concretas sin perder la paciencia.",
+   "salud": "Te acompaña un gran dinamismo físico, solo recuerda hacer pausas para recuperar fuerzas.",
+   "consejo": "Una conversación honesta tiene el poder de transformar tu perspectiva."
+  },
+  "libra": {
+   "titular": "Refugio y calma en casa",
+   "general": "Tus asuntos personales y familiares piden atención y dedicación afectuosa durante esta jornada. La Luna nueva invita a sembrar intenciones para armonizar la convivencia y construir un espacio seguro. Al mismo tiempo, tus alianzas sociales te recuerdan que cuentas con un buen grupo de apoyo exterior.",
+   "amor": "En el terreno afectivo priorizas la estabilidad emocional y las acciones que brindan certeza.",
+   "dinero": "Procura evitar discusiones innecesarias sobre trabajo y resguarda tus planes con reserva.",
+   "salud": "Regálate una tarde de descanso completo con música suave e infusiones para relajarte.",
+   "consejo": "Valora cada pequeño logro que alcanzas día a día."
+  },
+  "escorpio": {
+   "titular": "Claridad mental y magnetismo propio",
+   "general": "Tu mente funciona con rapidez y precisión, lo que te ayuda a comunicar tus ideas con gran convicción. Esta Luna nueva es ideal para escribir tus metas de aprendizaje o resolver asuntos pendientes con tu entorno. Con Venus en tu signo, tu presencia no pasa desapercibida y proyectas enorme confianza.",
+   "amor": "Tu atractivo personal se potencia al máximo, atrayendo miradas y complicidad a donde vayas.",
+   "dinero": "El trabajo coordinado con amigos o colegas te permitirá abrir vías profesionales prometedoras.",
+   "salud": "Es un día ideal para sumar una costumbre saludable a tus mañanas y fortalecer tu organismo.",
+   "consejo": "Permítete disfrutar de un merecido capricho personal."
+  },
+  "sagitario": {
+   "titular": "Cimentando tus verdaderos valores",
+   "general": "¡Feliz ciclo de cumpleaños! Con el Sol en tu signo, la energía vuelve a ti para definir tus próximos pasos con claridad. La Luna nueva en tu zona de recursos te invita a plantar intenciones vinculadas a la estabilidad material y la propia valoración. Las oportunidades de aprendizaje y expansión siguen muy vigentes en tu vida.",
+   "amor": "Dedica tiempo a procesar vivencias pasadas para empezar capítulos afectivos con mayor ligereza.",
+   "dinero": "Dirige tu entusiasmo hacia tus metas profesionales más elevadas para mostrar tu capacidad de liderazgo.",
+   "salud": "Mantén tu vitalidad realizando actividades al aire libre que te mantengan activo.",
+   "consejo": "Dedica unos minutos de la noche a agradecer lo vivido."
+  },
+  "capricornio": {
+   "titular": "Tu momento de renacer personal",
+   "general": "La Luna transitando por tu signo te coloca en el centro de atención y sensibiliza tus percepciones. Esta Luna nueva ocurre en tu casa personal, ofreciéndote un lienzo en blanco para sembrar propósitos de vida. Aprovecha el impulso para redefinir quién quieres ser y hacia dónde deseas dirigir tu fuerza.",
+   "amor": "Comparte momentos entretenidos en grupo, donde la complicidad y la risa surgirán de forma espontánea.",
+   "dinero": "Adquirir nuevos conocimientos será una de tus mejores decisiones para seguir creciendo profesionalmente.",
+   "salud": "Estás en una excelente etapa para cuidar tu bienestar físico con disciplina y entusiasmo.",
+   "consejo": "Distingue entre lo urgente y lo verdaderamente valioso."
+  },
+  "acuario": {
+   "titular": "Pausa reflexiva para conectar dentro",
+   "general": "Tu intuición se agudiza y te pide escuchar los mensajes que nacen en tus momentos de silencio. La Luna nueva favorece los propósitos de introspección, meditación y cierre de ciclos del pasado. En el ámbito de tus vínculos directos, el clima favorece la comprensión y la colaboración afectiva.",
+   "amor": "Tu profesionalismo llama la atención de alguien que admira sinceramente tus cualidades personales.",
+   "dinero": "Buen momento para revisar acuerdos financieros en conjunto y administrar con inteligencia los bienes compartidos.",
+   "salud": "Baja la velocidad de tus compromisos y regálate una noche de sueño reparador.",
+   "consejo": "Recuerda que apoyarte en otros también es signo de fortaleza."
+  },
+  "piscis": {
+   "titular": "Proyectos compartidos que florecen",
+   "general": "Tus amistades y proyectos grupales cobran una fuerza muy positiva en el día de hoy. La Luna nueva te anima a sembrar sueños compartidos e integrar nuevas redes de colaboración. Mantén el entusiasmo alto, ya que el cielo favorece tu desarrollo en las labores cotidianas.",
+   "amor": "El amor puede surgir a través de viajes, entornos académicos o intercambios en plataformas virtuales.",
+   "dinero": "Dialoga con apertura ante posibles alianzas laborales para construir acuerdos duraderos.",
+   "salud": "Tu estado de ánimo equilibrado te sostiene; mantén buenos hábitos de descanso.",
+   "consejo": "Regálate una caminata breve alejándote un momento del teléfono."
+  }
+ },
+ "frases": {
+  "1": "Hoy reconóceles el valor a tus decisiones y camina con la frente en alto.",
+  "2": "Valora lo que posees y confía en tu habilidad para generar bienestar.",
+  "3": "Escucha con atención a quien te rodea, la respuesta que buscas está cerca.",
+  "4": "Haz de tu espacio un refugio cálido donde puedas recargar el corazón.",
+  "5": "Permítete disfrutar del juego y expresa tu arte sin buscar la perfección.",
+  "6": "Un pequeño hábito saludable hoy transforma la calidad de todo tu día.",
+  "7": "Busca el equilibrio en tus acuerdos y cultiva el arte del entendimiento mutuo.",
+  "8": "Suelta los apegos del pasado para dar paso a una transformación real.",
+  "9": "Abre tu mente a nuevas filosofías que expandan tus horizontes de vida.",
+  "10": "Define con claridad hacia dónde vas y da el paso profesional que te corresponde.",
+  "11": "Siembra una semilla de esperanza compartida junto a quienes creen en ti.",
+  "12": "Regálate momentos de silencio para escuchar la voz sabia de tu intuición."
+ }
+}
