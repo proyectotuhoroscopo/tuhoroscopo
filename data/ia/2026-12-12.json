@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.5-flash",
+ "generado": "2026-12-11T19:22:31.531Z",
+ "signos": {
+  "aries": {
+   "titular": "Enfoca tu ambición con calma",
+   "general": "Es una jornada ideal para concentrarte en tus metas profesionales más altas. Lo que inicies bajo esta Luna creciente en Capricornio irá ganando terreno día a día. Además, la presencia de Júpiter potencia tu capacidad de crear y disfrutar.",
+   "amor": "Tu vida afectiva se vuelve más profunda y requiere un compromiso auténtico. No te conformes con demostraciones superficiales.",
+   "dinero": "Tu dedicación en las tareas diarias habla por ti y destaca tu eficacia. Es buen momento para consolidar avances.",
+   "salud": "La tensión acumulada puede sentirse en el cuerpo. Regálate unas pausas de respiración consciente durante el día.",
+   "consejo": "Valora cada logro conseguido, independientemente de su tamaño."
+  },
+  "tauro": {
+   "titular": "Nuevos horizontes por explorar",
+   "general": "El entusiasmo regresa al pensar en proyectos de estudio, viajes o nuevas experiencias. Con la Luna creciente abriendo tu mente, cualquier plan a futuro toma una fuerza renovada. Mantén una visión positiva sobre lo que viene.",
+   "amor": "El clima afectivo se torna muy favorable para profundizar un vínculo o llegar a acuerdos armoniosos. Comparte tus ideales con esa persona especial.",
+   "dinero": "Mantén la prudencia con tus recursos y evita decisiones apresuradas o arriesgadas.",
+   "salud": "Tu organismo cuenta con vitalidad de sobra para asimilar cambios positivos. Aprovecha para adoptar una práctica beneficiosa.",
+   "consejo": "Rodearte de personas con energía constructiva cambiará tu perspectiva."
+  },
+  "geminis": {
+   "titular": "Transformación desde el interior",
+   "general": "La Luna te invita a mirar hacia tu mundo interno y aceptar las transformaciones necesarias. Soltar lo que ya cumplió su ciclo te permitirá sembrar algo mejor durante esta fase creciente. Ve paso a paso y confía en el proceso.",
+   "amor": "El afecto se demuestra con presencia real y pequeños apoyos en la rutina diaria. Valora los gestos sinceros.",
+   "dinero": "Es un momento propicio para poner orden en asuntos del hogar o espacios compartidos.",
+   "salud": "La mente y el cuerpo te piden disminuir el ritmo habitual. Prioriza un buen descanso nocturno.",
+   "consejo": "Una acción pequeña y constante supera cualquier gran intención."
+  },
+  "cancer": {
+   "titular": "Construir acuerdos con empatía",
+   "general": "Tus relaciones cercanas cobran una importancia central durante este día. Con la Luna creciente en tu zona de alianzas, es el momento perfecto para fortalecer puentes y dialogar. Júpiter sigue respaldando tu crecimiento económico con buenas oportunidades.",
+   "amor": "El ambiente romántico se presta para reconectar desde el juego y la ternura. Déjate llevar por la espontaneidad.",
+   "dinero": "Las conversaciones de trabajo o firma de acuerdos avanzan si mantienes la claridad.",
+   "salud": "Desconectar por unas horas de las pantallas y salir al aire libre te renovará.",
+   "consejo": "Busca siempre la compañía de quienes aportan serenidad a tu vida."
+  },
+  "leo": {
+   "titular": "Orden y equilibrio cotidiano",
+   "general": "Tu día a día requiere un toque de organización y atención a tus necesidades físicas. La fase creciente te ayuda a consolidar rutinas más eficientes y sanas. Mientras tanto, la presencia de Júpiter en tu signo te brinda una confianza natural desbordante.",
+   "amor": "Encontrarás mayor confort compartiendo momentos tranquilos en la privacidad de tu espacio.",
+   "dinero": "Canaliza tu energía con inteligencia y evita compras guiadas por el impulso del momento.",
+   "salud": "Tu nivel de energía es estable si respetas tus horarios de descanso y alimentación.",
+   "consejo": "Nutre aquellas relaciones que potencian tu bienestar interior."
+  },
+  "virgo": {
+   "titular": "Expresa tu talento único",
+   "general": "Tu lado más expansivo y creativo busca manifestarse con fuerza hoy. Aprovecha esta Luna creciente para encarar aquello que te apasiona y te llena de alegría. Tu energía personal está encendida gracias a la marcha de Marte en tu signo.",
+   "amor": "La comunicación fluida y un mensaje afectuoso en el momento justo reavivan la cercanía.",
+   "dinero": "Tienes el empuje necesario para avanzar, solo encamínalo hacia metas concretas.",
+   "salud": "Te encuentras en un excelente momento físico para incorporar actividades de movimiento.",
+   "consejo": "Acomodar tu entorno inmediato te aportará una gran claridad mental."
+  },
+  "libra": {
+   "titular": "Paz en tu refugio personal",
+   "general": "Es un buen día para concentrarte en la intimidad del hogar y las raíces familiares. La fase creciente favorece cualquier mejora que busques hacer en tu espacio personal. Al mismo tiempo, tus proyectos grupales cuentan con el toque expansivo de Júpiter.",
+   "amor": "Buscas gestos claros y tangibles que te brinden tranquilidad emocional.",
+   "dinero": "Manéjate con reserva sobre tus planes laborales y evita involucrarte en malentendidos.",
+   "salud": "Si sientes sobrecarga postural, dedica unos minutos a estirar tu cuerpo y respirar.",
+   "consejo": "Tómate un instante por la noche para reconocer lo bueno del día."
+  },
+  "escorpio": {
+   "titular": "Comunicación clara y directa",
+   "general": "Tus palabras tienen un alcance especial hoy, facilitando entendimientos e ideas renovadas. La Luna creciente en tu zona de aprendizaje impulsa tus trámites y proyectos comunitarios. Además, el brillo de Venus sobre tu signo realza tu encanto personal.",
+   "amor": "Tu magnetismo natural se percibe sin esfuerzo; muéstrate tal como eres ante los demás.",
+   "dinero": "El trabajo coordinado en equipo dará grandes frutos si unen esfuerzos en la misma dirección.",
+   "salud": "Tienes una excelente recarga vital que te invita a hacer ejercicio o caminar al aire libre.",
+   "consejo": "Rompe la monotonía realizando algo de forma diferente a lo habitual."
+  },
+  "sagitario": {
+   "titular": "Momento de brillar y concretar",
+   "general": "Feliz temporada de Sagitario. Con el Sol en tu signo, tu energía renace para trazar el rumbo de un nuevo año personal. La Luna creciente estimula tus recursos y te ayuda a darle valor a tu trabajo. Con Júpiter abriendo caminos a distancia, tus metas no tienen techo.",
+   "amor": "Es una oportunidad para cerrar ciclos del pasado y preparar el corazón hacia lo nuevo.",
+   "dinero": "Toma la iniciativa en tus aspiraciones profesionales; demuestra de lo que eres capaz.",
+   "salud": "Gozas de un buen nivel de optimismo y vitalidad que requiere un sueño reparador para sostenerse.",
+   "consejo": "Separa lo realmente prioritario de aquello que solo parece urgente."
+  },
+  "capricornio": {
+   "titular": "Renovación y confianza personal",
+   "general": "La Luna en tu signo en fase creciente potencia tu intuición y tus ganas de emprender algo propio. Es un momento idóneo para conectar con tus deseos y marcar el paso de tus decisiones. Confía en el terreno firme que estás construyendo.",
+   "amor": "Compartir actividades sociales y proyectos con amistades traerá momentos muy gratificantes.",
+   "dinero": "Ábrete a posibilidades de expansión vinculadas a estudios o contactos lejanos.",
+   "salud": "Tu estado general es muy fuerte; sostén esta vitalidad equilibrando actividad y descanso.",
+   "consejo": "Procura practicar la escucha activa en tus conversaciones de hoy."
+  },
+  "acuario": {
+   "titular": "Calma para cerrar ciclos",
+   "general": "La Luna te pide un momento de pausa e introspección antes de iniciar una nueva etapa. Es el tiempo perfecto para soltar pendientes emocionales y recargar energías en tranquilidad. Júpiter favorece tus alianzas y trae armonía a tus relaciones principales.",
+   "amor": "La colaboración mutua en objetivos compartidos fortalecerá los lazos afectivos.",
+   "dinero": "Buena jornada para ordenar cuentas compartidas y planificar alianzas financieras.",
+   "salud": "Regálate una tarde tranquila con música suave o una lectura para desconectar la mente.",
+   "consejo": "Inhala profundo y tómate una pausa antes de reaccionar impulsivamente."
+  },
+  "piscis": {
+   "titular": "Conexiones que inspiran",
+   "general": "Las actividades en grupo y los proyectos compartidos cobran un valor muy positivo hoy. Con la Luna creciente animando tu vida social, las buenas ideas surgen de la colaboración mutua. Mientras, Júpiter cuida de tu bienestar y perfecciona tu entorno laboral.",
+   "amor": "La afinidad mental y el intercambio de ideas pueden encender una bonita chispa romántica.",
+   "dinero": "Responde a los retos profesionales con diplomacia y firmeza estratégica.",
+   "salud": "Tu vitalidad es buena; mantenla activa combinando buena nutrición con espacio para ti.",
+   "consejo": "Confía en que las transiciones actuales te guían hacia un lugar mejor."
+  }
+ },
+ "frases": {
+  "1": "Hoy es el día para mostrarte tal cual eres y confiar en la fuerza de tu propio impulso.",
+  "2": "Reconoce el valor de lo que ya posees y construye tu seguridad desde adentro.",
+  "3": "Una palabra dicha a tiempo puede abrir la puerta que estabas necesitando.",
+  "4": "Encuentra la calma en tu refugio personal y dale espacio a lo que te reconforta.",
+  "5": "Permítete disfrutar del presente haciendo algo solo por el placer de crear.",
+  "6": "Simplifica tus pendientes de hoy para regalarle un respiro a tu cuerpo.",
+  "7": "Escuchar con empatía transformará cualquier acuerdo en una fortaleza compartida.",
+  "8": "Soltar el control te permitirá descubrir una complicidad mucho más profunda.",
+  "9": "Mira más allá de lo habitual y atrévete a explorar una perspectiva distinta.",
+  "10": "Avanza con determinación hacia tus objetivos, confiando en la experiencia que acumulaste.",
+  "11": "Compartir tu visión con otros le dará el impulso real que tu sueño necesita.",
+  "12": "Regálate un momento de silencio para escuchar lo que tu intuición quiere decirte."
+ }
+}
