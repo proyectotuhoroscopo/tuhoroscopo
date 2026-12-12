@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.7-flash",
+ "generado": "2026-12-12T18:00:12.319Z",
+ "signos": {
+  "aries": {
+   "titular": "Claridad en tus proyectos",
+   "general": "Tus aspiraciones a largo plazo se clarifican y la Luna creciente en Acuario te muestra quién camina realmente a tu lado. Todo lo que pongas en marcha ahora irá sumando fuerza de manera constante. Confía en el respaldo de tus amistades para consolidar tus planes.",
+   "amor": "La sinceridad abrirá una vía de entendimiento para sanar cualquier duda y profundizar la confianza en la pareja.",
+   "dinero": "Marte en tu sector del trabajo resalta tu sentido de la eficiencia; deja que la calidad de tus resultados hable por ti.",
+   "salud": "Es una excelente jornada para adoptar una costumbre saludable que tu organismo asimilará muy bien.",
+   "consejo": "Elige la tranquilidad antes que empeñarte en tener la razón."
+  },
+  "tauro": {
+   "titular": "Equilibrio en tus metas",
+   "general": "La Luna creciente en lo alto de tu cielo sitúa la atención sobre tus objetivos profesionales y te pide constancia para ganar respeto. Las iniciativas que comiences hoy irán tomando un impulso sólido con el correr de los días. Mantén el enfoque en lo que deseas construir.",
+   "amor": "Venus en tu casa de las relaciones propicia momentos de ternura, reconciliación y proyectos compartidos.",
+   "dinero": "Tu creatividad está encendida; confía en tus talentos personales para abrir nuevas oportunidades productivas.",
+   "salud": "Desconéctate por un rato de las pantallas y disfruta de una caminata al aire libre para despejarte.",
+   "consejo": "Aprende a marcar límites con afecto y firmeza."
+  },
+  "geminis": {
+   "titular": "Expansión de nuevos horizontes",
+   "general": "La Luna creciente te invita a explorar ideas diferentes y a salir del terreno habitual. Conversar con personas de otros entornos o con puntos de vista distintos avivará tu entusiasmo. Lo que emprendas ahora crecerá con paso firme.",
+   "amor": "En medio de tu rutina cotidiana o en el espacio laboral puede surgir un intercambio agradable que despierte tu interés.",
+   "dinero": "Se mueven temas vinculados a tu hogar o vivienda; es un buen momento para ordenar asuntos prácticos con serenidad.",
+   "salud": "Tu nivel de energía es muy favorable; aprovecha para ejercitarte o dar un buen paseo.",
+   "consejo": "Atrévete a cambiar un pequeño detalle de tu rutina diaria."
+  },
+  "cancer": {
+   "titular": "Renovación interna y acuerdos",
+   "general": "La Luna creciente te anima a resolver pendientes compartidos y a sostener esa conversación que venías postergando. Al ordenar tus emociones y tus compromisos, sentirás un alivio inmediato que crecerá día a día. Confía en tu capacidad de transformación.",
+   "amor": "Venus en tu sector del romance exalta tu encanto y abre momentos ideales para compartir desde la ternura.",
+   "dinero": "Los trámites y acuerdos saldrán adelante si te expresas de manera clara, transparente y directa.",
+   "salud": "Evita acumular tensiones en el cuerpo; unas respiraciones profundas y unos estiramientos suaves marcarán la diferencia.",
+   "consejo": "Recuerda que muchas veces menos es más."
+  },
+  "leo": {
+   "titular": "Fuerza en la colaboración",
+   "general": "Hoy te favorece apoyarte en los demás y avanzar en equipo. La Luna creciente en tu casa de las alianzas te demuestra que escuchar otros puntos de vista te abre puertas valiosas. Lo que construyas de a dos tomará un rumbo muy fructífero.",
+   "amor": "Una velada tranquila en el calor del hogar resultará más reconfortante y significativa que cualquier plan exterior.",
+   "dinero": "Marte dinamiza tus recursos propios, dándote la iniciativa necesaria para buscar mejoras o negociar condiciones.",
+   "salud": "Cuentas con buen ánimo y vitalidad; procura acompañar este ritmo con un descanso adecuado.",
+   "consejo": "Aprende a distinguir lo urgente de lo verdaderamente importante."
+  },
+  "virgo": {
+   "titular": "Orden y vitalidad personal",
+   "general": "La Luna creciente en tu sector del bienestar te invita a prestar atención a las señales de tu cuerpo. Organizar mejor tus horarios y tu entorno te permitirá canalizar tu energía de forma más productiva. Notarás mejoras progresivas si mantienes la disciplina.",
+   "amor": "La calidez en tu manera de hablar facilitará un acercamiento espontáneo y agradable con alguien especial.",
+   "dinero": "Tienes la determinación de Marte de tu lado; canaliza ese empuje en un objetivo concreto y evita discusiones estériles.",
+   "salud": "Cuida tus horarios de comida y de sueño sin sobrecargarte de compromisos innecesarios.",
+   "consejo": "Un paso concreto y real vale más que mil planes en el aire."
+  },
+  "libra": {
+   "titular": "Creatividad que inspira",
+   "general": "Con la Luna creciente en tu casa de la expresión personal, seguir lo que te apasiona te llenará de entusiasmo. Es una jornada propicia para compartir momentos alegres y reconectar con tus proyectos creativos. Todo lo que inicies con cariño cobrará fuerza poco a poco.",
+   "amor": "Un detalle generoso o una invitación especial fortalecerá la complicidad con la persona que quieres.",
+   "dinero": "Dedícate a preparar tus planes con discreción; los proyectos trabajados con paciencia darán frutos más adelante.",
+   "salud": "Tu ánimo se mantiene luminoso; solo asegúrate de dosificar tus esfuerzos a lo largo del día.",
+   "consejo": "Introduce un toque de novedad en tus hábitos comunes."
+  },
+  "escorpio": {
+   "titular": "Fortaleza desde tus raíces",
+   "general": "La Luna creciente te propone dedicar tiempo a tu hogar y a tus vínculos familiares más cercanos. Brindarle atención a tu espacio personal te dará el equilibrio interno necesario para seguir avanzando con seguridad. Lo que siembres en tu entorno íntimo echará buenas raíces.",
+   "amor": "Con Venus transitando por tu signo, tu magnetismo personal resalta de forma natural y atractiva.",
+   "dinero": "La cooperación con colegas o amistades te permitirá encaminar proyectos que requieren trabajo en equipo.",
+   "salud": "Procura mantener la calma y date espacios de reposo para renovar tus fuerzas con serenidad.",
+   "consejo": "Expresar lo que sientes a tiempo evita confusiones futuras."
+  },
+  "sagitario": {
+   "titular": "Palabras que abren caminos",
+   "general": "Con el Sol iluminando tu signo, tu vitalidad se renueva plenamente mientras la Luna creciente estimula tus conversaciones e intercambios. Lo que expreses hoy tendrá un peso constructivo en tu entorno, así que aprovecha para compartir tus ideas con optimismo. Cada iniciativa que tomes irá ganando alcance.",
+   "amor": "Es un momento propicio para soltar nostalgias pasadas y hacer espacio a una armonía emocional renovada.",
+   "dinero": "Marte en tu sector profesional despierta tu ambición; enfócate en mostrar tu capacidad sin vacilar.",
+   "salud": "Tu nivel de energía está muy alto; canalízalo dando un buen paseo o realizando actividad física.",
+   "consejo": "Organiza tu entorno cotidiano para tener mayor claridad mental."
+  },
+  "capricornio": {
+   "titular": "Valoración de tus recursos",
+   "general": "La Luna creciente en tu sector financiero te anima a reconocer el valor de lo que has conseguido con esfuerzo. Es un momento oportuno para planificar tus pasos materiales con paciencia y sensatez. Cada decisión prudente que tomes hoy reforzará tu estabilidad en los días venideros.",
+   "amor": "Compartir salidas o reuniones con tu círculo de amistades traerá momentos divertidos y coincidencias gratas.",
+   "dinero": "Se vislumbran perspectivas favorables relacionadas con nuevos aprendizajes o proyectos que miran hacia adelante.",
+   "salud": "Hidrátate de manera adecuada y regálate pausas breves para evitar que la tensión se acumule en el cuerpo.",
+   "consejo": "Reconoce y celebra cada avance, por modesto que parezca."
+  },
+  "acuario": {
+   "titular": "Renovación y brillo propio",
+   "general": "Con la Luna creciente en tu signo, cuentas con un aire renovado para definir lo que realmente deseas y expresarlo sin reservas. Estás en un momento excelente para comenzar proyectos individuales que irán madurando con solidez. Confía en tu autenticidad.",
+   "amor": "Tu magnetismo se nota en tu vida social y laboral; alguien cercano podría mirarte con una admiración renovada.",
+   "dinero": "Los temas vinculados a acuerdos o recursos compartidos demandarán tu atención y buen juicio.",
+   "salud": "Goza de tu buena vitalidad haciendo algo de ejercicio o disfrutando de una actividad recreativa.",
+   "consejo": "Date el crédito que mereces por tus propios logros."
+  },
+  "piscis": {
+   "titular": "Serenidad y escucha interior",
+   "general": "La Luna creciente en tu casa de la introspección te invita a bajar el ritmo y prestar oídos a tu voz interna. Atender tus corazonadas y concederte momentos de silencio te permitirá aclarar tus próximos pasos. Lo que madure en tu tranquilidad se manifestará pronto con fuerza.",
+   "amor": "Tu corazón busca un entendimiento profundo que te motive a crecer y expandir tus perspectivas afectivas.",
+   "dinero": "Si enfrentas opiniones encontradas en tu trabajo, mantén la calma y responde con diplomacia antes que con prisa.",
+   "salud": "Prioriza un descanso reparador y evita asumir más compromisos de los que puedes atender cómodamente.",
+   "consejo": "Haz una pausa serena antes de emitir cualquier respuesta."
+  }
+ },
+ "frases": {
+  "1": "Define tus intenciones desde la autenticidad y permite que tu presencia hable por ti.",
+  "2": "Reconoce el verdadero valor de lo que posees y administra tus capacidades con sensatez.",
+  "3": "Una palabra dicha con calma y afecto tiene el poder de transformar cualquier desencuentro.",
+  "4": "Vuelve a tu centro cuidando el espacio que habitas y a quienes lo comparten contigo.",
+  "5": "Permítete disfrutar de lo que te apasiona y deja que tu entusiasmo se manifieste con libertad.",
+  "6": "Honra el ritmo de tu cuerpo ajustando los pequeños hábitos que sostienen tu bienestar.",
+  "7": "Construye puentes sinceros buscando el entendimiento mutuo antes que la ventaja personal.",
+  "8": "Acepta los cambios con confianza y suelta lo que ya cumplió su ciclo para renovar tus acuerdos.",
+  "9": "Abre tu curiosidad a nuevas formas de pensar que amplíen tu manera de ver la vida.",
+  "10": "Cada paso disciplinado que das hoy sostiene con firmeza tus aspiraciones del mañana.",
+  "11": "Confía en los proyectos compartidos y rodéate de personas que sumen luz a tus metas.",
+  "12": "Regálate una pausa silenciosa para escuchar con serenidad lo que guarda tu interior."
+ }
+}
