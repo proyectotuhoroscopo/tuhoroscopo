@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "generado": "2026-12-13T17:27:18.138Z",
+ "signos": {
+  "aries": {
+   "titular": "Claridad en tus metas compartidas",
+   "general": "Tus anhelos a futuro comienzan a ordenarse con nitidez. La Luna en Acuario ilumina tu casa de las amistades y te muestra con quiénes cuentas realmente para avanzar. Lo que inicies bajo este impulso irá sumando fuerza de manera constante.",
+   "amor": "Hablar desde la sinceridad más profunda permitirá resolver cualquier duda o falta de confianza con tu pareja.",
+   "dinero": "Tu rutina laboral exige bastante atención y ritmo. Organiza bien tus tareas para cumplir con todo sin agotarte antes de tiempo.",
+   "salud": "Recuerda beber suficiente agua y hacer pequeñas pausas a lo largo del día para liberar la tensión acumulada.",
+   "consejo": "Ten paciencia con el proceso, pues las mejores cosas maduran con calma."
+  },
+  "tauro": {
+   "titular": "Tu esfuerzo se hace visible",
+   "general": "La Luna en tu casa de las metas profesionales te sitúa en un lugar destacado para mostrar tus talentos. Es un momento propicio para entablar diálogos constructivos con tus superiores o personas influyentes. Aprovecha el impulso creciente para dar pasos firmes hacia tus objetivos.",
+   "amor": "Venus en tu zona de la pareja favorece la llegada de alguien con quien lograrás una afinidad muy especial.",
+   "dinero": "Una idea creativa tiene el potencial de dar buenos frutos materiales si te decides a apostar por lo que te apasiona.",
+   "salud": "Procura mantenerte bien hidratado y concederte breves descansos para no sobrecargar el cuerpo.",
+   "consejo": "Aprende a establecer límites firmes sin perder la amabilidad."
+  },
+  "geminis": {
+   "titular": "Nuevos horizontes por explorar",
+   "general": "Se despierta en ti un entusiasmo renovado gracias al influjo lunar en tu sector de la expansión. Un curso, una lectura o la idea de un viaje encenderán tu curiosidad. Todo aprendizaje que emprendas hoy crecerá con pasos sólidos.",
+   "amor": "Una coincidencia agradable en tu entorno cotidiano o laboral podría despertar un interés romántico inesperado.",
+   "dinero": "Es buen momento para tomar decisiones prácticas vinculadas con tu hogar, reformas o temas de vivienda.",
+   "salud": "Gozas de excelente vitalidad. Mantén esa buena racha asegurando un descanso nocturno reparador.",
+   "consejo": "Acepta tu propio ritmo sin compararte jamás con los demás."
+  },
+  "cancer": {
+   "titular": "Renovación desde adentro",
+   "general": "La Luna te invita a mirar en lo profundo y a despedir etapas que cumplieron su ciclo. Lejos de resistirte a los cambios, acéptalos como el espacio fértil donde nacerán nuevas oportunidades. La energía en aumento te acompaña para transformar lo que sea necesario.",
+   "amor": "Venus en tu zona del romance enciende la chispa y crea un clima ideal para conectar con ternura o enamorarte.",
+   "dinero": "Cualquier gestión o conversación sobre acuerdos saldrá bien si te expresas de forma directa y ordenada.",
+   "salud": "Salir a respirar aire puro y alejarte un rato de las pantallas le devolverá la calma a tu mente.",
+   "consejo": "Tómate una respiración profunda antes de dar cualquier respuesta."
+  },
+  "leo": {
+   "titular": "Equilibrio en tus acuerdos",
+   "general": "Tus vínculos más cercanos reclaman tu atención y empatía. La Luna en tu casa de las relaciones te pide escuchar a la otra persona y buscar coincidencias en lugar de diferencias. Con la energía en alza, cualquier acuerdo sincero que pactes hoy se fortalecerá con el tiempo.",
+   "amor": "Busca la compañía de personas que te aporten serenidad y calidez cotidiana en vez de complicaciones.",
+   "dinero": "Presta atención a los gastos innecesarios y administra con prudencia tus recursos actuales.",
+   "salud": "Haz pequeñas pausas conscientes durante tu jornada para cuidar tu postura y no acumular fatiga.",
+   "consejo": "No cargues con todo a solas; compartir responsabilidades es de sabios."
+  },
+  "virgo": {
+   "titular": "Orden y vitalidad renovada",
+   "general": "Tu bienestar físico y tus hábitos pasan a primer plano con el tránsito lunar de hoy. Atender las señales de tu cuerpo mediante una alimentación ligera y algo de movimiento marcará la diferencia. Organizar tu agenda con serenidad te permitirá avanzar con gran eficacia.",
+   "amor": "Una charla casual puede tomar un matiz muy agradable y abrir la puerta a un acercamiento especial.",
+   "dinero": "Tu determinación es admirable, solo asegúrate de orientarla hacia un objetivo claro y sin fricciones.",
+   "salud": "Mantén horarios regulares para tus comidas y tu descanso con el fin de conservar tu estabilidad.",
+   "consejo": "Resuelve hoy mismo esa pequeña tarea que llevas días posponiendo."
+  },
+  "libra": {
+   "titular": "Espacio para la alegría",
+   "general": "La Luna resalta tu lado más expresivo, lúdico y creativo. Regálate momentos para disfrutar de tus aficiones simplemente por el placer que te brindan. Este ciclo creciente te anima a confiar en tu propio brillo personal.",
+   "amor": "En tus relaciones valorarás los gestos concretos y la estabilidad por encima de las promesas al aire.",
+   "dinero": "Avanza con discreción en tus proyectos personales; preparar el terreno en calma te dará grandes satisfacciones.",
+   "salud": "Tu estado de ánimo es excelente y contagioso. Acompáñalo con buenos momentos de relajación.",
+   "consejo": "Preserva tu tranquilidad interior antes que empeñarte en tener la razón."
+  },
+  "escorpio": {
+   "titular": "Calidez en tu refugio",
+   "general": "El ambiente familiar y los asuntos del hogar piden un momento de pausa y contención. La Luna te propone aquietar el ritmo para recargar fuerzas en tu propio espacio. Al cuidar de tus raíces, sentarás las bases para que tus proyectos crezcan con firmeza.",
+   "amor": "Venus en tu signo realza tu encanto natural y te rodea de una presencia magnética muy atractiva.",
+   "dinero": "Mantén el contacto con colegas y conocidos, pues una conversación amistosa podría derivar en oportunidades útiles.",
+   "salud": "Procura hidratarte con frecuencia y regalarte breves descansos para aliviar cualquier tensión muscular.",
+   "consejo": "Marca tus límites con firmeza pero siempre desde el respeto."
+  },
+  "sagitario": {
+   "titular": "El poder de tu palabra",
+   "general": "Con el Sol transitando tu signo y la Luna favoreciendo tus intercambios, tus ideas tienen un alcance notable. Es un excelente momento para comunicar lo que piensas y poner al día gestiones pendientes. Cada mensaje constructivo que siembres hoy abrirá caminos interesantes.",
+   "amor": "Cerrar con gratitud viejos capítulos emocionales te permitirá recibir el cariño presente con el corazón libre.",
+   "dinero": "Tu iniciativa profesional se hace notar; enfoca tu entusiasmo en metas laborales bien definidas.",
+   "salud": "Aprovecha la vitalidad que sientes para salir a caminar, moverte y oxigenar todo tu cuerpo.",
+   "consejo": "Hazle caso a ese primer presentimiento antes de analizarlo en exceso."
+  },
+  "capricornio": {
+   "titular": "Cuidar lo que valoras",
+   "general": "La Luna transita tu sector de los recursos propios, invitándote a revisar tanto tus cuentas como tu sentido de valía. Es un día ideal para ordenar prioridades y planear compras con sensatez. Todo hábito de ahorro o inversión personal que establezcas ahora tenderá a prosperar.",
+   "amor": "Compartir actividades recreativas con amigos y círculos sociales puede regalarte momentos muy gratos.",
+   "dinero": "Invertir tiempo en capacitarte o actualizar tus conocimientos será tu mejor jugada a mediano plazo.",
+   "salud": "Sientes un buen nivel de fuerza; canalízalo en alguna actividad deportiva que disfrutes.",
+   "consejo": "Atrévete a romper la monotonía introduciendo un pequeño cambio en tu día."
+  },
+  "acuario": {
+   "titular": "Tu momento de brillar",
+   "general": "La Luna en tu signo renueva tus energías y te sitúa en el centro de tu propia vida. Sentirás el impulso de tomar decisiones que reflejen mejor quién eres y hacia dónde quieres ir. La fase creciente te acompaña para iniciar proyectos que reflejen tu verdadera esencia.",
+   "amor": "Tu desenvolvimiento natural y tu seguridad generan admiración sincera en alguien cercano.",
+   "dinero": "Podrías dialogar sobre acuerdos compartidos, compromisos financieros o recursos en común; sé muy claro.",
+   "salud": "Dispones de una vitalidad envidiable; aprovéchala para activar tu cuerpo con ejercicio dinámico.",
+   "consejo": "Una conversación abierta y honesta puede despejar muchas dudas esta semana."
+  },
+  "piscis": {
+   "titular": "Espacio para la introspección",
+   "general": "La Luna recorre tu zona de recogimiento, indicando que es momento de serenar la mente y cerrar ciclos. No temas dejar ir viejas cargas que ya no necesitas llevar contigo. Este período de limpieza interior te dejará listo para renacer con nuevas fuerzas.",
+   "amor": "Un intercambio con alguien que comparte tus ideales o intereses culturales puede inspirarte profundamente.",
+   "dinero": "Frente a posibles diferencias de criterio en el trabajo, responde con calma y diplomacia en lugar de apresurarte.",
+   "salud": "Busca un momento de silencio al aire libre para desconectarte del ruido y recuperar tu centro.",
+   "consejo": "Acepta que cuidar de ti implica también saber decir que no."
+  }
+ },
+ "frases": {
+  "1": "Reconoce tu fuerza interior y permite que tu presencia hable por ti.",
+  "2": "Aprecia lo que ya posees para construir una seguridad duradera.",
+  "3": "Una palabra sincera dicha a tiempo transforma cualquier malentendido en cercanía.",
+  "4": "Haz de tu hogar un espacio de paz donde puedas recargar el alma.",
+  "5": "Dedica un momento del día a crear algo que solo busque tu alegría.",
+  "6": "Cuidar el orden de tus pequeñas tareas cotidianas te devolverá la calma.",
+  "7": "Escuchar con atención al otro es el puente más noble hacia el entendimiento.",
+  "8": "Acepta las transformaciones internas como la semilla de una nueva fortaleza.",
+  "9": "Abre tu mente a nuevas perspectivas y descubrirás respuestas que antes no veías.",
+  "10": "Avanza hacia tu meta con pasos firmes, sin necesidad de apresurar los tiempos.",
+  "11": "La afinidad compartida con amigos leales multiplica el valor de cualquier sueño.",
+  "12": "En el silencio de la introspección encontrarás la claridad que el ruido oculta."
+ }
+}
