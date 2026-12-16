@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.6-flash",
+ "generado": "2026-12-16T04:17:22.291Z",
+ "signos": {
+  "aries": {
+   "titular": "Renueva tu impulso vital",
+   "general": "La Luna en Cuarto Creciente sobre tu signo te otorga la fuerza para destrabar proyectos pendientes. Es un momento propicio para tomar la iniciativa con total confianza. Siente esta marea emocional a tu favor y avanza sin vacilar.",
+   "amor": "Venus desde tu casa ocho intensifica la pasión, exigiendo conectar desde la honestidad profunda.",
+   "dinero": "Con Marte en tu zona de trabajo, el ritmo diario exige organizarte bien para mantener el rendimiento.",
+   "salud": "Gozas de un tono vital muy elevado. Regula tus energías y no descuides tus horas de sueño.",
+   "consejo": "Escucha con atención antes de responder."
+  },
+  "tauro": {
+   "titular": "Tiempo de valiosa introspección",
+   "general": "La Luna en Cuarto Creciente transita por tu sector del descanso, pidiéndote pausar antes de iniciar nuevos ciclos. Aprovecha esta fase para soltar cargas emocionales innecesarias y despejar tu mente. Preparar el terreno en silencio te dará una gran ventaja muy pronto.",
+   "amor": "Venus en tu zona de pareja propicia encuentros auténticos y una hermosa complicidad recíproca.",
+   "dinero": "Evita tomar riesgos apresurados con tus recursos y mantén la cautela en todo movimiento.",
+   "salud": "Es normal sentir una leve baja de energía, así que dale prioridad al reposo.",
+   "consejo": "Enfócate únicamente en tu propio camino."
+  },
+  "geminis": {
+   "titular": "Nuevas alianzas en el horizonte",
+   "general": "Tu vida social recibe un gran estímulo gracias al Cuarto Creciente en la zona de tus proyectos futuros. El contacto con un amigo o un grupo afín puede abrirte puertas impensadas. Comparte tus ideas con entusiasmo y busca apoyo colectivo.",
+   "amor": "La cotidianidad laboral puede sorprenderte con una bonita sintonía romántica.",
+   "dinero": "Marte dinamiza los asuntos del hogar, impulsándote a resolver temas pendientes de vivienda.",
+   "salud": "Cuentas con un excelente nivel de energía para mover el cuerpo y salir a ejercitarte.",
+   "consejo": "Define tus límites con suma amabilidad."
+  },
+  "cancer": {
+   "titular": "Brillo y metas alcanzables",
+   "general": "La Luna en tu punto más alto impulsa tu imagen profesional y destaca tus talentos ante los demás. Este Cuarto Creciente es el empujón exacto para hacerte notar y concretar acuerdos firmes. Confía en tus capacidades para asumir un nuevo liderazgo.",
+   "amor": "Venus activa tu faceta más alegre y seductora, llenando tus días de magia y romance.",
+   "dinero": "Tu capacidad para negociar con claridad abrirá canales financieros muy favorables.",
+   "salud": "Te percibes con gran vitalidad y un ánimo firme para sostener tus hábitos saludables.",
+   "consejo": "Expresa lo que piensas para hallar soluciones."
+  },
+  "leo": {
+   "titular": "Expansión y metas inspiradoras",
+   "general": "El Cuarto Creciente despierta tus ganas de explorar nuevos horizontes, estudiar o planificar un viaje revelador. Con Júpiter recorriendo tu signo en retrogradación, este es un momento de profunda fe personal. Abre tu mente a perspectivas renovadoras que alimenten tu espíritu.",
+   "amor": "El verdadero bienestar afectivo estará en compartir momentos cálidos e íntimos en el hogar.",
+   "dinero": "Dirige tu dinamismo a producir de manera ordenada, evitando compras impulsivas.",
+   "salud": "El entusiasmo te llena de fuerza física, ideal para mantenerte en movimiento activo.",
+   "consejo": "Pasa a la acción sin postergar más."
+  },
+  "virgo": {
+   "titular": "Transformación interior y fortaleza",
+   "general": "El tránsito lunar toca tus emociones más profundas, invitándote a soltar antiguos temores y renovarte. La fase creciente de la Luna te motiva a dar un paso decisivo hacia la transformación personal. Abraza las mudanzas internas con serenidad.",
+   "amor": "Las conversaciones afectuosas y sutiles abrirán canales de comunicación inolvidables.",
+   "dinero": "Marte en tu signo te brinda un impulso extraordinario para avanzar en tus objetivos económicos.",
+   "salud": "El día exige un ritmo calmado, descanso oportuno y espacios de plena relajación.",
+   "consejo": "Un paso concreto vale más que mil dudas."
+  },
+  "libra": {
+   "titular": "Acuerdos que construyen futuro",
+   "general": "La Luna en tu sector de alianzas sitúa la cooperación en el centro de tu jornada. Este Cuarto Creciente señala que el éxito se logra dialogando y sumando fuerzas con otros. Acepta el apoyo que te brindan quienes te rodean.",
+   "amor": "Buscas demostraciones de afecto estables que te transmitan calma y seguridad tangible.",
+   "dinero": "Elabora tus estrategias en reserva, pues el trabajo silencioso rendirá valiosos frutos.",
+   "salud": "Mantén un equilibrio constante respetando tus pausas y horarios habituales de alimentación.",
+   "consejo": "Avanza hoy con una pequeña acción positiva."
+  },
+  "escorpio": {
+   "titular": "Orden y magnetismo personal",
+   "general": "La Luna te aporta la disciplina necesaria para pulir detalles de tu rutina diaria y organizar tus pendientes. Aprovecha el impulso creciente para desbloquear tareas que habías postergado. Con el orden externo ganarás una inmensa paz mental.",
+   "amor": "Venus en tu signo potencia tu encanto natural, haciendo que tu magnetismo sea irresistible.",
+   "dinero": "La colaboración con equipos de trabajo facilitará el logro de metas compartidas.",
+   "salud": "Conserva un ritmo pausado y procura regalarte un descanso reparador al caer la noche.",
+   "consejo": "Organiza tu noche para decidir con lucidez."
+  },
+  "sagitario": {
+   "titular": "Creatividad y brillo propio",
+   "general": "Con el Sol en tu signo celebrando tu temporada, este Cuarto Creciente enciende tu vena artística y pasional. Es una jornada idónea para disfrutar de lo que te apasiona y manifestar tu alegría sin reservas. Tu carisma proyecta una luz contagiosa.",
+   "amor": "Tómate un tiempo para procesar viejas historias de amor y sanar tu corazón por completo.",
+   "dinero": "Marte en tu cumbre profesional impulsa tus ambiciones para alcanzar reconocimientos laborales importantes.",
+   "salud": "Te sientes radiante y repleto de vitalidad para emprender actividades al aire libre.",
+   "consejo": "Mantén la fe durante la etapa de siembra."
+  },
+  "capricornio": {
+   "titular": "Calidez en el centro familiar",
+   "general": "La Luna pone la atención en tu espacio íntimo, invitándote a afianzar tus bases emocionales y la vida de hogar. El Cuarto Creciente te alienta a solucionar pequeñas trabas domésticas con determinación. Encuentra seguridad en tu núcleo más cercano.",
+   "amor": "El intercambio con tus amistades abrirá puertas a momentos sumamente agradables.",
+   "dinero": "Adquirir nuevos conocimientos será la herramienta clave para impulsar tu crecimiento económico.",
+   "salud": "Modera tus esfuerzos y regálate momentos de quietud para renovar el espíritu.",
+   "consejo": "Confía en la sabiduría de tus corazonadas."
+  },
+  "acuario": {
+   "titular": "Claridad y fluidez mental",
+   "general": "La energía de Aries dinamiza tu comunicación, haciendo que tus ideas fluyan con convicción y rapidez. Es un excelente momento para resolver trámites, dialogar y proponer iniciativas a tu entorno cercano. La fase creciente acelera los acuerdos.",
+   "amor": "Las alianzas profesionales se entrelazan armoniosamente con tus relaciones de afecto.",
+   "dinero": "Es probable que surjan conversaciones productivas sobre recursos compartidos o financiamientos.",
+   "salud": "Tu agilidad física y mental se percibe elevada; aprovecha esa fuerza con sensatez.",
+   "consejo": "Valora cada avance por sencillo que parezca."
+  },
+  "piscis": {
+   "titular": "Valoración personal y estabilidad",
+   "general": "La Luna enfoca tu atención en tus recursos propios y en el valor que te das a ti mismo. El Cuarto Creciente te impulsa a tomar medidas firmes para cuidar tus finanzas y afianzar tu seguridad material. Prioriza lo que verdaderamente te aporta paz.",
+   "amor": "Tu corazón se expande al compartir ideas o actividades en entornos de estudio o viajes.",
+   "dinero": "Responde a los retos profesionales con firmeza estratégica y serenidad interior.",
+   "salud": "Buscar un contacto directo con la naturaleza te permitirá restablecer tu serenidad emocional.",
+   "consejo": "Sigue adelante con constancia y serenidad."
+  }
+ },
+ "frases": {
+  "1": "Reconoce tu fuerza única y permítete liderar tu propio camino con valentía.",
+  "2": "Cultiva tus talentos con paciencia, sabiendo que cada esfuerzo sostiene tu tranquilidad futura.",
+  "3": "Expresa tus pensamientos con soltura para conectar profundamente con las personas de tu entorno.",
+  "4": "Fortalece las raíces de tu espacio personal para construir un refugio de paz interior.",
+  "5": "Dale rienda suelta a tu chispa creadora y disfruta sin reservas de cada instante.",
+  "6": "Aporta dedicación amorosa a las pequeñas rutinas que ordenan tu bienestar diario.",
+  "7": "Construye puentes de comprensión recíproca para celebrar la belleza de caminar acompañado.",
+  "8": "Abraza la transformación sin temor, descubriendo el inmenso tesoro que albergas en tu interior.",
+  "9": "Amplía tus límites intelectuales y camina con entusiasmo hacia nuevos aprendizajes.",
+  "10": "Avanza hacia tus metas con paso firme y la convicción de tu propia vocación.",
+  "11": "Teje lazos sinceros de cooperación que alimenten tus grandes sueños colectivos.",
+  "12": "Regálate un tiempo de silencio reparador para escuchar la voz de tu serenidad."
+ }
+}
