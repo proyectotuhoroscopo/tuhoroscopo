@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "generado": "2026-12-19T09:03:51.393Z",
+ "signos": {
+  "aries": {
+   "titular": "Momento de valorar lo tuyo",
+   "general": "La Luna en Tauro ilumina tu casa de los recursos, invitándote a revisar qué te da seguridad y estabilidad. Con el ciclo lunar casi en su punto máximo, conviene pulir detalles prácticos antes de dar el siguiente paso. Tómate el tiempo necesario para reconocer tu propio valor.",
+   "amor": "Venus en tu zona de intimidad pide conversaciones honestas y conexiones profundas. Deja de lado las apariencias y muestra lo que sientes de verdad.",
+   "dinero": "Tu orden y disciplina en las tareas cotidianas empiezan a dar frutos. Si demuestras constancia, sabrán reconocer tu esfuerzo.",
+   "salud": "Aparta la vista de las pantallas y busca contacto con la naturaleza para despejar la mente.",
+   "consejo": "Cuida tus palabras, porque hoy tienen peso propio."
+  },
+  "tauro": {
+   "titular": "Tu brillo personal se nota",
+   "general": "Con la Luna en tu signo, tu vitalidad se renueva y tus necesidades pasan al primer plano. Es un día ideal para definir qué quieres para ti y expresarlo con serenidad. Afina tus intenciones mientras el ciclo lunar sigue creciendo.",
+   "amor": "El tránsito de Venus por tu casa de la pareja favorece el diálogo afectuoso y los acuerdos compartidos. Es un excelente momento para acercarte a quien quieres.",
+   "dinero": "Mantén la prudencia con tus ahorros y no te apresures en gastos innecesarios.",
+   "salud": "Cuentas con buen ánimo y energía; asegúrate de complementarlo con un descanso reparador.",
+   "consejo": "Regálate un momento de disfrute sin culpas."
+  },
+  "geminis": {
+   "titular": "Pausa para escuchar tu interior",
+   "general": "La Luna transita tu zona de retiro e introspección, invitándote a bajar las revoluciones. Presta atención a las corazonadas que surjan en tus momentos de silencio. Ajustar tus planes a puertas cerradas te dará claridad para lo que viene.",
+   "amor": "El afecto se expresa en los gestos simples de cada día. Ayudar en lo cotidiano reforzará la complicidad con la persona que te importa.",
+   "dinero": "Es buen momento para pensar con calma en asuntos relacionados con tu hogar y tus espacios.",
+   "salud": "Respeta tus horarios de descanso y no te exijas más de lo indispensable.",
+   "consejo": "Aprende a soltar lo que escapa a tu control."
+  },
+  "cancer": {
+   "titular": "Proyectos que cobran impulso",
+   "general": "El paso de la Luna por tu casa de amistades y esperanzas despierta tu entusiasmo colaborativo. Te hará bien compartir visiones y sumar fuerzas con personas afines. Aprovecha esta fase para ordenar ideas grupales antes de lanzarlas.",
+   "amor": "Venus resalta tu romanticismo y tu lado más creativo. Anímate a proponer una cita divertida o a expresar lo que guardas en el corazón.",
+   "dinero": "Una conversación casual con un amigo puede encender una iniciativa productiva. Mantén una mirada abierta hacia nuevos proyectos.",
+   "salud": "Tienes vitalidad disponible para mover el cuerpo con una caminata agradable.",
+   "consejo": "Cada cierre discreto prepara un nuevo comienzo."
+  },
+  "leo": {
+   "titular": "Metas claras y paso firme",
+   "general": "La Luna se ubica en la cima de tu carta y enfoca tu atención en tus aspiraciones profesionales. Es una jornada propicia para mostrar avances y perfeccionar tus estrategias. Júpiter en tu signo sigue sosteniendo tu confianza para crecer con generosidad.",
+   "amor": "La calidez de tu hogar será el mejor refugio para compartir con quien amas. Una velada tranquila en casa creará recuerdos valiosos.",
+   "dinero": "Maneja tus compras con cabeza fría y evita caer en impulsos del momento.",
+   "salud": "Dedica unos minutos a caminar al aire libre para liberar la tensión de la jornada.",
+   "consejo": "Reconoce cada pequeño logro que te acerque a tu meta."
+  },
+  "virgo": {
+   "titular": "Horizontes que se expanden",
+   "general": "La Luna en un signo afín de tierra estimula tus ganas de aprender y explorar nuevas perspectivas. Es un día ideal para organizar lecturas, planificar estudios o revisar proyectos de viaje. Tu mente busca sentido y respuestas duraderas.",
+   "amor": "La comunicación se vuelve cercana y fluida, abriendo la puerta a complicidades inesperadas en tu entorno.",
+   "dinero": "Marte en tu signo te brinda determinación para actuar. Canaliza ese impulso en una tarea prioritaria sin entrar en discusiones.",
+   "salud": "Tu vitalidad está en un buen punto; cuídala durmiendo las horas que tu cuerpo te pide.",
+   "consejo": "Una conversación franca puede aclarar el panorama entero."
+  },
+  "libra": {
+   "titular": "Renovación y orden interno",
+   "general": "La Luna activa tu zona de transformación, ayudándote a poner en orden temas compartidos y compromisos pendientes. Es momento de resolver pendientes con calma antes de seguir adelante. Observar lo que sientes sin juzgarte te devolverá la serenidad.",
+   "amor": "Un gesto generoso o un detalle considerado hablará mejor que mil palabras. Haz sentir especial a quien camina a tu lado.",
+   "dinero": "Conviene planificar con discreción y pulir estrategias sin apresurarte a divulgarlas.",
+   "salud": "Si notas tensión acumulada, regálate unos minutos de respiración profunda y estiramientos suaves.",
+   "consejo": "Sal a caminar un rato sin llevar el teléfono contigo."
+  },
+  "escorpio": {
+   "titular": "Encuentros que suman valor",
+   "general": "Tu atención se dirige hacia los acuerdos y la vida de a dos gracias a la Luna en tu casa opuesta. Escuchar con paciencia la mirada de otros te permitirá encontrar puntos en común. Aprovecha este día para ajustar expectativas mutuas de forma constructiva.",
+   "amor": "Con Venus transitando tu signo, tu magnetismo natural resalta sin esfuerzo. Muéstrate auténtico y deja que tu presencia hable por ti.",
+   "dinero": "El contacto con colegas y conocidos puede acercarte propuestas interesantes para el mediano plazo.",
+   "salud": "Tu energía es estable, ideal para mantener un ritmo equilibrado durante todo el día.",
+   "consejo": "Confía en lo que intuyes antes de sobrepensar las cosas."
+  },
+  "sagitario": {
+   "titular": "Organización para avanzar mejor",
+   "general": "Con el Sol y Mercurio en tu signo, cuentas con claridad para proyectarte, mientras la Luna en Tauro te pide ordenar tu día a día. Es un momento propicio para atender pendientes cotidianos que venías postergando. Poner orden en lo pequeño te dará una grata sensación de alivio.",
+   "amor": "Date espacio para procesar emociones del pasado antes de exigir respuestas inmediatas en tus vínculos.",
+   "dinero": "Tu ambición profesional se fortalece gracias a Marte. Dirige esa fuerza hacia objetivos claros y bien definidos.",
+   "salud": "Es un día excelente para incorporar un hábito sencillo que beneficie tu bienestar.",
+   "consejo": "Al ordenar tu entorno físico, tu mente también se aclara."
+  },
+  "capricornio": {
+   "titular": "Tiempo para crear y disfrutar",
+   "general": "La Luna en un signo de tierra afín enciende tu creatividad y tus ganas de compartir lo que te apasiona. Tómate un respiro de la rutina estricta para dedicarte a un pasatiempo que te devuelva la sonrisa. Tu calidez será bienvenida por quienes te rodean.",
+   "amor": "Compartir planes con amistades te pondrá en un ambiente propicio para el romance y la alegría distendida.",
+   "dinero": "Invertir tiempo en capacitarte o explorar nuevas herramientas será muy provechoso más adelante.",
+   "salud": "Tu cuerpo se siente con buen tono y vitalidad; mantén esa armonía con una pausa reparadora.",
+   "consejo": "Pide apoyo cuando lo necesites, no cargues todo a solas."
+  },
+  "acuario": {
+   "titular": "Refugio en lo esencial",
+   "general": "La Luna transita tu zona familiar y te invita a concentrarte en el bienestar de tu casa. Compartir momentos tranquilos con los tuyos o resolver asuntos domésticos te dará contención. Hacer una pausa íntima te permitirá renovar fuerzas.",
+   "amor": "Tus metas personales pueden encontrar apoyo sincero en tu vínculo afectivo si hablas con claridad.",
+   "dinero": "Es una jornada propicia para revisar acuerdos financieros conjuntos y poner las cuentas en orden.",
+   "salud": "Mantén un ritmo sosegado y respeta tus tiempos de comida y descanso.",
+   "consejo": "Dedica un momento al final del día a agradecer lo vivido."
+  },
+  "piscis": {
+   "titular": "Ideas claras y diálogo fluido",
+   "general": "La Luna en Tauro agiliza tus intercambios y despierta tu curiosidad por aprender. Es un excelente día para enviar mensajes pendientes, escribir o conversar con personas de tu entorno cercano. Resolver pequeños trámites te quitará un peso de encima.",
+   "amor": "Te atraen las personas que enriquecen tu mirada del mundo y te inspiran a superarte.",
+   "dinero": "Los acuerdos compartidos demandan claridad y diplomacia; defiende tus intereses sin perder la calma.",
+   "salud": "Incorporar una caminata o una pausa activa le hará muy bien a tu cuerpo hoy.",
+   "consejo": "Descansa bien para que tus decisiones sean más certeras."
+  }
+ },
+ "frases": {
+  "1": "Hoy tienes el impulso necesario para mostrarte al mundo con autenticidad y confianza.",
+  "2": "Reconoce tus talentos prácticos y úsalos para construir estabilidad en tu vida.",
+  "3": "Una palabra dicha a tiempo puede abrir el camino hacia un entendimiento sincero.",
+  "4": "Haz de tu espacio íntimo un remanso de calma donde recobrar la serenidad.",
+  "5": "Dedica un momento a crear algo que nazca puramente de tu alegría interior.",
+  "6": "Atender los detalles cotidianos te devolverá el control y la tranquilidad que buscas.",
+  "7": "Escuchar con atención al otro es el primer paso para fortalecer cualquier lazo.",
+  "8": "Atrévete a soltar lo que ya cumplió su ciclo para dar espacio a lo nuevo.",
+  "9": "Busca una nueva perspectiva que renueve tus ganas de aprender y explorar.",
+  "10": "Avanza con constancia hacia tus metas, pues cada paso firme deja huella.",
+  "11": "Comparte tus sueños con quienes saben acompañar tu camino sin juzgarte.",
+  "12": "Encuentra en el silencio un espacio propicio para recargar tus energías y sanar."
+ }
+}
