@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 4 al 10 de enero de 2027",
+ "generado": "2026-12-20T13:09:06.129Z",
+ "signos": {
+  "aries": {
+   "titular": "Nuevas metas profesionales",
+   "general": "El Sol y Mercurio recorren tu zona de carrera y metas, dándote claridad mental para planificar tu futuro profesional. La Luna nueva del 7 de enero te invita a sembrar intenciones renovadas en este ámbito tan importante. El día 10 Marte se vuelve retrógrado en tu sector de rutina, sugiriéndote bajar un cambio en el trabajo diario. Aprovecha el martes 5 y el domingo 10 para conectar con tus proyectos con mayor entusiasmo.",
+   "amor": "El amor se cruza en tus caminos cotidianos o puede llegar a través de nuevas experiencias de expansión. Mantén tu mente abierta a conocer a alguien fuera de tu círculo habitual.",
+   "dinero": "El ritmo laboral es intenso y exigente, por lo que debes organizarte bien para evitar el agotamiento. Ve con especial calma el viernes 8 y cuida tus tiempos.",
+   "salud": "Un poco de aire libre y pausas sin pantallas te ayudan a mantener el equilibrio físico y mental. Atiende las señales de cansancio que puedan surgir hacia el final de la semana.",
+   "consejo": "Escucha más de lo que hablas.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "tauro": {
+   "titular": "Horizontes en expansión",
+   "general": "Durante esta semana el Sol transita tu casa de los viajes, los estudios y la expansión, impulsando tu deseo de aprender. La Luna nueva del 7 de enero cae en este mismo espacio, marcando un excelente momento para iniciar proyectos educativos o planificar travesías. El domingo 10 Marte se vuelve retrógrado en tu sector creativo, pidiéndote revisión en tus pasatiempos. Apóyate en la buena energía del miércoles 6 y jueves 7 para avanzar.",
+   "amor": "Un tema de confianza en pareja se puede sanar si hablas con honestidad y apertura. Es tiempo de dejar atrás viejos rencores para conectar desde un lugar más genuino.",
+   "dinero": "Un proyecto creativo o vinculado al exterior puede traer satisfacciones y crecimiento a mediano plazo. Mantén la constancia sin apresurar los resultados materiales.",
+   "salud": "Tu energía acompaña de buena manera, siendo un período propicio para sumar movimiento a tus días. Intenta transitar el sábado 9 con mayor calma y descanso.",
+   "consejo": "Cambia la rutina aunque sea en algo pequeño.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "geminis": {
+   "titular": "Profundidad en tus vínculos",
+   "general": "El Sol recorre tu casa de la intimidad y los recursos compartidos, invitándote a mirar hacia tu mundo interno. La potente Luna nueva del 7 de enero se instala en este sector para ayudarte a cerrar ciclos emocionales. El día 10 Marte comienza su retrogradación en tu área del hogar, pidiéndote paciencia con asuntos familiares. Los días sábado 9 y domingo 10 serán ideales para despejar la mente y conectar con nuevas ideas.",
+   "amor": "Venus favorece los vínculos profundos y el compromiso, siendo un momento ideal para formalizar o dialogar con sinceridad. La complicidad con tu pareja se fortalece notablemente.",
+   "dinero": "Organizar tus finanzas en conjunto o revisar temas de deudas y trámites pendientes será muy productivo. Evita tomar decisiones apresuradas el día miércoles 6.",
+   "salud": "Un poco de aire libre y pausas sin pantallas te ayudan a mantener el equilibrio emocional. Respeta tus momentos de recogimiento y descanso.",
+   "consejo": "Antes de responder, respira.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "cancer": {
+   "titular": "Renovación en tus relaciones",
+   "general": "Esta semana el Sol transita tu zona de pareja y socios, poniendo el foco absoluto en los vínculos cercanos. La Luna nueva del 7 de enero cae en este mismo sector, augurando un estupendo comienzo para renovar alianzas o compromisos. El domingo 10 Marte se vuelve retrógrado en tu área de comunicación, por lo que deberás medir tus palabras. Disfruta de los días lunes 4 y martes 5, que te traerán mayor fluidez en tus tareas.",
+   "amor": "Puede surgir una atracción especial o un renacimiento en la relación actual gracias al tránsito de Venus. El diálogo sincero afianzará lazos muy significativos.",
+   "dinero": "Los acuerdos y negociaciones avanzan de manera favorable si mantienes una postura clara y directa. Tu capacidad de entendimiento con socios o colegas será clave.",
+   "salud": "Necesitarás cuidar tus niveles de energía, especialmente hacia el domingo 10, cuando la calma será tu mejor aliada. Dedica tiempo a desconectar de las exigencias externas.",
+   "consejo": "Cuida tu energía como cuidas a los demás.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "leo": {
+   "titular": "Orden y creatividad en marcha",
+   "general": "El Sol transita tu casa de la rutina y el trabajo diario, ayudándote a poner orden en tus pendientes. La Luna nueva del 7 de enero te empuja a incorporar hábitos más saludables y eficientes en tu día a día. El día 10 Marte se vuelve retrógrado en tu sector financiero, sugiriendo prudencia con los recursos. Aprovecha la gran vitalidad de los días lunes 4 y martes 5 para disfrutar y crear.",
+   "amor": "Venus ingresa en tu zona de romance, abriendo una etapa ideal para enamorarse, divertirse o reavivar la llama. La alegría y el coqueteo estarán muy presentes.",
+   "dinero": "Cuidado con los impulsos a la hora de comprar, ya que tu atención estará puesta en la gestión económica. Planifica tus gastos con cabeza fría el viernes 8.",
+   "salud": "Te sientes con gran ánimo y vitalidad general, lo cual te permite afrontar tus responsabilidades con gracia. No descuides el descanso necesario para sostener este ritmo.",
+   "consejo": "Un hábito pequeño, repetido, hace la diferencia.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "virgo": {
+   "titular": "Pasión y proyectos personales",
+   "general": "Esta semana el Sol ilumina tu casa del romance, la creatividad y la diversión, llenando tus días de entusiasmo. La Luna nueva del 7 de enero en este espacio te anima a dar vida a un proyecto personal largamente anhelado. El domingo 10 Marte comienza a retrogradar en tu propio signo, invitándote a revisar tu energía y tus impulsos. Apóyate en el bienestar de los días miércoles 6 y jueves 7 para avanzar con confianza.",
+   "amor": "El amor se vive puertas adentro con calidez, donde una cena íntima vale más que cualquier salida social. La complicidad y la ternura ganan espacio en tu corazón.",
+   "dinero": "Tienes motivación para ir tras tus metas, pero la retrogradación de Marte te pide medir tus acciones. Toma la iniciativa sin atropellarte.",
+   "salud": "Tu vitalidad acompaña muy bien, siendo un período propicio para sumar movimiento y sostener hábitos saludables. Evita exigirte de más el domingo 10 y descansa.",
+   "consejo": "Agradece algo antes de dormir.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "libra": {
+   "titular": "Hogar y nuevos comienzos",
+   "general": "El Sol transita por tu casa del hogar y la familia, invitándote a ordenar tu espacio vital. La Luna nueva del 7 de enero te regala una excelente oportunidad para sembrar intenciones en este mismo ámbito y renovar la energía doméstica. El miércoles 6 será un día para ir con calma y descansar, mientras que el sábado 9 la energía del romance y la creatividad fluirá a tu favor.",
+   "amor": "El coqueteo fluye con naturalidad en tus conversaciones cotidianas y alguien muy cercano podría sorprenderte con un gesto tierno. Las charlas sinceras fortalecen los vínculos afectivos.",
+   "dinero": "Conviene trabajar en silencio y preparar tus proyectos lejos de las distracciones. Lo que planifiques con cuidado ahora dará frutos muy sólidos más adelante.",
+   "salud": "Un poco de aire libre y pausas prolongadas sin pantallas te ayudarán a mantener el equilibrio mental.",
+   "consejo": "Pide lo que necesitas sin rodeos.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "escorpio": {
+   "titular": "Palabras que abren puertas",
+   "general": "Tu atención se concentra en la comunicación y en los lazos con tu entorno cercano gracias al tránsito del Sol. El 7 de enero la Luna nueva se instala en esa misma área, marcando un momento ideal para iniciar proyectos de estudio o expresión. El lunes 4 y el martes 5 serán jornadas muy favorables, mientras que el domingo 10 te pedirá mayor tranquilidad.",
+   "amor": "En el plano sentimental buscas seguridad emocional y gestos concretos por encima de las palabras vacías. La complicidad se construye desde la autenticidad.",
+   "dinero": "Tus contactos y el intercambio de ideas activan nuevas oportunidades laborales. Confía en tu capacidad de negociación para avanzar hacia tus metas.",
+   "salud": "Mantén una energía pareja respetando tus horarios de descanso y alimentación sin exigirte de más.",
+   "consejo": "Tu intuición sabe algo que tu mente todavía no.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "sagitario": {
+   "titular": "Impulso hacia tus metas",
+   "general": "El Sol ilumina tu zona de recursos y valores personales, ayudándote a ordenar tus prioridades económicas. El 7 de enero se produce la Luna nueva en este mismo sector, un momento perfecto para fijar nuevas intenciones sobre cómo administras tu energía y tus bienes. El fin de semana del 9 y 10 la Luna potencia tu bienestar, aunque el miércoles 6 requerirá que bajes un cambio.",
+   "amor": "Te sientes magnético y las personas se acercan de manera natural a tu espacio. Es una etapa excelente para mostrarte tal cual eres y disfrutar del romance.",
+   "dinero": "Tu ambición personal se destaca y cuentas con una gran visibilidad para mostrar tus talentos. Ve tras tus objetivos con confianza.",
+   "salud": "Tu vitalidad acompaña todas tus iniciativas, siendo un período propicio para sumar movimiento y afianzar hábitos saludables.",
+   "consejo": "Sal a caminar sin el teléfono.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "capricornio": {
+   "titular": "Tu momento de brillar",
+   "general": "Con el Sol transitando tu propio signo, la energía vital se recarga y eres el absoluto protagonista del ciclo. La Luna nueva del 7 de enero cae en tu casa de la identidad, marcando el inicio de tu etapa más personal del año para renovar propósitos. El miércoles 6 y el jueves 7 la Luna te favorece enormemente, reservando el lunes 4 para descansar.",
+   "amor": "Los asuntos del corazón se viven con mayor profundidad y podrías experimentar sentimientos intensos que aún prefieres guardar. Date el tiempo necesario para procesar lo que sientes.",
+   "dinero": "Se abren puertas muy interesantes vinculadas a estudios, horizontes lejanos o nuevos conocimientos. Tu capacidad de enfoque es tu gran aliada.",
+   "salud": "Tu energía acompaña con fuerza, siendo un gran momento para incorporar rutinas que cuiden tu bienestar físico.",
+   "consejo": "Celebra los avances, por pequeños que sean.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "acuario": {
+   "titular": "Pausa y renovación interior",
+   "general": "El Sol recorre tu casa de la introspección y el cierre de ciclos, pidiéndote momentos de recogimiento. La Luna nueva del 7 de enero en este mismo espacio te invita a soltar el pasado y sembrar intenciones de renovación espiritual. El sábado 9 y el domingo 10 la Luna entra en tu signo devolviéndote el protagonismo, mientras que el miércoles 6 es mejor ir con calma.",
+   "amor": "El amor se disfruta mejor en ámbitos sociales y las salidas con amigos te traerán gratas sorpresas. Compartir tus ideales con otros te acerca a personas afines.",
+   "dinero": "Los temas financieros compartidos o recursos de terceros pueden requerir de tu atención y análisis detallado. Mantén la prudencia en las cuentas.",
+   "salud": "Procura descansar las horas necesarias y regalarte momentos de silencio para aquietar la mente.",
+   "consejo": "Elige la paz antes que tener la razón.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "piscis": {
+   "titular": "Proyectos y redes en marcha",
+   "general": "El Sol transita por tu zona de amistades y proyectos a futuro, conectándote fuertemente con tus sueños colectivos. La Luna nueva del 7 de enero en este sector es ideal para integrarte a nuevos grupos y definir metas compartidas. El martes 5 y el miércoles 6 se perfilan como días excelentes, en tanto que el sábado 9 será prudente avanzar con cautela.",
+   "amor": "Un vínculo de amistad podría transformarse en algo más o un proyecto compartido fortalecerá tu relación actual. La complicidad intelectual suma puntos.",
+   "dinero": "Las alianzas y el trabajo en equipo son la clave para alcanzar el éxito en tus tareas. Negocia con firmeza pero mantén la flexibilidad.",
+   "salud": "Un poco de aire libre y pausas conscientes sin pantallas te ayudarán a mantener el equilibrio emocional.",
+   "consejo": "No compares tu camino con el de nadie.",
+   "modelo": "gemini-3.5-flash-lite"
+  }
+ }
+}

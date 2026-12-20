@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 25 al 31 de enero de 2027",
+ "generado": "2026-12-20T13:32:04.301Z",
+ "signos": {
+  "aries": {
+   "titular": "Nuevos horizontes y acuerdos claros",
+   "general": "Con el Sol y Mercurio en Acuario, tu energía social y los planes a futuro cobran un impulso especial. El miércoles 27 será ideal para dialogar con socios o pareja, mientras que el 29 de enero, el cuarto menguante en Escorpio te pide resolver temas compartidos pendientes. Tómate el viernes con serenidad para evaluar compromisos antes de que Mercurio pase a tu zona de introspección el 31. Es una semana para sentar bases firmes con quienes te rodean.",
+   "amor": "Venus en Sagitario te impulsa a buscar vínculos que expandan tu visión y rompan la rutina. Si estás en pareja, compartir un proyecto o planear un viaje encenderá la chispa. Para quienes están solteros, la afinidad intelectual será la clave de la atracción.",
+   "dinero": "En el trabajo el ritmo es exigente, pero Marte retrógrado te aconseja revisar los detalles antes de dar un paso definitivo. Organiza tus prioridades diarias sin precipitarte en decisiones apresuradas. La constancia meticulosa te evitará retrabajos innecesarios.",
+   "salud": "Evita sobrecargarte con tareas acumuladas para cuidar tu sistema nervioso. Incorpora pausas activas, estiramientos y asegúrate de mantener un buen ciclo de sueño.",
+   "consejo": "Aprende a delegar para recuperar tu tranquilidad.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "tauro": {
+   "titular": "Definir metas y fortalecer lazos",
+   "general": "Tu proyección profesional y tus metas a largo plazo se iluminan gracias al tránsito solar por tu casa diez. Inicias la semana con gran dinamismo entre el lunes 25 y el martes 26 para ordenar tus tareas. El 29 de enero, el cuarto menguante en Escorpio te invita a aclarar dinámicas en tus relaciones personales y societarias. Hacia el domingo 31, conviene frenar el ritmo y asimilar los cambios con serenidad.",
+   "amor": "La presencia de Venus profundiza la complicidad emocional y pide sinceridad absoluta con quien tienes al lado. No te conformes con conversaciones superficiales y abre espacio a la vulnerabilidad. La intimidad se fortalece si ambos están dispuestos a ceder un poco.",
+   "dinero": "Tus talentos creativos tienen un gran potencial, pero Marte retrógrado te pide paciencia para pulirlos sin prisas. No te lances a gastar en proyectos sin una planificación previa bien fundamentada. Revisa los acuerdos contractuales con detenimiento antes de sellar compromisos.",
+   "salud": "Mantén el balance pasando tiempo al aire libre y desconectando de las pantallas en tus momentos libres. Cuidar tu postura y darte respiros durante la jornada laboral renovará tu bienestar.",
+   "consejo": "Elige con sabiduría tus batallas diarias.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "geminis": {
+   "titular": "Expansión mental y acuerdos valiosos",
+   "general": "Tu curiosidad y deseos de aprender se expanden con el tránsito del Sol por tu casa nueve. Aprovecha el martes 26 y el jueves 28 para comunicar tus ideas y conectar con personas afines. El cuarto menguante del 29 de enero en Escorpio te pide depurar tu rutina diaria de labores innecesarias. El 31 de enero, con el ingreso de Mercurio a Piscis, tu atención se dirigirá con fuerza hacia el rumbo profesional.",
+   "amor": "Venus en tu sector de la pareja crea un clima propicio para la armonía y la complicidad mutua. Si estás en una relación, es un momento excelente para dialogar sobre metas compartidas y limar asperezas. Si buscas el amor, mantén una actitud abierta ante personas de horizontes distintos.",
+   "dinero": "Las tareas vinculadas a tu hogar o el trabajo a distancia pueden requerir ajustes debido a Marte retrógrado. Evita discutir por temas domésticos o de presupuesto sin antes tener los datos claros. Concéntrate en resolver los asuntos pendientes paso a paso.",
+   "salud": "Gozas de buen entusiasmo, pero conviene no desgastar tu energía asumiendo más responsabilidades de las debidas. Ajusta tus horarios de comida y descanso para mantener la vitalidad alta.",
+   "consejo": "Libera espacio para lo que de verdad suma.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "cancer": {
+   "titular": "Transformación interna y orden práctico",
+   "general": "El Sol en tu casa ocho ilumina procesos profundos de renovación y manejo de recursos compartidos. Hacia el 29 de enero, el cuarto menguante en Escorpio te ayuda a cerrar ciclos emocionales y recuperar tu inspiración personal. El viernes 29 y el sábado 30 serán jornadas favorables para conectar con tus afectos con mayor calma. El domingo 31, Mercurio entra en Piscis y abre tu mente a nuevas perspectivas.",
+   "amor": "Disfrutas de gestos cotidianos y detalles sencillos gracias a la calidez de Venus en tu sector del día a día. Puede surgir una química especial en tu entorno de trabajo o en actividades compartidas. Si tienes pareja, colaborar juntos en proyectos comunes reforzará la unión.",
+   "dinero": "Júpiter respalda tu capacidad de generar recursos propios, pero Marte retrógrado te exige prudencia en las comunicaciones. Lee bien los contratos y no te apresures al enviar mensajes sobre temas de dinero. La claridad y la cortesía serán tus mejores herramientas para evitar malentendidos.",
+   "salud": "Mantén rutinas equilibradas sin someter tu cuerpo a ritmos extremos ni tensiones innecesarias. Cuidar tu alimentación y practicar técnicas de relajación al final del día calmará cualquier inquietud.",
+   "consejo": "Escucha a tu intuición sin perder la practicidad.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "leo": {
+   "titular": "Vínculos compartidos y creatividad viva",
+   "general": "La interacción con los demás toma protagonismo esta semana con el Sol y Mercurio enfocados en tu casa siete. El martes 26 facilitará los intercambios fluidos y las conversaciones importantes con socios o afectos. Para el 29 de enero, el cuarto menguante en Escorpio te pide ordenar asuntos domésticos y armonizar la convivencia familiar. Cerrarás la semana el 31 con Mercurio entrando en Piscis, invitándote a profundizar en acuerdos comunes.",
+   "amor": "Venus en tu casa cinco resalta tu magnetismo personal, facilitando momentos de juego, romance y seducción. Si estás en pareja, es una ocasión inmejorable para renovar la pasión con una salida diferente. Quienes no tienen compromiso podrán llamar la atención con su calidez natural.",
+   "dinero": "Marte retrógrado en tu sector financiero aconseja pausar las compras impulsivas y revisar tus presupuestos. Analiza bien antes de destinar capital a gastos que puedan postergarse sin problemas. La previsión te dará la seguridad económica que buscas en este momento.",
+   "salud": "Tu vitalidad es notable, pero necesitas dosificar la energía para no llegar exhausto al fin de semana. Regálate instantes de esparcimiento creativo que nutran tu espíritu y despejen la mente.",
+   "consejo": "Da prioridad a lo que te brinda paz.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "virgo": {
+   "titular": "Organización consciente y pasos seguros",
+   "general": "El Sol transita tu casa seis, poniendo el acento en tus hábitos cotidianos y tu bienestar laboral. Comenzarás la semana con buen paso entre el lunes 25 y el miércoles 27 para ordenar tus prioridades prácticas. El 29 de enero, el cuarto menguante en Escorpio te anima a despejar dudas y soltar conversaciones que ya no aportan. Con el ingreso de Mercurio en Piscis el domingo 31, el diálogo con tu pareja o tus colaboradores requerirá más empatía.",
+   "amor": "Venus en tu entorno hogareño promueve momentos de ternura y tranquilidad junto a quienes amas. En la pareja, buscar un ambiente de serenidad en casa será el mejor antídoto frente a tensiones externas. La suavidad en tus palabras te abrirá puertas sentimentales sinceras.",
+   "dinero": "Marte retrógrado en tu propio signo sugiere canalizar tu empuje con paciencia, sin presionarte ni presionar al entorno de trabajo. Revisa los detalles de cada proyecto antes de entregarlo para garantizar la excelencia. Evita debates innecesarios y concéntrate en tus responsabilidades individuales.",
+   "salud": "Tu cuerpo responderá bien si mantienes un ritmo constante y sumas movimiento suave a tus días. Evita el perfeccionismo excesivo para no cargar tensión muscular en la espalda y el cuello.",
+   "consejo": "Avanza a tu propio compás sin exigencias desmedidas.",
+   "modelo": "gemini-3.8-flash"
+  },
+  "libra": {
+   "titular": "Constancia ante todo",
+   "general": "Esta semana el Sol transita tu zona de romance, creatividad y diversión, llenando tus días de vitalidad. El cuarto menguante del 29 de enero te invita a ordenar tus recursos y cerrar pendientes económicos. Aprovecha el martes 26 y miércoles 27 para conectar con tu energía personal, y tómate el sábado 30 con calma. Hacia el final del período, el ingreso de Mercurio a Piscis el 31 te ayudará a organizar mejor tus rutinas cotidianas.",
+   "amor": "El coqueteo fluye con naturalidad en tus conversaciones habituales y alguien cercano podría sorprenderte gratamente. Disfruta de los momentos lúdicos sin sobrepensar el futuro.",
+   "dinero": "Trabaja en silencio y con constancia, ya que lo que prepares ahora dará frutos más adelante. Con la influencia de Marte retrógrado en tu sector de introspección, es prudente no forzar situaciones y revisar todo antes de avanzar.",
+   "salud": "Tu energía se mantiene pareja durante estos días. Respeta tus horarios de descanso y alimentación sin exigirte de más.",
+   "consejo": "Duerme bien, decide mejor.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "escorpio": {
+   "titular": "Viento a favor",
+   "general": "La energía de esta semana se concentra en tu hogar y entorno familiar gracias al paso del Sol. El cuarto menguante del 29 de enero cae directamente en tu signo, potenciando tu renovación interior para soltar lo que ya no sirve. Los días 29 y 30 serán ideales para destacar, mientras que el jueves 28 requerirá mayor paciencia. El día 31, Mercurio se mudará a tu área creativa, abriendo canales muy inspiradores.",
+   "amor": "En las relaciones afectivas buscas seguridad y gestos concretos más que palabras vacías. Demuestra lo que sientes mediante acciones cotidianas.",
+   "dinero": "Un proyecto compartido puede despegar con fuerza si todos reman hacia la misma dirección. Además, cuentas con el respaldo expansivo en tu carrera profesional, aunque Marte retrógrado te recuerda la importancia de revisar cada paso.",
+   "salud": "Tu vitalidad acompaña de excelente manera este ciclo. Es un buen período para sumar movimiento físico y sostener hábitos saludables.",
+   "consejo": "Tu palabra tiene valor: cuídala.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "sagitario": {
+   "titular": "Tiempo de cosechar",
+   "general": "Los temas de comunicación, aprendizaje y entorno cercano toman protagonismo con el Sol recorriendo tu zona afín. El cuarto menguante del 29 de enero te pide una pausa para el descanso y la introspección. Disfruta de la buena energía social del martes 26 y prepárate para recibir tu mejor día el domingo 31, cuando la Luna visite tu signo. El último día del mes, Mercurio ingresa a tu área hogareña para calmar las aguas familiares.",
+   "amor": "Tu magnetismo personal está muy alto y las personas se acercarán con facilidad. Es el momento perfecto para mostrarte tal cual eres, sin filtros.",
+   "dinero": "Tu ambición profesional se potencia y puedes conseguir una gran visibilidad si te lo propones. Recuerda que Marte retrógrado aconseja prudencia y evita tomar decisiones apuradas.",
+   "salud": "Mantienes una energía estable que te permite cumplir con tus obligaciones. No olvides cuidar tus horas de sueño y comer a tiempo.",
+   "consejo": "Agradece algo antes de dormir.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "capricornio": {
+   "titular": "Equilibrio y ajustes",
+   "general": "Esta semana el Sol ilumina tu casa de los recursos propios y la estabilidad material. El cuarto menguante del 29 de enero te ayuda a soltar expectativas rígidas con respecto a tus proyectos futuros y amistades. El lunes 25 empieza con gran claridad mental, el viernes 29 trae momentos gratos en grupo y el domingo 31 es mejor tomárselo con calma. Cierra la semana con Mercurio ingresando a tu sector de comunicación.",
+   "amor": "Pueden surgir sentimientos intensos o un romance en secreto que prefieres mantener en reserva por ahora. Date el tiempo necesario para procesar lo que sientes.",
+   "dinero": "Capacitarte y adquirir nuevos conocimientos es la mejor inversión que puedes hacer en este momento. La retrogradación de Marte te sugiere revisar contratos o acuerdos antes de firmar.",
+   "salud": "Te sientes con buen ánimo y fortaleza física. Aprovecha este impulso vital, pero asegúrate de descansar lo suficiente.",
+   "consejo": "Antes de responder, respira.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "acuario": {
+   "titular": "El cielo te acompaña",
+   "general": "Es tu temporada y el Sol en tu signo potencia al máximo tu identidad y energía personal. El cuarto menguante del 29 de enero te invita a cerrar ciclos en el ámbito profesional y de metas a largo plazo. El lunes 25 es un día para avanzar con pies de plomo, mientras que el martes 26 y el miércoles 27 la Luna te regala momentos muy inspiradores. El 31, Mercurio se despide de tu signo para ingresar en tu zona de recursos.",
+   "amor": "Las experiencias afectivas se disfrutan mucho más en un contexto social o mediante salidas con amigos. Permítete compartir tus alegrías con tu círculo.",
+   "dinero": "Es una etapa idónea para revisar deudas, compromisos compartidos y estructurar tus finanzas. Mantén la prudencia ante cualquier movimiento que dicte Marte retrógrado.",
+   "salud": "Disfrutas de una gran vitalidad que contagia a los demás. Canaliza ese entusiasmo de manera constructiva y cuida tus momentos de ocio.",
+   "consejo": "Rodéate de quien te suma.",
+   "modelo": "gemini-3.5-flash-lite"
+  },
+  "piscis": {
+   "titular": "Escucha antes de actuar",
+   "general": "El tránsito del Sol por tu casa final fomenta el descanso, la conexión espiritual y la introspección. El cuarto menguante del 29 de enero te ayuda a soltar viejas creencias y ordenar tu mente. El miércoles 27 es mejor transitarlo con calma, pero los días 29 y 30 la Luna te trae una energía sumamente favorable. Para cerrar la semana, el ingreso de Mercurio a tu signo el 31 renovará tu claridad y expresión.",
+   "amor": "Un vínculo cercano puede brindarte un apoyo muy valioso en asuntos profesionales o prácticos. La complicidad se construye desde la empatía.",
+   "dinero": "Podrías enfrentar algún desafío por parte de socios o colegas, por lo que conviene responder con estrategia y paciencia. Marte retrógrado en tu zona de parejas pide evitar discusiones innecesarias.",
+   "salud": "Tomar aire fresco, caminar al aire libre y hacer pausas sin pantallas te devolverán el eje. Regálate momentos de silencio.",
+   "consejo": "Pon límites con cariño.",
+   "modelo": "gemini-3.5-flash-lite"
+  }
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 18 al 24 de enero de 2027",
+ "generado": "2026-12-20T13:22:27.815Z",
+ "signos": {
+  "aries": {
+   "titular": "Proyectos compartidos y momentos creativos",
+   "general": "El 20 de enero el Sol ingresa a Acuario, encendiendo tu casa 11 para poner la atención en tus amistades y proyectos a futuro. Por su parte, la Luna llena en Leo del 22 de enero moviliza tu casa 5, sacando a la luz emociones vinculadas al romance y la creatividad. Aprovecha el viernes 22 y el sábado 23 para conectar con lo que te apasiona y disfrutar de momentos divertidos. El jueves 21 conviene tomarse las cosas con más calma.",
+   "amor": "Con Venus en tu casa 9 y la energía de la Luna llena en tu zona del romance, el amor puede surgir a través de viajes, estudios o redes. Disfruta de la buena química sin presionar los tiempos de la relación.",
+   "dinero": "Tendrás días de trabajo intenso y rutina cargada en tu casa 6. Sin embargo, con Marte retrógrado en Virgo es indispensable que revises cada detalle antes de avanzar y evites sobrecargarte.",
+   "salud": "Desconectar de las pantallas y salir al aire libre te ayudará a despejar la mente. Regálate momentos de pausa para renovar tu energía física.",
+   "consejo": "Pon orden en tu espacio para aclarar tus pensamientos.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "tauro": {
+   "titular": "Claridad en tus metas profesionales",
+   "general": "A partir del 20 de enero, la llegada del Sol a Acuario ilumina tu casa 10 para impulsar tu carrera y tus metas más importantes. La Luna llena del 22 de enero en Leo trae definiciones en tu casa 4, poniendo el foco en tu hogar y la relación familiar. Es una semana para equilibrar tus aspiraciones personales con la vida íntima. El miércoles 20 y el domingo 24 serán tus mejores momentos, mientras que el viernes 22 requerirá paciencia.",
+   "amor": "Venus en tu casa 8 te invita a profundizar en los lazos afectivos. Hablar con absoluta honestidad te permitirá sanar la confianza y afianzar la intimidad con tu pareja.",
+   "dinero": "Tu lado creativo puede abrirte caminos para generar recursos si te conectas con tus pasiones. Recuerda que Marte está retrógrado en tu casa 5, así que conviene revisar los proyectos con calma antes de invertir esfuerzo.",
+   "salud": "Cuentas con una excelente energía para incorporar hábitos saludables a tu día a día. Sostener una rutina de movimiento suave beneficiará tu cuerpo y tu estado de ánimo.",
+   "consejo": "Establece límites sanos expresándote siempre desde el afecto.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "geminis": {
+   "titular": "Horizontes abiertos y diálogos enriquecedores",
+   "general": "El Sol empieza a recorrer Acuario el 20 de enero, activando tu casa 9 y motivándote a expandir tus estudios, viajes e ideas. Además, la Luna llena del 22 de enero en Leo ilumina tu casa 3, favoreciendo conversaciones clave en tu entorno cercano. Tus mejores días son el lunes 18 y el martes 19, perfectos para mostrar tu vitalidad. Reserva el domingo 24 para descansar y evitar discusiones innecesarias.",
+   "amor": "El paso de Venus por tu casa 7 beneficia notablemente las relaciones de pareja y asociaciones. Es un gran momento para dialogar con claridad, definir planes compartidos o reconciliarte si hubo distanciamientos.",
+   "dinero": "Dedicar tiempo a trabajar desde la tranquilidad de tu hogar te resulta especialmente productivo esta semana. Con Marte retrógrado en la casa 4, mantén la prudencia y no fuerces decisiones apresuradas.",
+   "salud": "Tu nivel de vitalidad es elevado y te permite sostener hábitos positivos con facilidad. Mantén el ritmo sin olvidarte de descansar cuando tu cuerpo lo pida.",
+   "consejo": "Expresa gratitud al finalizar cada una de tus jornadas.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "cancer": {
+   "titular": "Transformaciones profundas y orden financiero",
+   "general": "El 20 de enero el Sol entra en Acuario y destaca la casa 8, invitándote a revisar la intimidad y los recursos compartidos. La Luna llena del 22 de enero en Leo ilumina tu casa 2, aportando claridad sobre tus finanzas personales y tu valoración personal. Aprovecha el miércoles 20 y el jueves 21, días en los que la Luna en tu signo potenciará tu energía personal. El martes 19 conviene bajar las revoluciones y actuar con cautela.",
+   "amor": "El amor verdadero se demuestra a través de gestos sencillos y ayuda mutua en la rutina cotidiana. Estar presente para quien quieres fortalecerá profundamente el vínculo.",
+   "dinero": "Los acuerdos y trámites marchan por buen camino si te expresas de forma directa y clara. Júpiter favorece tus recursos propios, aunque Marte retrógrado te pide revisar detenidamente cada documento antes de firmar.",
+   "salud": "Te sientes con muy buen estado de ánimo y gran vitalidad física. Disfruta esta energía positiva, pero reserva momentos para un reposo reparador.",
+   "consejo": "Mantén la calma y agradece lo avanzado día a día.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "leo": {
+   "titular": "Protagonismo personal y vínculos intensos",
+   "general": "El ingreso del Sol en Acuario el 20 de enero enfoca toda tu atención en la casa 7, ideal para consolidar alianzas y la vida en pareja. Tu gran momento llega con la Luna llena en tu signo el 22 de enero, iluminando tu casa 1 y haciendo relucir tu verdadera identidad. El viernes 22 y el sábado 23 serán jornadas ideales para brillar y tomar decisiones con seguridad. El miércoles 20 procura avanzar con suavidad sin buscar confrontaciones.",
+   "amor": "La presencia de Venus en tu casa 5 llena de romance, alegría y buena química tu vida sentimental. Es un periodo fantástico para organizar citas especiales y compartir risas sinceras.",
+   "dinero": "Tienes un impulso marcado para generar recursos gracias al tránsito de Marte en tu casa 2. No obstante, al estar retrógrado, debes evitar gastos impulsivos y revisar con cautela cualquier negociación económica.",
+   "salud": "Tu fuerza vital te acompaña para iniciar rutinas que mejoren tu bienestar físico. Aprovecha para sumar movimiento moderado y cuidar tu cuerpo de manera constante.",
+   "consejo": "Una acción hoy vale más que muchos planes.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "virgo": {
+   "titular": "Renovación interior y cuidado cotidiano",
+   "general": "A partir del 20 de enero, el Sol en Acuario ilumina tu casa 6 para ayudarte a perfeccionar la rutina diaria y el trabajo. Por otro lado, la Luna llena del 22 de enero cae en tu casa 12, invitándote a realizar una pausa reconfortante de introspección y descanso. El lunes 18 e incluso el domingo 24 serán días excelentes para enfocarte en tus metas y recuperar el centro. El sábado 23 tómatelo con calma y evita sobrecargarte.",
+   "amor": "Busca la calidez del hogar y la compañía de personas que te aporten tranquilidad. El afecto genuino se construye en entornos de serenidad y comprensión mutua.",
+   "dinero": "Tu determinación es muy fuerte esta semana con Marte transitando por tu signo. Sin embargo, al estar retrógrado, canaliza esa fuerza en objetivos concretos y evita engancharte en discusiones de trabajo.",
+   "salud": "Tu vitalidad está firme, pero la Luna llena en la casa 12 pide que no descuides el descanso mental. Equilibra tu rendimiento con suficientes horas de sueño reparador.",
+   "consejo": "Aprende a soltar lo que está fuera de tu control.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "libra": {
+   "titular": "Inspiración y encuentros significativos",
+   "general": "El 20 de enero el Sol entra en Acuario y activa tu sector de la creatividad, el romance y el disfrute personal. Sentirás un impulso renovado para expresarte con autenticidad y buscar momentos de esparcimiento. Hacia el 22 de enero, la Luna llena en Leo ilumina tu casa de las amistades y los proyectos colectivos, trayendo definiciones importantes con personas cercanas. Aprovecha el lunes 18 y el martes 19 para conectar con ideas expansivas, pero modera el ritmo el jueves 21.",
+   "amor": "Tu calidez y capacidad de diálogo abren puertas en el terreno sentimental. Un mensaje sincero o una charla amena en tu entorno cotidiano bastará para generar un acercamiento especial.",
+   "dinero": "Con Marte retrógrado en tu zona de introspección, es prudente no acelerar acuerdos ni involucrarte en roces laborales. Analiza bien cada propuesta y posterga decisiones drásticas para más adelante.",
+   "salud": "Dedica tiempo a desconectarte de las pantallas y busca el contacto con el aire libre. Pequeñas pausas a lo largo del día te devolverán la serenidad mental.",
+   "consejo": "Introduce un cambio pequeño en tu rutina diaria.",
+   "modelo": "gemini-flash-latest"
+  },
+  "escorpio": {
+   "titular": "Bases firmes y logros profesionales",
+   "general": "La energía se vuelca hacia tus raíces el 20 de enero con el ingreso del Sol en Acuario, lo que te invita a priorizar el hogar y la vida familiar. Esta mirada interior se complementa con la Luna llena del 22 de enero en Leo, que marca el cierre o la culminación de un ciclo importante en tus metas profesionales. El miércoles 20 y el jueves 21 son ideales para proyectar a largo plazo, mientras que el viernes 22 conviene actuar con moderación y calma ante las exigencias externas.",
+   "amor": "Valoras los hechos antes que las promesas y buscarás mayor estabilidad afectiva. Demuestra tu cariño a través de detalles cotidianos que aporten seguridad a la relación.",
+   "dinero": "Júpiter impulsa tus objetivos profesionales y te permite ganar visibilidad. Sin embargo, Marte retrógrado aconseja no apresurar proyectos compartidos con amistades o grupos de trabajo.",
+   "salud": "Cuentas con una vitalidad constante para sostener rutinas saludables. Mantener la constancia en el descanso te permitirá rendir sin agotarte.",
+   "consejo": "Pon orden en tu espacio personal para despejar la mente.",
+   "modelo": "gemini-flash-latest"
+  },
+  "sagitario": {
+   "titular": "Claridad mental y brillo propio",
+   "general": "A partir del 20 de enero, con el Sol iluminando tu casa de la comunicación, tu curiosidad intelectual y el contacto con tu entorno se dinamizan enormemente. El 22 de enero, la Luna llena en Leo trae revelaciones y conclusiones en torno a estudios, trámites o proyectos de expansión. El viernes 22 y el sábado 23 serán tus días más favorables para ampliar horizontes, aunque el jueves 21 te exigirá prudencia y paciencia en tus intercambios cotidianos.",
+   "amor": "Con Venus transitando por tu propio signo, tu magnetismo y encanto natural se potencian. Estarás en el centro de las miradas, facilitando la conexión genuina con quien te interese.",
+   "dinero": "En lo laboral se presentan oportunidades para demostrar tu experiencia y liderazgo. Aun así, Marte retrógrado en tu sector profesional sugiere revisar la estrategia antes de dar pasos definitivos.",
+   "salud": "Alternar el trabajo con momentos al aire libre aliviará cualquier tensión acumulada. Cuidar tus pausas evitará la saturación mental por exceso de estímulos.",
+   "consejo": "Presta atención a lo que te dicta tu intuición.",
+   "modelo": "gemini-flash-latest"
+  },
+  "capricornio": {
+   "titular": "Enfoque práctico y reflexión profunda",
+   "general": "El 20 de enero el Sol ingresa en Acuario, poniendo el foco en tu economía y en la manera en que gestionas tus recursos personales. Por su parte, la Luna llena del 22 de enero en Leo pone de manifiesto temas ligados a compromisos compartidos y finanzas conjuntas, ayudándote a clarificar acuerdos pendientes. Los días 21 y 24 serán especialmente fluidos para dialogar y planificar, pero será conveniente moderar tus expectativas y descansar más el sábado 23.",
+   "amor": "Es una etapa propicia para la introspección afectiva y para procesar sentimientos con serenidad. No te apresures a poner etiquetas y dale tiempo al vínculo para madurar.",
+   "dinero": "Invertir tiempo en capacitarte o perfeccionar tus conocimientos será tu mayor ventaja. Procura revisar documentos con calma antes de asumir nuevos compromisos a largo plazo.",
+   "salud": "Mantén una rutina equilibrada respetando tus horas de sueño y de alimentación. Evita sobrecargarte de responsabilidades que no te corresponden asumir en este momento.",
+   "consejo": "Despeja tu entorno físico para encontrar mayor claridad.",
+   "modelo": "gemini-flash-latest"
+  },
+  "acuario": {
+   "titular": "Comienza tu temporada de renovación",
+   "general": "El 20 de enero el Sol entra en tu signo, marcando el inicio de tu temporada y brindándote una inyección de vitalidad para renovar tus intenciones personales. Además, el 22 de enero la Luna llena en Leo impacta de lleno en tu casa de las relaciones, facilitando definiciones y conversaciones determinantes con socios o pareja. Aprovecha el lunes 18 y el martes 19 para conectar con lo que te apasiona, pero baja las revoluciones el domingo 24 para evitar roces innecesarios.",
+   "amor": "Los planes compartidos y las reuniones grupales favorecen el acercamiento amoroso. Si estás en pareja, la Luna llena te ayudará a sincerar expectativas mutuas de forma constructiva.",
+   "dinero": "Es un período favorable para revisar cuentas compartidas o acuerdos económicos pendientes. Con Marte retrógrado, analiza bien los detalles antes de firmar o negociar cualquier recurso.",
+   "salud": "Tu vitalidad se encuentra en alza gracias al tránsito solar por tu signo. Canaliza ese dinamismo adoptando un nuevo hábito de movimiento que disfrutes.",
+   "consejo": "Prioriza un buen descanso para tomar mejores decisiones.",
+   "modelo": "gemini-flash-latest"
+  },
+  "piscis": {
+   "titular": "Cierre de ciclos y organización",
+   "general": "A partir del 20 de enero, con el ingreso del Sol en Acuario, inicias un período propicio para el retiro reflexivo y la calma interior. El 22 de enero, la Luna llena en Leo iluminará tu sector del trabajo diario y el autocuidado, ayudándote a poner en orden rutinas que ya no resultaban prácticas. El miércoles 20 y el jueves 21 sentirás mayor ligereza y creatividad, mientras que el martes 19 convendrá transitarlo sin apuros ni sobreexigencias.",
+   "amor": "Tu carisma en el ámbito social y laboral puede propiciar encuentros interesantes. Mantén la cercanía con quienes comparten tus mismos valores y proyectos de vida.",
+   "dinero": "En el trabajo cotidiano se abren buenas perspectivas gracias al respaldo de Júpiter. Sin embargo, Marte retrógrado en tu casa de las asociaciones aconseja dialogar con paciencia frente a cualquier diferencia de criterio.",
+   "salud": "Equilibrar tus horarios y desconectar a tiempo de las obligaciones será clave para tu bienestar. Busca momentos breves de pausa que te ayuden a recargar energías.",
+   "consejo": "Aprende a escuchar antes de emitir una respuesta.",
+   "modelo": "gemini-flash-latest"
+  }
+ }
+}

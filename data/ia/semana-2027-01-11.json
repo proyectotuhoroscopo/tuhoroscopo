@@ -1,0 +1,114 @@
+{
+ "periodo": "Semana del 11 al 17 de enero de 2027",
+ "generado": "2026-12-20T13:13:49.453Z",
+ "signos": {
+  "aries": {
+   "titular": "Claridad y acción personal",
+   "general": "El Sol ilumina tu sector profesional impulsando tus metas más ambiciosas durante estos días. El 13 de enero Mercurio ingresa a Acuario y renueva el diálogo con tus amigos y proyectos colectivos. Además, el cuarto creciente del 15 de enero en tu propio signo te llena de fuerza para destrabar lo pendiente. Aprovecha el impulso del jueves 14 y viernes 15, pero mantén la calma el domingo 17.",
+   "amor": "Venus en Sagitario expande tus horizontes afectivos y te conecta con personas de otros lugares o en espacios de aprendizaje. Si estás en pareja, compartir un viaje o una nueva actividad refrescará la relación. La diversión y el romance también están respaldados por el tránsito de Júpiter.",
+   "dinero": "El trabajo diario exige orden, en especial con Marte retrocediendo en tu zona laboral. Es un momento propicio para revisar metodologías sin forzar decisiones apresuradas. Muestra tus resultados con prudencia para consolidar tu reputación.",
+   "salud": "Necesitas pausas de la tecnología para despejar la mente y bajar la tensión. Sal al aire libre y desconéctate por unos momentos durante la semana. Tu cuerpo te agradecerá profundamente este respiro.",
+   "consejo": "Respira profundo antes de dar una respuesta impetuosa.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "tauro": {
+   "titular": "Renovación interior y grandes metas",
+   "general": "Durante este período, el Sol impulsa tu deseo de expandir tus estudios o emprender viajes inspiradores. El 13 de enero Mercurio llega a tu casa de la carrera para dinamizar conversaciones sobre tu vocación. El cuarto creciente del 15 de enero te invita al descanso y a mirar hacia tu mundo interno para sanar pendientes. Tus mejores días para avanzar serán el lunes 11 y el domingo 17, mientras que el viernes 15 conviene ir más despacio.",
+   "amor": "Tu vida íntima requiere honestidad y empatía para consolidar la confianza mutua. Venus ayuda a profundizar lazos con tu pareja si expresas lo que sientes sin reservas. El ambiente del hogar brinda un gran soporte emocional esta semana.",
+   "dinero": "Marte retrocediendo en tu sector creativo sugiere que no debes apresurar nuevos proyectos personales. Revisa los detalles de tus inversiones de energía antes de lanzarlas al público. Un enfoque constante asegurará que tus planes progrese con solidez.",
+   "salud": "Tu nivel de energía es bueno, pero no debes descuidar los momentos de descanso. Combina tus actividades diarias con horas de sueño reparador y pausas reconfortantes. Cuidar tu ritmo evitará el agotamiento a medio plazo.",
+   "consejo": "Establece límites con amabilidad y firmeza.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "geminis": {
+   "titular": "Lazos sólidos y proyectos compartidos",
+   "general": "El tránsito del Sol te ayuda a profundizar en tus compromisos y recursos compartidos. El 13 de enero Mercurio entra en Acuario, abriendo tu mente hacia el aprendizaje y la planificación de viajes. El cuarto creciente del 15 de enero activa tus alianzas y proyectos comunitarios para dar un paso al frente. El martes 12 y jueves 14 tendrás viento a favor, mientras que el domingo 17 deberás moderar tu ritmo.",
+   "amor": "Venus favorece enormemente tu sector de la pareja y las alianzas personales. Es una semana excelente para resolver desacuerdos, hacer planes a largo plazo o iniciar un vínculo serio. La buena comunicación será tu mayor virtud en los afectos.",
+   "dinero": "Los temas del hogar o de bienes familiares requieren tu atención y cierto grado de revisión por Marte retrógrado. Evita firmar o forzar acuerdos apresurados en este ámbito de tu vida. Analiza bien cada opción antes de tomar una decisión definitiva.",
+   "salud": "Procura sostener un ritmo constante sin exigirte más de lo estrictamente necesario. Respeta tus horarios de comida y asegúrate de descansar las horas adecuadas. Tu bienestar depende de mantener el equilibrio diario.",
+   "consejo": "Dedica más tiempo a escuchar que a hablar.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "cancer": {
+   "titular": "Colaboración y metas profesionales",
+   "general": "Con el Sol en tu sector de alianzas, la mirada está puesta en cómo te relacionas con socios y pareja. El 13 de enero Mercurio ingresa a tu zona de recursos compartidos para ordenar acuerdos pendientes. El cuarto creciente del 15 de enero impulsa tu carrera y te motiva a destrabar metas estancadas. El lunes 11 y martes 12 serán días idóneos para avanzar, mientras que el viernes 15 requerirá mayor serenidad.",
+   "amor": "Demuestra tu afecto a través de detalles cotidianos y una presencia constante. Apoyar a la persona que quieres en sus tareas diarias fortalecerá la complicidad mutua. El cariño genuino se expresa con claridad en las pequeñas acciones.",
+   "dinero": "Júpiter beneficia tu economía personal, brindando buenas perspectivas de estabilidad. Sin embargo, Marte retrocediendo en tu zona de comunicación sugiere moderación al negociar. Transmite tus ideas con claridad y sin presionar a tus contrapartes.",
+   "salud": "Mantienes un nivel vital muy positivo durante estos días de la semana. Aprovecha este impulso energético sin descuidar las pausas necesarias para reponerte. El descanso adecuado mantendrá tus defensas elevadas.",
+   "consejo": "Tómate un segundo para reflexionar antes de responder.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "leo": {
+   "titular": "Bienestar y alianzas estratégicas",
+   "general": "El Sol enfoca tu energía en afinar tu rutina de trabajo y tus hábitos diarios. El 13 de enero Mercurio entra en tu casa de la pareja y socios, facilitando el diálogo constructivo en tus relaciones. El cuarto creciente del 15 de enero te impulsa a buscar nuevos conocimientos y explorar horizontes más amplios. El jueves 14 y viernes 15 serán tus días más favorables, mientras que el miércoles 13 conviene tomar las cosas con calma.",
+   "amor": "El romance y la creatividad están muy favorecidos gracias a la influencia de Venus. Disfrutarás de momentos de complicidad, risas y encuentros especiales que avivarán la pasión. Abre tu corazón a la espontaneidad y al juego compartido.",
+   "dinero": "Marte retrógrado aconseja revisar detenidamente tus cuentas y gastos antes de actuar. Aunque sientas el deseo de generar ingresos extra, avanza paso a paso sin arriesgar en exceso. Mantener un control riguroso de tus recursos evitará contratiempos.",
+   "salud": "Conserva una rutina ordenada y no fuerces a tu cuerpo más allá de sus límites. Una alimentación balanceada y un buen descanso te otorgarán la vitalidad necesaria. Cuida tu energía para mantenerte constante durante la semana.",
+   "consejo": "Organiza tu entorno físico para serenar tu mente.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "virgo": {
+   "titular": "Creatividad y replanteamiento personal",
+   "general": "El Sol ilumina tu área de expresión personal, romance y diversión durante estos días. El 13 de enero Mercurio llega a tu casa del trabajo para optimizar tu organización diaria. El cuarto creciente del 15 de enero te invita a solucionar temas financieros compartidos o emocionales profundos. Tus mejores jornadas serán el sábado 16 y domingo 17, en tanto que el jueves 14 pide prudencia.",
+   "amor": "Buscarás estabilidad y espacios tranquilos para compartir con quien amas. Es importante alejarse del drama y priorizar los vínculos que aporten paz a tu vida. La armonía en tu entorno familiar respaldará tu bienestar sentimental.",
+   "dinero": "Con Marte retrógrado en tu signo, es fundamental actuar con paciencia y no apresurar tus planes. Canaliza tu empuje en perfeccionar tus proyectos en lugar de entrar en discusiones laborales. La constancia silenciosa será tu mejor herramienta para avanzar.",
+   "salud": "Reducir el tiempo frente a las pantallas te ayudará a desconectar del estrés diario. Realizar caminatas al aire libre renovará tu energía física y mental por completo. Escucha las señales de descanso que te da tu cuerpo.",
+   "consejo": "Sal a caminar un rato sin llevar tu teléfono.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "libra": {
+   "titular": "Reencuentros y acuerdos necesarios",
+   "general": "El Sol en Capricornio ilumina tu hogar y los lazos familiares, invitándote a buscar comodidad en tus espacios íntimos. El 13 de enero, el ingreso de Mercurio en tu casa cinco reaviva tu chispa creativa y tus ganas de disfrutar. Además, el cuarto creciente en Aries del 15 de enero activa la zona de la pareja y las asociaciones, marcando el momento de resolver asuntos pendientes de a dos.",
+   "amor": "La comunicación se vuelve más divertida y ligera gracias a la influencia de Venus y Mercurio. Si estás en pareja, el cuarto creciente del día 15 los invita a dar un paso para destrabar una conversación importante.",
+   "dinero": "Con Marte retrógrado en tu casa doce, conviene actuar con discreción y no forzar acuerdos laborales. Planifica tus proyectos a futuro sin prisa y revisa bien los detalles antes de comprometerte.",
+   "salud": "Puedes sentir un cansancio acumulado que pide una pausa real. Dedica tiempo a descansar y aprovecha el inicio de la semana para organizar una rutina más amable.",
+   "consejo": "Escucha con atención antes de sacar conclusiones precipitadas.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "escorpio": {
+   "titular": "Claridad mental y hábitos saludables",
+   "general": "Tu mente estará muy activa gracias al paso del Sol por tu sector de la comunicación y el entorno cercano. El 13 de enero, la llegada de Mercurio a tu casa cuatro orienta las charlas hacia temas domésticos y familiares. Hacia el 15 de enero, el cuarto creciente en Aries te impulsará a ordenar tu rutina diaria y revitalizar tu forma de trabajar.",
+   "amor": "En tus vínculos afectivos prefieres la estabilidad y los hechos tangibles antes que las promesas al aire. Dedica momentos de calidad a quien quieres y comparte tus proyectos con sinceridad.",
+   "dinero": "Júpiter en tu casa diez respalda tus metas profesionales y te da visibilidad. Aun así, con Marte retrógrado en tu sector de proyectos grupales, modera los ritmos y evita presionar a tus colaboradores.",
+   "salud": "El cuarto creciente del 15 de enero es perfecto para retomar o ajustar hábitos saludables. Una rutina constante de ejercicio o alimentación ordenada te devolverá la vitalidad.",
+   "consejo": "Elige la moderación al coordinar planes con otros.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "sagitario": {
+   "titular": "Confianza personal y entusiasmo renovado",
+   "general": "El Sol transitando por tu casa dos te ayuda a ordenar tus recursos y reconocer tu propio valor. A partir del 13 de enero, Mercurio en Acuario agiliza tus ideas y vuelve más dinámicas las conversaciones cotidianas. Para coronar la semana, el cuarto creciente en Aries del 15 de enero enciende tu creatividad y tus ganas de pasarla bien.",
+   "amor": "Con Venus en tu propio signo, tu magnetismo natural está en un punto muy alto y atraes miradas. El cuarto creciente del 15 favorece los planes espontáneos y el romance sin complicaciones.",
+   "dinero": "Tienes ambición y deseos de crecer, pero Marte retrógrado en tu sector profesional aconseja cautela. Revisa bien las metas a largo plazo y evita discusiones en el ámbito laboral.",
+   "salud": "Tu energía es buena, aunque debes mantener horarios ordenados de descanso. No te sobrecargues de compromisos para no agotar tus fuerzas hacia el final de la semana.",
+   "consejo": "Prioriza tu tranquilidad por encima de cualquier discusión.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "capricornio": {
+   "titular": "Protagonismo y equilibrio interior",
+   "general": "Estás en tu temporada con el Sol en tu signo, lo que renueva tus fuerzas y te permite redefinir tus prioridades personales. El 13 de enero, Mercurio entra en tu casa dos y te ayuda a planificar mejor tus cuentas y recursos. Luego, el 15 de enero, el cuarto creciente en Aries pide atención a un asunto del hogar o de la convivencia familiar.",
+   "amor": "Venus en tu casa doce te invita a procesar sentimientos en privado antes de exteriorizarlos. Date el espacio necesario para comprender lo que sientes sin apuros ni presiones externas.",
+   "dinero": "Es una etapa favorable para reflexionar sobre tus finanzas y buscar alternativas prácticas. Con Marte retrógrado en tu zona de expansión, revisa dos veces cualquier trámite o capacitación antes de avanzar.",
+   "salud": "Cuentas con buen ánimo y resistencia gracias a tu temporada solar. Sin embargo, procura no excederte con las exigencias físicas y regálate pausas de silencio.",
+   "consejo": "Establece límites sanos con firmeza y amabilidad.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "acuario": {
+   "titular": "Nuevas ideas y claridad propia",
+   "general": "Mientras el Sol en tu casa doce te invita a cerrar etapas y buscar introspección, el panorama se activa a mitad de semana. El 13 de enero, Mercurio ingresa a tu signo y despeja tus pensamientos, dándote gran soltura para expresarte. Además, el cuarto creciente del 15 de enero en Aries estimula el diálogo y te anima a destrabar gestiones pendientes.",
+   "amor": "Tus amistades y círculos sociales serán el mejor escenario para disfrutar del afecto. Júpiter en tu casa siete favorece la conexión sincera con tu pareja o con personas afines.",
+   "dinero": "Con Marte retrógrado en tu casa ocho, conviene revisar acuerdos económicos compartidos y gastos conjuntos. Evita decisiones impulsivas en compromisos financieros y analiza cada detalle con calma.",
+   "salud": "Desconectar de la tecnología y buscar momentos al aire libre será clave para despejar la mente. Dale a tu cuerpo el reposo necesario para asimilar los cambios de ritmo.",
+   "consejo": "Pon orden en tu entorno para encontrar paz mental.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "piscis": {
+   "titular": "Proyectos compartidos y enfoque práctico",
+   "general": "El Sol en tu casa once resalta la importancia de tus amistades y te inspira a soñar con planes colectivos a futuro. El 13 de enero, el paso de Mercurio a tu casa doce te invita a la reflexión y a escuchar tu voz interior. Finalmente, el 15 de enero llega el cuarto creciente en Aries a tu casa dos, empujándote a tomar medidas concretas sobre tu economía.",
+   "amor": "Venus en lo alto de tu carta realza tu encanto y te hace destacar ante los demás. En tus relaciones cercanas o de pareja, Marte retrógrado aconseja actuar con paciencia y evitar respuestas impulsivas.",
+   "dinero": "El cuarto creciente del 15 de enero te motiva a ordenar tus finanzas y buscar mayor estabilidad. En lo laboral, Júpiter en tu casa seis favorece un ambiente de trabajo más armónico y fluido.",
+   "salud": "Gozas de una buena disposición física respaldada por Júpiter en tu rutina diaria. Mantén hábitos equilibrados y reserva instantes de calma para cuidar tu bienestar emocional.",
+   "consejo": "Respeta tus propios tiempos y confía en tu camino.",
+   "modelo": "gemini-3.7-flash"
+  }
+ }
+}
