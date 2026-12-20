@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.6-flash",
+ "generado": "2026-12-20T09:15:07.763Z",
+ "signos": {
+  "aries": {
+   "titular": "Reconoce tu valor y afina detalles",
+   "general": "Tu autoestima requiere atención en esta jornada. Con la Luna transitando tu casa de los recursos, es conveniente valorar lo que ya has construido antes de lanzarte a nuevas metas. Esta fase de Luna casi llena invita a ajustar cada pormenor para asegurar buenos resultados, mientras Júpiter expande tu chispa creativa y la suerte en tus afectos.",
+   "amor": "Si hablas con total honestidad, podrás sanar un asunto de confianza con tu pareja.",
+   "dinero": "Tu eficiencia es notable hoy, así que aprovecha para mostrar avances concretos.",
+   "salud": "Procura mantenerte bien hidratado y haz pausas breves para no acumular tensión muscular.",
+   "consejo": "Lo que no se dice a tiempo, no se resuelve."
+  },
+  "tauro": {
+   "titular": "La energía está a tu favor",
+   "general": "La Luna en tu propio signo te llena de vitalidad para tomar decisiones sobre tu imagen y tus proyectos personales. Es un momento propicio para afinar ciertos detalles antes de ver los frutos definitivos. Confía en tu intuición y avanza a tu propio ritmo.",
+   "amor": "Venus beneficia tus alianzas: es una excelente jornada para reconciliarte o consolidar planes compartidos.",
+   "dinero": "Es preferible evitar riesgos innecesarios o decisiones impulsivas con tus ahorros.",
+   "salud": "Aprovecha la alta energía de hoy para salir a caminar o practicar alguna actividad física.",
+   "consejo": "Rodéate siempre de personas que aporten a tu vida."
+  },
+  "geminis": {
+   "titular": "Tiempo de pausa e introspección",
+   "general": "Te conviene cerrar ciclos y liberar cargas antes de que la Luna ingrese a tu signo. Suelta aquello que ya cumplió su ciclo para dar la bienvenida a lo nuevo con mayor claridad. La fase lunar actual sugiere paciencia y revisión antes de actuar.",
+   "amor": "Podría surgir una atracción sutil en tu entorno laboral o dentro de tu rutina diaria.",
+   "dinero": "Notarás que concentrarte en tus tareas desde casa rinde mucho más de lo habitual.",
+   "salud": "Tu vitalidad se mantiene estable si respetas tus horarios de alimentación y descanso.",
+   "consejo": "Cambia algo pequeño en tu rutina para renovar la mente."
+  },
+  "cancer": {
+   "titular": "Avanza con paso firme",
+   "general": "Tus aspiraciones a largo plazo se vuelven más claras hoy. La Luna en Tauro te permite identificar a las personas que realmente respaldan tus metas. Aprovecha este momento para dejar todo bien organizado antes de dar el siguiente paso.",
+   "amor": "Con Venus estimulando tu lado romántico, la pasión y el entendimiento mutuo florecen.",
+   "dinero": "Los trámites y negociaciones avanzan rápido si expresas tus requerimientos sin rodeos, con el respaldo de Júpiter en tus finanzas.",
+   "salud": "Es un gran día para iniciar hábitos saludables, ya que tu cuerpo responderá muy bien.",
+   "consejo": "Celebra cada pequeño logro en tu camino."
+  },
+  "leo": {
+   "titular": "Ajustes clave en tus metas",
+   "general": "La posición de la Luna en la cima de tu cielo destaca tus responsabilidades y atrae reconocimiento si actúas con constancia. Esta fase previa a la Luna llena te anima a pulir los detalles de tu trabajo. Además, Júpiter en tu signo renueva tu fe y entusiasmo personal.",
+   "amor": "El amor se fortalece en la tranquilidad del hogar; compartir momentos sencillos valdrá oro.",
+   "dinero": "Modera los impulsos al gastar, enfoca tu energía en consolidar lo que ya posees.",
+   "salud": "Bebe suficiente agua y tomate momentos de descanso para no sobrecargarte.",
+   "consejo": "Busca la compañía de quien sume paz a tu día."
+  },
+  "virgo": {
+   "titular": "Nuevos horizontes de aprendizaje",
+   "general": "La Luna te invita a explorar nuevas ideas y salir de tu zona de confort. Una conversación profunda con alguien de visión diferente te aportará valiosa inspiración. Afina los detalles de tus planes mientras el panorama se expande.",
+   "amor": "La calidez en tus palabras será tu mayor atractivo para encender la chispa afectiva.",
+   "dinero": "Con Marte dándote impulso, tienes la energía necesaria para asumir la iniciativa laboral.",
+   "salud": "Buen momento para cuidar tu cuerpo e incorporar rutinas que sumen vitalidad.",
+   "consejo": "Una charla sincera puede dar un giro positivo a tu semana."
+  },
+  "libra": {
+   "titular": "Jornada para revisar y sanar",
+   "general": "Es un momento propicio para saldar cuentas, ordenar finanzas compartidas o abordar temas emocionales pendientes. La iluminación lunar invita a resolver pormenores antes de tomar decisiones definitivas. Júpiter amplía tus contactos e integraciones en grupos.",
+   "amor": "En el plano afectivo buscarás certezas y acciones concretas por encima de las palabras.",
+   "dinero": "Trabajar en silencio y con minuciosidad dará excelentes resultados muy pronto.",
+   "salud": "Libera la tensión acumulada mediante ejercicios de estiramiento y respiración consciente.",
+   "consejo": "Valora tus progresos diarios sin exigirte de más."
+  },
+  "escorpio": {
+   "titular": "Equilibrio en tus alianzas",
+   "general": "Las personas a tu alrededor reflejan aspectos valiosos para tu crecimiento personal. La Luna en tu casa opuesta te anima a buscar un balance equitativo entre dar y recibir. Revisa los detalles de tus acuerdos antes de darlos por concluidos.",
+   "amor": "Tu magnetismo natural está en aumento gracias a Venus; muéstrate tal como eres.",
+   "dinero": "El trabajo en equipo rendirá frutos si unen esfuerzos, con Júpiter impulsando tu éxito profesional.",
+   "salud": "Un tiempo al aire libre te ayudará a despejar la mente y renovar tu energía.",
+   "consejo": "Rodéate de personas que aporten armonía a tu entorno."
+  },
+  "sagitario": {
+   "titular": "Orden y renovación personal",
+   "general": "Es un día ideal para organizar tus tareas y poner al día tus responsabilidades. La Luna en Tauro te facilita la concentración en los asuntos pragmáticos, mientras el Sol en tu signo renueva tu vitalidad y tus proyectos para este ciclo. Júpiter abre puertas para tus estudios y metas amplias.",
+   "amor": "Es importante cerrar capítulos pasados para recibir el amor con el corazón despejado.",
+   "dinero": "Tu desarrollo profesional exige determinación; toma la delantera en tus proyectos.",
+   "salud": "Conserva tu estabilidad física respetando tus tiempos de descanso y alimentación.",
+   "consejo": "Evita comparar tu proceso personal con el de los demás."
+  },
+  "capricornio": {
+   "titular": "Conecta con tu creatividad",
+   "general": "La energía de hoy te impulsa a dar espacio a lo que te apasiona y alegra la vida. Es una jornada oportuna para la expresión personal y las actividades compartidas con seres queridos. Ajusta los detalles de tus planes creativos antes de presentarlos.",
+   "amor": "Una relación de amistad podría transformarse sutilmente en algo más profundo.",
+   "dinero": "Invertir tiempo en capacitarte fortalecerá enormemente tus herramientas de trabajo.",
+   "salud": "Te encuentras con buena vitalidad; mantén ese bienestar equilibrando esfuerzo y reposo.",
+   "consejo": "Aprecia cada avance en tu camino con alegría."
+  },
+  "acuario": {
+   "titular": "Prioriza tu tranquilidad familiar",
+   "general": "Tu atención se dirige hacia el entorno familiar y el espacio donde habitas. La Luna te sugiere reducir la velocidad, cuidar tu centro y brindar tiempo a tus seres queridos. A la vez, Júpiter acompaña el crecimiento en tus alianzas y vida en pareja.",
+   "amor": "Tu vida personal e imagen pública se complementan, despertando la admiración de alguien cercano.",
+   "dinero": "Es un buen momento para revisar compromisos financieros y reestructurar tu presupuesto.",
+   "salud": "Si notas cansancio, dale prioridad al descanso y evita recargarte de pendientes.",
+   "consejo": "Al ordenar tu ambiente físico, la mente se aclara."
+  },
+  "piscis": {
+   "titular": "Comunicación clara y fluida",
+   "general": "Los intercambios, llamadas y acuerdos ocuparán un lugar importante en tu jornada. La Luna favorece las gestiones cotidianas y los traslados cortos, ayudándote a pulir los detalles de tus conversaciones. Júpiter brinda bienestar en tu ambiente de trabajo.",
+   "amor": "Las oportunidades románticas pueden manifestarse a través de estudios, viajes o redes sociales.",
+   "dinero": "Las alianzas son clave hoy: negocia con firmeza manteniendo una postura abierta.",
+   "salud": "Disfrutas de buen ánimo y vitalidad; mantén hábitos sanos para prolongar esa energía.",
+   "consejo": "Busca la compañía de personas que impulsen tu crecimiento."
+  }
+ },
+ "frases": {
+  "1": "Renueva tu postura ante el mundo y confía en el primer paso que das hoy.",
+  "2": "Valora lo que posees y administra tus talentos con firme constancia.",
+  "3": "Una palabra dicha con calma tiene el poder de abrir la puerta correcta.",
+  "4": "Estructura tu espacio personal para sostener la paz de tus seres queridos.",
+  "5": "Permítete disfrutar del proceso creativo sin buscar la perfección inmediata.",
+  "6": "Organiza tus tareas pequeñas con paciencia y verás grandes avances al final del día.",
+  "7": "Escucha con atención activa a quien camina a tu lado para fortalecer el vínculo.",
+  "8": "Suelta el control sobre lo que cambia y transforma tus acuerdos profundos.",
+  "9": "Abre tu mente a una perspectiva nueva que amplíe el mapa de tus proyectos.",
+  "10": "Asume tu liderazgo con madurez y cosecha el fruto de tu constancia.",
+  "11": "Comparte tus ideas con el grupo adecuado para ver crecer tus aspiraciones.",
+  "12": "Regálate un espacio de silencio para ordenar tus emociones en calma."
+ }
+}
