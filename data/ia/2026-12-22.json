@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.7-flash",
+ "generado": "2026-12-21T10:26:11.337Z",
+ "signos": {
+  "aries": {
+   "titular": "Claridad en tus palabras",
+   "general": "Tu mente despierta con una curiosidad insaciable que te impulsa a aprender y dialogar. La Luna llena en Géminis saca a flote conversaciones pendientes y verdades necesarias en tu entorno cercano. Aprovecha el influjo de Júpiter para darle rienda suelta a tu ingenio creativo.",
+   "amor": "Con Venus en tu casa de la intimidad, la honestidad total fortalecerá la confianza mutua.",
+   "dinero": "El ritmo laboral es intenso con Marte en Virgo; organiza tus tareas para rendir sin agotarte.",
+   "salud": "Mantén una rutina ordenada y respeta tus tiempos de descanso y comida.",
+   "consejo": "Elige la compañía de quienes potencian tu luz."
+  },
+  "tauro": {
+   "titular": "Reconoce tu verdadero valor",
+   "general": "La Luna llena ilumina tu sector de recursos personales, recordándote todo lo que has construido con paciencia. Es un momento propicio para darte el crédito que mereces antes de planear nuevos pasos. Valora tus talentos y deja que brillen con naturalidad.",
+   "amor": "Venus en tu casa de la pareja favorece la ternura, el entendimiento y los acuerdos significativos.",
+   "dinero": "Tu pasión creativa puede abrirte caminos productivos si te atreves a mostrarla.",
+   "salud": "Gozas de un buen tono vital; sostén ese bienestar durmiendo las horas necesarias.",
+   "consejo": "Dale a tus palabras el peso y la importancia que merecen."
+  },
+  "geminis": {
+   "titular": "Un renacer en tu mirada",
+   "general": "Con la Luna llena iluminando tu propio signo, tus emociones cobran un protagonismo total. Es un día ideal para definir qué necesitas realmente y expresarlo sin rodeos. Escucha la voz de tu intuición y concédete un nuevo comienzo.",
+   "amor": "En la rutina cotidiana o en tu entorno de trabajo puede surgir una chispa inesperada.",
+   "dinero": "Asuntos vinculados al hogar o a propiedades piden acuerdos prácticos y decisiones firmes.",
+   "salud": "Tu organismo responderá de maravilla si incorporas hoy un hábito saludable.",
+   "consejo": "Distingue con calma lo verdaderamente esencial de lo urgente."
+  },
+  "cancer": {
+   "titular": "Silencio para renovar fuerzas",
+   "general": "La Luna llena en tu zona de introspección te invita a cerrar ciclos y soltar cargas invisibles. Date permiso para pausar antes de que la energía lunar ingrese a tu signo. Limpiar el terreno emocional te dejará listo para lo nuevo.",
+   "amor": "Venus despierta tu magnetismo romántico y reaviva la chispa de la conquista y el disfrute.",
+   "dinero": "Tu capacidad de negociación será clara y efectiva para avanzar en trámites o proyectos.",
+   "salud": "Si sientes tensión acumulada, regálate unos minutos de respiración consciente y estiramientos suaves.",
+   "consejo": "Prioriza tu serenidad por encima de cualquier discusión."
+  },
+  "leo": {
+   "titular": "Conexiones que inspiran tu camino",
+   "general": "El brillo de la Luna llena activa tu área social y de proyectos compartidos. Reencontrarte con amistades o compartir ideas en equipo te abrirá perspectivas llenas de entusiasmo. Recuerda que la presencia de Júpiter en tu signo sigue expandiendo tu confianza personal.",
+   "amor": "La calidez del hogar y una velada tranquila fortalecerán el lazo afectivo más que cualquier evento ruidoso.",
+   "dinero": "Marte impulsa tu motivación material, dándote la determinación necesaria para ordenar tus recursos.",
+   "salud": "Cuentas con gran vitalidad; aprovéchala para salir a caminar o reactivar el cuerpo con ejercicio.",
+   "consejo": "Menos complicaciones siempre se traducen en mayor bienestar."
+  },
+  "virgo": {
+   "titular": "Momento de destacar tus talentos",
+   "general": "Tu vida profesional y tus metas se iluminan bajo el influjo de la Luna llena en Géminis. Tus esfuerzos quedan a la vista de los demás, facilitando que reconozcan tu entrega y capacidad organizativa. Confía en lo que sabes y avanza con paso seguro.",
+   "amor": "Las palabras dulces y una conversación cómplice pueden acercarte a alguien especial.",
+   "dinero": "Tu iniciativa personal es fuerte gracias a Marte; enfócala en metas concretas sin desgastarte en discusiones.",
+   "salud": "Una pausa lejos de las pantallas te ayudará a despejar la mente y descansar la vista.",
+   "consejo": "Reconoce cada logro conseguido, sin importar su tamaño."
+  },
+  "libra": {
+   "titular": "Nuevos horizontes para tu mente",
+   "general": "La Luna llena te invita a expandir tu perspectiva y cuestionar viejas certezas. Un diálogo enriquecedor o el contacto con ideas distintas te llenarán de renovada inspiración. Permítete mirar más allá de lo cotidiano para redescubrir tu rumbo.",
+   "amor": "Un gesto atento o un detalle que demuestre cuidado mutuo consolidará el afecto en la pareja.",
+   "dinero": "Es conveniente actuar con discreción y pulir tus planes en silencio antes de lanzarlos.",
+   "salud": "Tu bienestar se mantiene firme si combinas actividad moderada con un buen descanso nocturno.",
+   "consejo": "Da un paso firme hoy en vez de soñar diez caminos distintos."
+  },
+  "escorpio": {
+   "titular": "Transformación desde lo más íntimo",
+   "general": "La energía de la Luna llena remueve emociones profundas relacionadas con la confianza y el compromiso compartido. Al poner luz sobre lo que guardabas en reserva, sentirás una genuina liberación interna. Permítete soltar lo que ya no te sirve para renacer con mayor solidez.",
+   "amor": "Con Venus en tu propio signo, tu presencia resulta cautivadora y tu magnetismo natural se multiplica.",
+   "dinero": "El intercambio con amigos y colegas puede facilitarte contactos valiosos para tus planes a futuro.",
+   "salud": "Escucha las señales del cuerpo y suelta la sobrecarga mental mediante pausas de respiración profunda.",
+   "consejo": "Una acción simple y oportuna supera a cualquier plan abstracto."
+  },
+  "sagitario": {
+   "titular": "Diálogos que fortalecen lazos",
+   "general": "Tu zona de vínculos importantes recibe de lleno la luz de la Luna en Géminis. Es una jornada propicia para llegar a acuerdos sinceros y comprender el punto de vista del otro sin perder tu verdad. El trabajo conjunto resultará mucho más fructífero que cualquier esfuerzo en solitario.",
+   "amor": "Haz las paces con recuerdos del pasado antes de abrirle la puerta a nuevas ilusiones amorosas.",
+   "dinero": "La energía de Marte en tu zona profesional te otorga visibilidad y empuje para defender tus metas.",
+   "salud": "Realiza pequeñas pausas de hidratación y estiramiento a lo largo del día para evitar contracturas.",
+   "consejo": "Actúa con serenidad en lugar de apresurar los tiempos de los demás."
+  },
+  "capricornio": {
+   "titular": "El poder de tus rutinas",
+   "general": "Con el Sol recién instalado en tu signo, comienza un ciclo de renovación vital para definir tus metas con certeza. La Luna llena te ayuda a ordenar tus tareas y optimizar tu día a día con lucidez. Ajustar pequeños detalles cotidianos generará un gran impacto positivo en tu bienestar.",
+   "amor": "La complicidad dentro de tu círculo social podría dar paso a una conexión afectiva mucho más honda.",
+   "dinero": "Adquirir nuevos conocimientos y prepararte bien será tu mayor acierto profesional a mediano plazo.",
+   "salud": "Salir a caminar al aire libre te ayudará a despejar la mente y recargar energías.",
+   "consejo": "Construye tu propio camino sin medirte con el reloj de los otros."
+  },
+  "acuario": {
+   "titular": "Creatividad y alegría desbordantes",
+   "general": "La Luna llena activa tu área de la autoexpresión, el romance y el disfrute genuino. Es un día ideal para conectarte con aquellas actividades que encienden tu chispa vital y te hacen sonreír. Deja que tu espontaneidad se exprese libremente y contagie a quienes te rodean.",
+   "amor": "El magnetismo profesional de Venus favorece vínculos donde el respeto y la admiración mutua son fundamentales.",
+   "dinero": "Es buen momento para revisar finanzas compartidas y poner en orden compromisos pendientes.",
+   "salud": "Sientes una energía vibrante que puedes canalizar practicando tu actividad física favorita.",
+   "consejo": "Tómate una pausa y respira antes de emitir cualquier juicio."
+  },
+  "piscis": {
+   "titular": "Calidez y armonía hogareña",
+   "general": "Las vivencias familiares y las memorias del pasado reclaman tu atención bajo la Luna llena en Géminis. Escuchar tus emociones sin juzgarlas te permitirá sanar viejas inquietudes y armonizar tu espacio íntimo. Encuentra en tu hogar ese refugio seguro donde reposar el corazón.",
+   "amor": "Buscas una relación que nutra tu intelecto y comparta tu visión del mundo con ternura.",
+   "dinero": "Dialoga con prudencia en tus asociaciones de trabajo; conciliar posturas será la clave del éxito.",
+   "salud": "Libera tensiones realizando estiramientos suaves o descansando en un ambiente silencioso.",
+   "consejo": "Encuentra un momento de gratitud antes de cerrar los ojos esta noche."
+  }
+ },
+ "frases": {
+  "1": "Hoy mírate al espejo con amabilidad y permítete mostrar tu verdadero brillo.",
+  "2": "Valora lo que posees y date cuenta de que tu mayor riqueza reside en tus propios talentos.",
+  "3": "Una palabra dicha a tiempo y con afecto tiene el poder de transformar todo tu entorno.",
+  "4": "Haz de tu espacio un refugio de paz donde puedas recargar el alma con calma.",
+  "5": "Dedícale este día a crear, jugar y celebrar lo que hace latir con fuerza tu corazón.",
+  "6": "Cuida tu bienestar cotidiano con pequeños gestos de profundo respeto hacia tu cuerpo.",
+  "7": "Escucha con el corazón abierto para construir acuerdos desde la mutua comprensión.",
+  "8": "Acepta la transformación interna soltando con valentía lo que ya cumplió su ciclo.",
+  "9": "Abre tu mente a nuevas perspectivas y déjate maravillar por lo desconocido.",
+  "10": "Avanza hacia tu vocación con pasos firmes, humildad y plena convicción en lo que haces.",
+  "11": "Comparte tus sueños con quienes nutren tus ideales y caminan a tu lado sin juzgar.",
+  "12": "Regálate una pausa de silencio para reencontrarte con tu calma más profunda."
+ }
+}
