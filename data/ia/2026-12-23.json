@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.8-flash",
+ "generado": "2026-12-22T10:03:18.608Z",
+ "signos": {
+  "aries": {
+   "titular": "Palabras que ordenan tu entorno",
+   "general": "La Luna llena en Géminis activa tu casa de la comunicación, llenando tu día de mensajes, llamadas y trámites pendientes. Sentirás que ciertas verdades familiares o de tu entorno cercano salen a la superficie con claridad. Aprovecha este impulso mental para poner en orden tus ideas y cerrar conversaciones pendientes.",
+   "amor": "Con Venus transitando tu zona de intimidad, hablar con sinceridad sobre tus temores reforzará los lazos de confianza en la pareja.",
+   "dinero": "Marte en tu casa del trabajo diario premia tu minuciosidad. Si muestras resultados concretos, reconocerán tu esfuerzo.",
+   "salud": "Haz pausas breves a lo largo de la jornada y mantente hidratado para disipar tensiones.",
+   "consejo": "Lo que callas pesa el doble, exprésalo hoy."
+  },
+  "tauro": {
+   "titular": "Claridad en tus valores esenciales",
+   "general": "El brillo de la Luna llena ilumina tu casa de los recursos y la autoestima. Es un momento propicio para reconocer lo que has logrado construir con paciencia antes de exigir más de ti. Descubrirás qué cosas tienen verdadero valor para tu presente.",
+   "amor": "Venus en tu casa de las relaciones favorece la armonía con tu pareja y abre puertas a reconciliaciones sinceras.",
+   "dinero": "Marte estimula tu creatividad, permitiéndote idear nuevas maneras de rentabilizar tus talentos personales.",
+   "salud": "Dispones de buen tono físico, ideal para salir a caminar o practicar una actividad que disfrutes.",
+   "consejo": "Reconoce tu propio valor sin esperar validación externa."
+  },
+  "geminis": {
+   "titular": "El protagonismo de tus emociones",
+   "general": "La Luna llena ocurre en tu signo y te ubica en el centro de todas las miradas. Las emociones se viven con mayor fuerza, invitándote a definir con autenticidad qué rumbo quieres tomar a partir de ahora. Todo lo que estuvo oculto en tus deseos personales cobra una nitidez imposible de ignorar.",
+   "amor": "Venus en tu zona de lo cotidiano te recuerda que el afecto se demuestra con gestos simples y atención real.",
+   "dinero": "Marte en tu sector del hogar sugiere que es momento de ordenar asuntos vinculados a la vivienda o a los gastos familiares.",
+   "salud": "Tu vitalidad está en alza, siendo una jornada excelente para afianzar rutinas saludables.",
+   "consejo": "Desconecta unos minutos de la tecnología para escuchar tu propia voz."
+  },
+  "cancer": {
+   "titular": "Cierre de ciclos y descanso",
+   "general": "La Luna llena transita tu casa doce, un espacio reservado para la introspección y el retiro saludable. Es una etapa ideal para soltar viejas cargas emocionales antes de que el ciclo lunar reinicie en tu signo. Permítete bajar el ritmo y observar tus procesos internos con compasión.",
+   "amor": "Venus en tu sector del romance te inspira a vivir momentos de ternura y a disfrutar de lo creativo en el amor.",
+   "dinero": "Marte dinamiza tu comunicación; mantén la precisión al negociar o gestionar documentos para evitar malos entendidos.",
+   "salud": "Tu energía puede estar más baja de lo habitual, por lo que priorizar un buen descanso será fundamental.",
+   "consejo": "Acepta que no todo está bajo tu control y suelta el peso extra."
+  },
+  "leo": {
+   "titular": "Conexiones que iluminan tu camino",
+   "general": "La fase de Luna llena impacta en tu casa de los amigos y los proyectos a futuro, revelándote quiénes están verdaderamente comprometidos contigo. Tus metas colectivas se clarifican, ayudándote a distinguir las alianzas que te impulsan de las que te frenan. Júpiter en tu signo sigue brindándote un trasfondo de confianza personal.",
+   "amor": "Venus en tu área del hogar invita a compartir la intimidad en casa, valorando los momentos tranquilos en compañía.",
+   "dinero": "Marte transita tu zona financiera; evita compras impulsivas y canaliza esa energía en presupuestar con rigor.",
+   "salud": "Tu ánimo se mantiene elevado, siempre que equilibres tus actividades sociales con horas de sueño reparador.",
+   "consejo": "Un paso concreto transforma cualquier sueño en realidad."
+  },
+  "virgo": {
+   "titular": "Cosecha de esfuerzos profesionales",
+   "general": "Esta Luna llena culmina procesos en tu casa diez, poniendo bajo el foco tus metas y tu vida pública. Todo el esmero que has dedicado a tu vocación comienza a mostrar resultados palpables. Mantén la serenidad frente a las demandas externas y confía en tu experiencia.",
+   "amor": "Venus favorece los mensajes cálidos y los diálogos abiertos que acortan distancias con quien te interesa.",
+   "dinero": "Con Marte en tu propio signo, cuentas con el empuje necesario para liderar propuestas y defender tus iniciativas.",
+   "salud": "Tómate un respiro al aire libre para despejar la vista y relajar los hombros.",
+   "consejo": "Festeja cada pequeño avance sin buscar la perfección inmediata."
+  },
+  "libra": {
+   "titular": "Nuevos horizontes y claridad mental",
+   "general": "La Luna llena en tu casa nueve enciende tu curiosidad y tus ganas de expandir conocimientos. Es un día ideal para ordenar planes de estudio, proyectar un viaje o simplemente adoptar una perspectiva más amplia sobre tu vida. Las dudas recientes comienzan a despejarse con datos certeros.",
+   "amor": "Venus en tu sector de recursos te pide hechos concretos y lealtad por encima de las promesas al aire.",
+   "dinero": "Maneja tus proyectos con prudencia y evita compartir estrategias antes de tiempo en tu entorno laboral.",
+   "salud": "Es un momento propicio para incorporar hábitos sencillos que devuelvan el balance a tu cuerpo.",
+   "consejo": "Elige bien con quién compartes tus planes más valiosos."
+  },
+  "escorpio": {
+   "titular": "Transformación de acuerdos compartidos",
+   "general": "La Luna llena activa tu casa ocho, removiendo temas de confianza profunda, finanzas conjuntas y compromisos mutuos. Saldrán a la luz verdades necesarias para sanar dinámicas del pasado y redefinir límites. Te sentirás preparado para dejar atrás lo que ya cumplió su función.",
+   "amor": "Con Venus brillando en tu signo, irradias un encanto especial que facilita conexiones auténticas y fluidas.",
+   "dinero": "El trabajo en equipo se beneficia de la energía de Marte, siempre que mantengas metas comunes claras.",
+   "salud": "La intensidad del día puede desgastarte; regálate momentos de silencio para restablecer tu equilibrio.",
+   "consejo": "Ten paciencia con los procesos que requieren maduración."
+  },
+  "sagitario": {
+   "titular": "Verdades que definen tus vínculos",
+   "general": "La Luna llena se ubica justo en tu signo opuesto, iluminando tus relaciones de pareja y sociedades. Las necesidades del otro quedan en primer plano, invitándote a llegar a acuerdos justos y transparentes. Es una jornada para escuchar activamente y resolver lo que estaba pendiente de hablar.",
+   "amor": "Venus en tu zona de introspección sugiere procesar tus sentimientos con calma antes de tomar decisiones definitivas.",
+   "dinero": "Marte en la cúspide de tu cielo estimula tu ambición y te otorga determinación para buscar mayor visibilidad.",
+   "salud": "Evita sobrecargar tu agenda laboral para no resentir tu sistema nervioso.",
+   "consejo": "Aceptar ayuda ajena también es una muestra de fortaleza."
+  },
+  "capricornio": {
+   "titular": "Orden y vitalidad en tu rutina",
+   "general": "El Sol en tu signo te llena de determinación, mientras la Luna llena en Géminis pone el foco en tu rutina diaria y métodos de trabajo. Descubrirás qué hábitos te aportan bienestar y cuáles entorpecen tu rendimiento. Es un momento propicio para reorganizar tus prioridades de cara a tu nuevo año personal.",
+   "amor": "Venus en tu casa once favorece los vínculos que nacen desde la camaradería y los ideales compartidos.",
+   "dinero": "Aprender una nueva herramienta o capacitarte abrirá caminos útiles para tu crecimiento laboral.",
+   "salud": "Tu energía es estable; aprovecha para practicar ejercicio moderado y cuidar tu alimentación diaria.",
+   "consejo": "Sigue construyendo con constancia, cada pieza cuenta."
+  },
+  "acuario": {
+   "titular": "Inspiración y autenticidad a flote",
+   "general": "La energía de la Luna llena ilumina tu casa de la creatividad, el placer y la autoexpresión. Sentirás el deseo de mostrar tus ideas sin filtros y de dedicar tiempo a proyectos que realmente enciendan tu entusiasmo. Las emociones reprimidas encuentran hoy un canal genuino para manifestarse.",
+   "amor": "Venus en tu zona profesional resalta tu encanto ante los demás, atrayendo miradas y simpatías sinceras.",
+   "dinero": "Marte en tu sector de recursos compartidos pide prudencia al negociar deudas o acuerdos económicos.",
+   "salud": "Excelente momento para adoptar actividades recreativas que te permitan despejar la mente con alegría.",
+   "consejo": "Dedica tiempo a lo que hace sonreír a tu espíritu."
+  },
+  "piscis": {
+   "titular": "Luz en tus raíces y afectos",
+   "general": "La Luna llena en tu casa cuatro trae a primer plano asuntos familiares y la vida en el hogar. Podrán manifestarse recuerdos o conversaciones pendientes que te ayudarán a comprender mejor tu historia reciente. Busca crear un espacio de serenidad donde puedas sentirte seguro y en paz.",
+   "amor": "Venus en tu área de expansión te orienta hacia personas con las que puedas compartir aprendizajes e ideales.",
+   "dinero": "Marte en tu casa de las relaciones te exige firmeza y serenidad frente a las posturas de socios o colegas.",
+   "salud": "Tu cuerpo te pedirá un descanso reparador; no te exijas más de lo indispensable.",
+   "consejo": "Resuelve hoy esa pequeña tarea que vienes postergando en casa."
+  }
+ },
+ "frases": {
+  "1": "Permítete ocupar tu propio espacio con total seguridad.",
+  "2": "Aprecia lo que ya posees y la abundancia se sentirá real.",
+  "3": "Una palabra clara a tiempo disipa cualquier confusión.",
+  "4": "Haz de tu espacio interior un refugio de calma.",
+  "5": "Crea algo genuino hoy sin preocuparte por el resultado.",
+  "6": "Organizar tus pequeños hábitos transforma por completo tu día.",
+  "7": "Escuchar con atención abre puertas que la discusión cierra.",
+  "8": "Acepta los cambios profundos como el inicio de una renovación.",
+  "9": "Mira más allá de tus certezas habituales para encontrar respuestas.",
+  "10": "La constancia en tus actos habla más fuerte que cualquier discurso.",
+  "11": "Comparte tus esperanzas con quienes alientan tu crecimiento.",
+  "12": "En el silencio de la pausa hallarás la claridad que buscas."
+ }
+}
