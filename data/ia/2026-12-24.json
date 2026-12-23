@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3-flash-preview",
+ "generado": "2026-12-23T09:53:27.594Z",
+ "signos": {
+  "aries": {
+   "titular": "Un refugio en casa",
+   "general": "La Luna llena en Cáncer ilumina tu hogar, invitándote a pausar el ritmo externo para cuidar de tu entorno familiar. Con Júpiter expandiendo tu suerte amorosa, es un momento ideal para conectar con quienes más quieres. Permítete sentir las emociones que afloran sin juzgarlas.",
+   "amor": "La profundidad emocional gana terreno frente a lo superficial; busca la conexión verdadera en tu intimidad.",
+   "dinero": "La intensidad en tus tareas diarias es alta, así que organiza tu agenda para evitar el agotamiento innecesario.",
+   "salud": "Prioriza el descanso reparador y busca momentos de silencio total antes de dormir.",
+   "consejo": "Hoy, menos es más."
+  },
+  "tauro": {
+   "titular": "Palabras que conectan",
+   "general": "La comunicación fluye con fuerza gracias a la Luna llena, trayendo claridad a conversaciones pendientes con personas cercanas. Es un gran día para trámites rápidos o escapadas breves que despejen tu mente. Deja que la luz lunar revele las verdades que necesitas escuchar.",
+   "amor": "La armonía con tu pareja es notable y, si buscas compañía, alguien muy compatible podría estar cerca.",
+   "dinero": "Mantén la prudencia con tus ahorros y evita decisiones impulsivas en juegos de azar.",
+   "salud": "Tu vitalidad está en su punto más alto; sal a caminar o disfruta de tu deporte favorito al aire libre.",
+   "consejo": "Date un gusto, te lo mereces."
+  },
+  "geminis": {
+   "titular": "Reconoce tu propio valor",
+   "general": "La Luna llena se posa sobre tus recursos, recordándote apreciar todo lo que has construido con esfuerzo. Es un momento para fortalecer tu autoestima y reconocer tu propia valía antes de buscar nuevos horizontes. La claridad emocional te ayudará a definir qué es realmente importante para ti.",
+   "amor": "El afecto se manifiesta en los detalles de la rutina diaria y en el apoyo constante.",
+   "dinero": "Podrían surgir novedades importantes relacionadas con tu vivienda o decisiones familiares sobre bienes inmuebles.",
+   "salud": "Aprovecha tu excelente nivel de energía para mantenerte en movimiento y fortalecer tu cuerpo.",
+   "consejo": "Tu palabra tiene valor, cuídala."
+  },
+  "cancer": {
+   "titular": "Una luz sobre ti",
+   "general": "Con la Luna llena en tu signo, atraviesas un momento de profunda renovación personal y emocional. Es el instante perfecto para expresar tus deseos más sinceros y permitir que tu verdadera esencia brille. Júpiter también favorece tu crecimiento económico en este ciclo de expansión.",
+   "amor": "La alegría y la química personal están presentes, facilitando encuentros llenos de risas y complicidad.",
+   "dinero": "Las negociaciones y contratos avanzan con éxito siempre que mantengas una comunicación clara y directa.",
+   "salud": "Te sientes con gran vitalidad; usa este impulso para realizar actividades físicas que disfrutes.",
+   "consejo": "Elige la paz antes que tener la razón."
+  },
+  "leo": {
+   "titular": "Tiempo de calma interior",
+   "general": "La Luna llena te invita a buscar el silencio y la introspección para recargar tus baterías emocionales. Con Júpiter en tu signo, vives una etapa de optimismo, pero hoy el descanso es tu prioridad absoluta. Escucha los mensajes de tu intuición mientras el cielo ilumina tus procesos internos.",
+   "amor": "Busca la compañía de quienes te brindan serenidad y evitan los conflictos innecesarios.",
+   "dinero": "Marte activa tu sector financiero, dándote el impulso necesario para negociar mejoras o buscar nuevas fuentes de ingreso.",
+   "salud": "Libera la tensión acumulada mediante ejercicios de respiración profunda o estiramientos suaves.",
+   "consejo": "Tu palabra tiene valor, cuídala."
+  },
+  "virgo": {
+   "titular": "Mirando hacia el futuro",
+   "general": "Tus proyectos a largo plazo cobran una nueva claridad bajo la luz de la Luna llena. Es el momento de identificar quiénes son tus aliados reales y fortalecer los lazos con tus amistades más queridas. Marte en tu signo te otorga la energía necesaria para avanzar con determinación.",
+   "amor": "El encanto se encuentra en el intercambio de ideas; una charla cercana podría transformarse en algo especial.",
+   "dinero": "Tu capacidad de trabajo es sorprendente, pero asegúrate de enfocarla en metas concretas para evitar discusiones.",
+   "salud": "Es un día excelente para integrar un nuevo hábito saludable, pues tu cuerpo responderá con rapidez.",
+   "consejo": "No compares tu camino con el de nadie."
+  },
+  "libra": {
+   "titular": "Brillo en lo profesional",
+   "general": "Tus metas y ambiciones profesionales quedan bajo el foco de la Luna llena, resaltando tus logros recientes. Es una oportunidad ideal para dialogar con figuras de autoridad y mostrar la calidad de tu trabajo. Júpiter favorece tus vínculos sociales y abre puertas a nuevas oportunidades colaborativas.",
+   "amor": "Valorarás más que nunca la estabilidad y los compromisos que se traducen en acciones reales.",
+   "dinero": "Avanza en tus proyectos de forma reservada, ya que la discreción de hoy será el éxito de mañana.",
+   "salud": "Desconectarte de la tecnología y pasar tiempo al aire libre renovará tu equilibrio mental.",
+   "consejo": "Confía en el proceso aunque no veas el resultado."
+  },
+  "escorpio": {
+   "titular": "Horizontes que se expanden",
+   "general": "Tu mente busca nuevas experiencias y conocimientos bajo el influjo de la Luna llena en Cáncer. Los estudios y la planificación de viajes se ven muy favorecidos, permitiéndote ver el panorama general con optimismo. Júpiter respalda tus pasos profesionales, marcando una etapa de crecimiento significativo.",
+   "amor": "Venus en tu signo potencia tu magnetismo personal, haciéndote lucir irresistible ante los demás.",
+   "dinero": "Los proyectos grupales tienen gran potencial de despegue si logran alinear sus objetivos comunes.",
+   "salud": "Te sientes vital y con el ánimo renovado; mantén este bienestar priorizando tu descanso nocturno.",
+   "consejo": "Duerme bien y decide mejor."
+  },
+  "sagitario": {
+   "titular": "Transformación y cierre",
+   "general": "Es un momento propicio para saldar cuentas pendientes y hablar con honestidad sobre temas profundos que habías postergado. La Luna llena ilumina tu capacidad de soltar lo que ya no te sirve para dar paso a lo nuevo. Júpiter, tu regente, continúa abriendo caminos hacia la expansión del conocimiento.",
+   "amor": "Dedica tiempo a sanar vínculos del pasado para poder recibir el amor presente con el corazón libre.",
+   "dinero": "Tu carrera requiere de tu iniciativa personal; actúa con decisión sin esperar aprobaciones externas.",
+   "salud": "Practica técnicas de relajación para liberar el estrés que se refleja en tu postura física.",
+   "consejo": "Lo que hoy parece un final es un comienzo."
+  },
+  "capricornio": {
+   "titular": "La fuerza del encuentro",
+   "general": "El Sol en tu signo te brinda una energía renovada para establecer tus metas personales para el nuevo ciclo. La Luna llena enfrente resalta la importancia de tus vínculos, recordándote que la colaboración es clave para el éxito. Escuchar las necesidades de los demás te permitirá avanzar con mayor armonía.",
+   "amor": "Mantén los ojos abiertos en tu círculo social, pues una amistad podría revelar sentimientos más profundos.",
+   "dinero": "Se vislumbran oportunidades de crecimiento relacionadas con el extranjero o estudios especializados.",
+   "salud": "Gozas de una energía estable, solo recuerda mantener el equilibrio en tus hábitos de alimentación.",
+   "consejo": "Celebra los avances, por pequeños que sean."
+  },
+  "acuario": {
+   "titular": "Orden en tu mundo",
+   "general": "La Luna llena te ayuda a organizar tu rutina diaria y a resolver esos detalles pendientes que requieren atención. Júpiter en Leo favorece tus relaciones cercanas, brindándote apoyo para enfrentar tus responsabilidades con optimismo. Es un día ideal para armonizar tu ambiente de trabajo y sentirte más productivo.",
+   "amor": "La colaboración mutua en proyectos comunes fortalecerá el vínculo afectivo con tu pareja.",
+   "dinero": "Revisa tus finanzas y compromisos económicos para encontrar formas más eficientes de gestionar tu capital.",
+   "salud": "Mantente bien hidratado y realiza pausas breves para mantener la concentración y evitar la fatiga.",
+   "consejo": "Date un gusto, te lo mereces."
+  },
+  "piscis": {
+   "titular": "Creatividad a flor de piel",
+   "general": "Tu lado más artístico y expresivo brilla intensamente bajo la luz de la Luna llena. Es una jornada ideal para disfrutar de tus pasatiempos favoritos y compartir momentos alegres con quienes amas. Júpiter te brinda mejoras notables en tu entorno laboral y en tu bienestar general.",
+   "amor": "Buscas una conexión que no solo sea afectiva, sino que también estimule tu crecimiento personal.",
+   "dinero": "Las negociaciones serán exitosas si mantienes una postura firme pero abierta al diálogo constructivo.",
+   "salud": "Tu vitalidad es excelente, aprovecha este buen ánimo para realizar actividades que te reconecten con tu cuerpo.",
+   "consejo": "Hoy, menos es más."
+  }
+ },
+ "frases": {
+  "1": "Es el momento de mostrar al mundo tu verdadera esencia con total confianza.",
+  "2": "Reconoce el valor de tus talentos y úsalos para fortalecer tu seguridad material.",
+  "3": "Una conversación honesta puede abrir puertas que antes parecían cerradas.",
+  "4": "Haz de tu espacio personal un refugio donde tu alma se sienta protegida.",
+  "5": "Permítete jugar y crear sin preocuparte por el resultado final.",
+  "6": "Encuentra la belleza en las tareas pequeñas que dan estructura a tu vida.",
+  "7": "El equilibrio con los demás comienza cuando respetas tus propios límites.",
+  "8": "Suelta las cargas emocionales antiguas para recibir la transformación que necesitas.",
+  "9": "Atrévete a cuestionar tus creencias para descubrir verdades mucho más amplias.",
+  "10": "Camina con paso firme hacia tus metas, tu esfuerzo está siendo reconocido.",
+  "11": "La unión con personas que comparten tus ideales multiplicará tu fuerza.",
+  "12": "El silencio es el lugar donde las respuestas que buscas aparecen con claridad."
+ }
+}
