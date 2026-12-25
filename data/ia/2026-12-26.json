@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.6-flash",
+ "generado": "2026-12-25T10:19:20.248Z",
+ "signos": {
+  "aries": {
+   "titular": "El brillo de tu creatividad",
+   "general": "Tu energía se llena de sol gracias al paso de la Luna por Leo en tu sector creativo. Es un momento maravilloso para disfrutar de lo que te apasiona y compartir tus descubrimientos con quienes más quieres. Con la fase menguante, tómate un respiro para agradecer las experiencias vividas.",
+   "amor": "La presencia de Venus profundiza la conexión con tu pareja y pide autenticidad. La entrega sincera renovará la confianza entre ustedes.",
+   "dinero": "Con Marte impulsando tu rutina laboral, tu eficiencia destaca de forma natural. Lograrás excelentes avances si te concentras en los detalles.",
+   "salud": "Tu cuerpo responderá muy bien a cualquier nuevo hábito o rutina de ejercicios que inicies hoy.",
+   "consejo": "Celebra cada pequeño avance con el corazón contento."
+  },
+  "tauro": {
+   "titular": "Refugio cálido y serenidad familiar",
+   "general": "La Luna ilumina tu espacio personal y te invita a buscar paz junto a los tuyos. Es un día ideal para desacelerar y saborear la tranquilidad del hogar. Aprovecha la luz menguante para soltar las tensiones acumuladas en la semana.",
+   "amor": "Venus en tu zona de asociaciones favorece el diálogo armonioso y las alianzas afectivas. Podrías conectar de forma especial con alguien afín a tus valores.",
+   "dinero": "Marte inspira tus talentos creativos y te impulsa a poner valor a lo que te apasiona.",
+   "salud": "Dale a tu organismo pausas breves de descanso y procura mantener una hidratación constante.",
+   "consejo": "Un buen descanso aclara tus decisiones futuras."
+  },
+  "geminis": {
+   "titular": "Ideas claras y comunicación fluida",
+   "general": "Tu curiosidad natural se enciende hoy con la Luna estimulando tus conversaciones y entorno cercano. Disfrutarás aprendiendo algo nuevo o compartiendo momentos con hermanos y amigos. La Luna menguante te aconseja reflexionar antes de iniciar nuevas empresas.",
+   "amor": "La rutina compartida se llena de encanto gracias a la armonía en tu zona de bienestar diario.",
+   "dinero": "Organizar tus labores desde casa o en un ambiente tranquilo dará frutos muy eficientes.",
+   "salud": "Te acompaña un gran dinamismo mental y físico; no olvides compensarlo con un sueño reparador.",
+   "consejo": "Dedica más tiempo a escuchar que a hablar."
+  },
+  "cancer": {
+   "titular": "Reconoce tu verdadero valor personal",
+   "general": "La posición de la Luna centra tu atención en tus recursos y en la valoración de tus esfuerzos. Reconoce todo lo que has construido hasta el momento antes de proyectar tus próximos pasos. Esta etapa menguante te brinda la calma necesaria para consolidar lo ganado.",
+   "amor": "Venus despierta tu lado más romántico y creativo, trayendo aire fresco a tu corazón.",
+   "dinero": "Compartir tus ideas con fluidez puede abrirte oportunidades muy prometedoras. Además, la influencia expansiva de Júpiter acompaña el crecimiento de tus finanzas.",
+   "salud": "Tu vitalidad es notable, así que mantén un ritmo equilibrado sin descuidar tu paz.",
+   "consejo": "Respira con serenidad antes de emitir una respuesta."
+  },
+  "leo": {
+   "titular": "Tu luz propia te guía",
+   "general": "Al transitar la Luna por tu signo, tu presencia destaca con naturalidad y seguridad. Júpiter también aporta optimismo a tu proyección personal en esta etapa de tu vida. Aprovecha la energía menguante para revisar tus metas más íntimas y dar las gracias.",
+   "amor": "Los momentos más cálidos ocurrirán en la intimidad de tu hogar y con tus seres queridos.",
+   "dinero": "Marte activa tu capacidad de generar ingresos y te motiva a tomar la iniciativa financiera.",
+   "salud": "Tu cuerpo reaccionará con vigor ante cualquier cuidado o actividad física que decidas retomar.",
+   "consejo": "Procura rodearte de personas que sumen alegría."
+  },
+  "virgo": {
+   "titular": "Pausa necesaria e introspección profunda",
+   "general": "El paso lunar por tu sector de retiro te pide calma antes de que comience un nuevo ciclo para ti. Regálate un tiempo a solas para procesar vivencias y soltar lo que ya cumplió su ciclo. Agradece lo aprendido mientras la Luna pierde iluminación.",
+   "amor": "Una conversación amable o un mensaje afectuoso reconectará corazones distanciados.",
+   "dinero": "La presencia de Marte en tu signo te otorga el empuje perfecto para liderar tus proyectos laborales.",
+   "salud": "Es un día para moderar el esfuerzo físico y priorizar un descanso reparador.",
+   "consejo": "Mide la fuerza de tus palabras al comunicar."
+  },
+  "libra": {
+   "titular": "Amistad y metas compartidas",
+   "general": "La Luna resalta tus alianzas y el valor de tus verdaderos amigos en este momento. Verás con mayor claridad qué personas respaldan tus sueños a largo plazo. La fase menguante te ayuda a depurar proyectos para enfocarte en lo esencial.",
+   "amor": "Valoras los hechos concretos y la estabilidad afectiva por encima de falsas promesas.",
+   "dinero": "Maneja tus asuntos profesionales con reserva y evita involucrarte en malentendidos ajenos.",
+   "salud": "Bebe suficiente agua y haz pausas periódicas para evitar la rigidez corporal.",
+   "consejo": "Marca límites sanos siempre desde el afecto."
+  },
+  "escorpio": {
+   "titular": "Reconocimiento y proyección profesional",
+   "general": "La Luna en lo alto de tu cielo enfoca la atención en tus metas y logros laborales. Tu esfuerzo constante encuentra el respaldo necesario para dar un paso adelante en tus aspiraciones. Aprovecha para agradecer a quienes han colaborado en tu camino.",
+   "amor": "Venus en tu signo realza tu magnetismo personal y te hace brillar ante los demás.",
+   "dinero": "Tus contactos profesionales resultan clave para impulsar tus proyectos futuros. Tu carrera sigue recibiendo un fuerte impulso de expansión.",
+   "salud": "Mantén un ritmo sostenido de trabajo cuidando de no alterar tus horarios de descanso.",
+   "consejo": "Prioriza la tranquilidad antes que buscar la razón."
+  },
+  "sagitario": {
+   "titular": "Expansión de horizontes e inspiración",
+   "general": "Tu mente busca aprender cosas nuevas y explorar ideas que amplíen tu visión de la vida. Las conexiones con personas de otros entornos nutrirán mucho tu espíritu hoy. Es una buena jornada para cosechar los frutos de tus aprendizajes recientes.",
+   "amor": "Dedicar tiempo a sanar emociones pasadas te preparará para recibir un amor renovado.",
+   "dinero": "Marte te da la determinación necesaria para asumir roles de liderazgo en tu trabajo.",
+   "salud": "Gozas de muy buen tono vital; mantén la constancia en tus hábitos saludables.",
+   "consejo": "Pon manos a la obra en aquello que postergaste."
+  },
+  "capricornio": {
+   "titular": "Renovación interior y claridad",
+   "general": "Con el Sol en tu signo estás renovando tus energías para el nuevo año personal. La Luna en tu zona de transformación te ayuda a soltar apegos y comprender cuestiones profundas. Agradece lo vivido y prepárate para los propósitos que están por venir.",
+   "amor": "Las actividades grupales y el contacto con amistades fortalecerán tus lazos sentimentales.",
+   "dinero": "Adquirir nuevos conocimientos será la herramienta más valiosa para tu desarrollo profesional.",
+   "salud": "Baja la velocidad al final de la tarde y regálate un ambiente pacífico para dormir.",
+   "consejo": "Introduce una pequeña novedad en tu rutina diaria."
+  },
+  "acuario": {
+   "titular": "Alianzas enriquecedoras y acuerdos",
+   "general": "La Luna en tu signo opuesto pone el foco en las relaciones de pareja y asociaciones. Escuchar con atención el punto de vista del otro te permitirá construir acuerdos duraderos. Agradece el apoyo recíproco en este período menguante.",
+   "amor": "Tu proyección profesional y tu encanto personal se unen para atraer miradas sinceras.",
+   "dinero": "Es un buen momento para ordenar finanzas compartidas y revisar acuerdos comerciales.",
+   "salud": "Tienes la fuerza física adecuada para realizar ejercicio moderado al aire libre.",
+   "consejo": "Toma la iniciativa en esa tarea pendiente."
+  },
+  "piscis": {
+   "titular": "Orden en tus rutinas cotidianas",
+   "general": "El paso de la Luna te ayuda a poner en regla los asuntos prácticos y laborales pendientes. Organizar tus espacios te devolverá la serenidad mental que necesitas hoy. Disfruta de la satisfacción del deber cumplido en esta fase lunar.",
+   "amor": "Los intercambios culturales o los estudios compartidos abren bellas posibilidades de conexión.",
+   "dinero": "La cooperación con socios o colegas resulta indispensable para avanzar en tus planes. Tu ambiente de trabajo se beneficia de una atmósfera más armónica.",
+   "salud": "Procura hacer pausas cortas durante la jornada para liberar tensión en hombros y cuello.",
+   "consejo": "Cuida el tono y la intención de tus palabras."
+  }
+ },
+ "frases": {
+  "1": "Vístete hoy con la certeza de quien reconoce sus propios talentos sin buscar la aprobación ajena.",
+  "2": "Revisa la abundancia que ya posees y verás cómo tu seguridad económica se fortalece de inmediato.",
+  "3": "Una palabra dicha con amabilidad puede tender el puente más firme en tu entorno diario.",
+  "4": "Encuentra el mayor de los refugios en la sencillez de tu hogar y el silencio reconfortante.",
+  "5": "Permítete crear y jugar hoy como si la opinión del mundo careciera de importancia.",
+  "6": "Simplifica tus tareas pendientes para regalarle a tu cuerpo el ritmo amable que necesita.",
+  "7": "En cada encuentro sincero de hoy descubrirás un espejo valioso que te enseña a crecer.",
+  "8": "Suelta los viejos miedos de entregar tu confianza y permite que la transformación ocurra.",
+  "9": "Mira más allá de lo cotidiano para descubrir una verdad que ensanche tus metas.",
+  "10": "Da hoy un paso firme en tu camino profesional motivado únicamente por tus convicciones más puras.",
+  "11": "Rodéate de quienes se alegran sinceramente con tus victorias y comparten tus ideales.",
+  "12": "Regálate un espacio de absoluto silencio para escuchar las respuestas que tu intuición ya conoce."
+ }
+}
