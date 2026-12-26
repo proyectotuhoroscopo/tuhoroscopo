@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3.6-flash",
+ "generado": "2026-12-26T09:48:34.118Z",
+ "signos": {
+  "aries": {
+   "titular": "Reconecta con tu pasión",
+   "general": "La Luna en Leo ilumina tu quinta casa, invitándote a seguir lo que dicta tu corazón. Con la Luna menguando, es un momento ideal para agradecer lo vivido y disfrutar con tus seres queridos. Júpiter expande tu capacidad de amar y de expresarte con autenticidad.",
+   "amor": "Sanar un tema de confianza con tu pareja será sencillo si hablas con honestidad.",
+   "dinero": "Tu rutina laboral exige bastante energía; organiza tus tareas para no saturarte.",
+   "salud": "Cuentas con vitalidad; sal a caminar o realiza la actividad física que más disfrutaciones.",
+   "consejo": "Agradece una enseñanza antes de dormir."
+  },
+  "tauro": {
+   "titular": "El valor del hogar",
+   "general": "La Luna en Leo transita tu cuarta casa, animándote a buscar refugio e intimidad en el hogar. Es un excelente día para descansar en familia y reflexionar con gratitud sobre lo aprendido recientemente.",
+   "amor": "Venus en tu casa de la pareja favorece los momentos compartidos y el entendimiento mutuo.",
+   "dinero": "Tu creatividad está encendida por Marte; apostar por tus ideas más personales te dará grandes satisfacciones.",
+   "salud": "Es probable que sientas cierto cansancio acumulado, por lo que conviene bajar el ritmo.",
+   "consejo": "Escucha esa corazonada antes de actuar."
+  },
+  "geminis": {
+   "titular": "Mente clara y activa",
+   "general": "La Luna en tu tercera casa activa tu curiosidad y dinamiza tu mente durante la jornada. Aprovecha la fase menguante para aclarar malentendidos con tu entorno cercano y agradecer los puentes tendidos.",
+   "amor": "La buena sintonía cotidiana con alguien de tu entorno habitual puede transformarse en una grata sorpresa.",
+   "dinero": "Concentrarte en tus actividades desde un ambiente cómodo te ayudará a avanzar con mayor fluidez.",
+   "salud": "Disfrutas de un buen estado de ánimo que se reflejará en tu nivel general de energía.",
+   "consejo": "Expresa tus pensamientos con amabilidad y apertura."
+  },
+  "cancer": {
+   "titular": "Reconoce lo construido",
+   "general": "Con la Luna en tu segunda casa, el día te propone valorar tus propios talentos y recursos. Júpiter favorece tus finanzas, mientras que el ritmo menguante te aconseja reconocer todo lo que has logrado hasta hoy.",
+   "amor": "Venus en la quinta casa despierta tu romanticismo y te invita a disfrutar del juego del cortejo.",
+   "dinero": "Compartir tus ideas con seguridad abrirá puertas interesantes para proyectos venideros.",
+   "salud": "Bebe suficiente agua y regálate breves pausas para liberar la tensión de la jornada.",
+   "consejo": "Mantener el orden exterior te aportará paz mental."
+  },
+  "leo": {
+   "titular": "Brilla con luz propia",
+   "general": "La Luna brilla en tu propio signo y te recarga de optimismo e impulso personal. Júpiter en tu casa primera promueve tu expansión interior, en una fase menguante perfecta para agradecer tu propio camino.",
+   "amor": "Busca la compañía de quienes te aporten serenidad y calidez sincera.",
+   "dinero": "Marte en tu zona económica activa tu determinación para defender el valor de tu trabajo.",
+   "salud": "Tienes energía de sobra para realizar ejercicio o actividades al aire libre.",
+   "consejo": "Confía en tus pasos aunque el camino se revele gradualmente."
+  },
+  "virgo": {
+   "titular": "Cierra ciclos con gratitud",
+   "general": "El paso de la Luna por tu casa doce favorece la introspección y el cierre de etapas pendientes. Es un momento propicio para soltar cargas emocionales y agradecer las experiencias asimiladas.",
+   "amor": "Un mensaje afectuoso o una conversación amable tendrán un impacto profundo en tus relaciones.",
+   "dinero": "Marte en tu signo te brinda el impulso necesario para centrarte en una meta precisa sin dispersarte.",
+   "salud": "El cuerpo te pide liberar el estrés acumulado mediante estiramientos o ejercicios de respiración.",
+   "consejo": "Dedica unos minutos al descanso en silencio."
+  },
+  "libra": {
+   "titular": "Conexiones que nutren",
+   "general": "La Luna en tu casa once estimula la vida social y la colaboración en proyectos de equipo. Aprovecha esta fase lunar para agradecer el apoyo de tus amistades y nutrir tus vínculos más cercanos.",
+   "amor": "En el ámbito afectivo preferirás la estabilidad y las demostraciones claras por encima de las palabras.",
+   "dinero": "Evita entrar en discusiones innecesarias y gestiona tus planes con discreción.",
+   "salud": "Tu vitalidad es constante, solo asegúrate de respetar tus horas de sueño y nutrición.",
+   "consejo": "Concédete un pequeño gusto que alimente tu bienestar."
+  },
+  "escorpio": {
+   "titular": "Cosecha tus logros",
+   "general": "La Luna en tu décima casa dirige la atención hacia tus metas y tus logros más visibles. Es un buen momento para cosechar reconocimientos con humildad y compartir el mérito con quienes te acompañaron.",
+   "amor": "Venus en tu signo realza tu encanto personal y atrae miradas sinceras sin mayor esfuerzo.",
+   "dinero": "El trabajo conjunto se ve muy favorecido si coordinas esfuerzos hacia un propósito común.",
+   "salud": "Te mantendrás con un tono vital alto durante casi todo el día.",
+   "consejo": "Recuerda que cada cierre deja espacio para un nuevo aprendizaje."
+  },
+  "sagitario": {
+   "titular": "Horizontes que inspiran",
+   "general": "Tu espíritu aventurero se enciende con la Luna en tu novena casa, inspirándote a buscar horizontes amplios. Júpiter respalda tus proyectos de expansión y la fase menguante te invita a integrar lo aprendido.",
+   "amor": "Puedes experimentar un afecto profundo en silencio; date el tiempo que necesites para procesarlo.",
+   "dinero": "Tu faceta profesional demanda acción directa y valentía al proponer nuevas ideas.",
+   "salud": "Responderás de forma excelente si decides iniciar rutinas saludables en tu día a día.",
+   "consejo": "Rodéate de personas que alimenten tu entusiasmo."
+  },
+  "capricornio": {
+   "titular": "Renovación y orden interior",
+   "general": "Con el Sol en tu signo estás renovando tu energía vital y proyectando intenciones claras. La Luna en tu octava casa te pide ordenar compromisos compartidos y soltar lo innecesario con gratitud.",
+   "amor": "Los encuentros con amigos y actividades en grupo te aportarán momentos muy gratificantes.",
+   "dinero": "Tu visión se expande hacia nuevas áreas de formación o proyectos a largo alcance.",
+   "salud": "Modera tu exigencia personal y permite que tu cuerpo descanse lo suficiente.",
+   "consejo": "Aprende a marcar límites con delicadeza y claridad."
+  },
+  "acuario": {
+   "titular": "Equilibrio en tus vínculos",
+   "general": "La Luna transitando tu casa de las relaciones te invita a dialogar con honestidad y equilibrar tus vínculos. Con la Luna menguando, muestra gratitud hacia las personas que complementan tu andar diario.",
+   "amor": "La admiración mutua fortalecerá tus lazos afectivos, uniendo tu vida personal con tus aspiraciones.",
+   "dinero": "Conviene revisar en detalle los acuerdos financieros compartidos antes de tomar decisiones.",
+   "salud": "Desconectar un momento de la tecnología te ayudará a renovar la mente.",
+   "consejo": "Valora tus palabras y exprésate con convicción."
+  },
+  "piscis": {
+   "titular": "Bienestar y armonía diaria",
+   "general": "Tu casa del bienestar diario recibe a la Luna, recordándote cuidar tanto tu cuerpo como tus rutinas. Júpiter favorece el ambiente de trabajo y el tono menguante invita a simplificar tus obligaciones.",
+   "amor": "Te sentirás atraído por quienes expandan tu visión del mundo y compartan tus ideales.",
+   "dinero": "Mantén la calma frente a cualquier desavenencia profesional y responde con claridad analítica.",
+   "salud": "Tu energía física se mantiene en equilibrio si aseguras un descanso reparador.",
+   "consejo": "Escucha a tu intuición cuando necesites orientación rápida."
+  }
+ },
+ "frases": {
+  "1": "Reconoce tu propio valor y atrévete a dar el primer paso con firmeza.",
+  "2": "Aprecia los recursos con los que cuentas y gestiona tu abundancia con sabiduría.",
+  "3": "Una palabra dicha con amabilidad abre las puertas del entendimiento mutuo.",
+  "4": "Encuentra la tranquilidad en tu centro y cultiva la calidez de tu hogar.",
+  "5": "Permítete disfrutar del momento presente y expresa tu creatividad sin reservas.",
+  "6": "Pequeños hábitos constantes de autocuidado transforman tu día a día por completo.",
+  "7": "El equilibrio verdadero nace al escuchar con empatía la visión del otro.",
+  "8": "Suelta la necesidad de control y confía en el poder de la honestidad.",
+  "9": "Abre tu mente a nuevas ideas y amplía la visión de tu propio horizonte.",
+  "10": "La constancia que aplicas hoy construye el reconocimiento de tu mañana.",
+  "11": "Sumar esfuerzos con quienes comparten tus sueños multiplica tus logros reales.",
+  "12": "Regálate un espacio de silencio para reconectar con tu voz interior."
+ }
+}
