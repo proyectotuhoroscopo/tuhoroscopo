@@ -1,0 +1,116 @@
+{
+ "modelo": "gemini-3-flash-preview",
+ "generado": "2026-12-28T11:15:17.079Z",
+ "signos": {
+  "aries": {
+   "titular": "Organiza tu mundo cotidiano",
+   "general": "La Luna en Virgo te invita a prestar atención a los detalles de tu rutina y bienestar físico. Es el momento perfecto para cerrar ciclos y limpiar tus espacios gracias al cuarto menguante. Júpiter potencia tu chispa creativa y te brinda una sensación de alegría renovada.",
+   "amor": "Los vínculos se vuelven más profundos y piden una entrega auténtica en lugar de superficialidad.",
+   "dinero": "Tu orden y eficiencia te permitirán destacar en tus labores y mostrar resultados impecables.",
+   "salud": "Escucha a tu cuerpo y regálate un momento de calma para recuperar la energía perdida.",
+   "consejo": "Sé prudente con el valor de tu palabra."
+  },
+  "tauro": {
+   "titular": "Disfruta de tu chispa creativa",
+   "general": "Con la Luna y Marte en tu zona de diversión, es un día excelente para el disfrute y el juego personal. Aprovecha la fase menguante para liberarte de actividades o compromisos que ya no te ilusionan. El cielo te invita a conectar con lo que realmente hace sonreír a tu corazón.",
+   "amor": "Venus favorece la armonía en la pareja y facilita los reencuentros significativos o planes a futuro.",
+   "dinero": "Mantén la cautela y evita realizar movimientos arriesgados con tus recursos financieros hoy.",
+   "salud": "Iniciar un nuevo hábito saludable te sentará de maravilla ya que tu cuerpo responderá con vitalidad.",
+   "consejo": "Conecta con el presente sin distracciones digitales."
+  },
+  "geminis": {
+   "titular": "El refugio de tu hogar",
+   "general": "La Luna en tu zona familiar te pide mirar hacia adentro y conectar con tus raíces más profundas. Es una jornada ideal para soltar viejos patrones emocionales y ordenar tu espacio privado con calma. Marte te da el impulso necesario para mejorar la convivencia en tu entorno cercano.",
+   "amor": "Los gestos cotidianos y la presencia constante fortalecerán tu relación más de lo que imaginas.",
+   "dinero": "Es un buen momento para tomar decisiones conscientes sobre asuntos relacionados con tu vivienda.",
+   "salud": "Baja las revoluciones y busca un ambiente tranquilo antes de irte a descansar.",
+   "consejo": "Habla con claridad y respeto hoy."
+  },
+  "cancer": {
+   "titular": "Fluye con la comunicación",
+   "general": "Tu entorno se llena de actividad y mensajes que requieren tu atención inmediata. Aprovecha el cuarto menguante para finalizar trámites pendientes y despejar tu mente de preocupaciones innecesarias. Venus te regala un aura de encanto que facilita cualquier tipo de acuerdo.",
+   "amor": "El romance está en el aire y es una etapa perfecta para dejarte querer y reavivar la llama.",
+   "dinero": "Tus ideas tienen un gran potencial de crecimiento; compártelas con las personas indicadas.",
+   "salud": "Te sentirás con gran vitalidad si mantienes una actitud positiva frente a los retos.",
+   "consejo": "Valora cada pequeño avance que logres."
+  },
+  "leo": {
+   "titular": "Estabilidad y valoración personal",
+   "general": "El foco del día está puesto en tus recursos y en la seguridad que construyes para ti mismo. La Luna te ayuda a discernir qué es verdaderamente valioso en tu vida en este momento de cierre. Con Júpiter en tu signo, el optimismo es tu mejor herramienta para expandir tus horizontes personales.",
+   "amor": "Busca la tranquilidad de un vínculo que te ofrezca paz y apoyo real en lugar de conflictos.",
+   "dinero": "Es un periodo activo para tus ingresos donde tu determinación dará frutos concretos.",
+   "salud": "No olvides hidratarte bien y tomar pausas para no acumular tensiones en el cuerpo.",
+   "consejo": "Usa tu voz para construir puentes."
+  },
+  "virgo": {
+   "titular": "Tu momento de brillar",
+   "general": "Con la Luna y Marte en tu signo, tienes el impulso necesario para liderar tu propia vida con fuerza. El cuarto menguante te facilita dejar atrás lo que ya no encaja con la persona en la que te has convertido. Es un día de renovación personal y mucha claridad emocional.",
+   "amor": "Una charla amena y un poco de coqueteo podrían ser el inicio de una conexión especial.",
+   "dinero": "Tu iniciativa personal será la clave para avanzar con éxito en tus proyectos laborales actuales.",
+   "salud": "Tu vitalidad es alta y tu cuerpo agradecerá cualquier hábito saludable que inicies hoy.",
+   "consejo": "Agradece una bendición antes de dormir."
+  },
+  "libra": {
+   "titular": "Pausa para la reflexión",
+   "general": "La Luna te invita a la introspección y a cerrar capítulos emocionales antes de iniciar un nuevo ciclo. Suelta las cargas que ya no te pertenecen y busca momentos de soledad reparadora para tu mente. Júpiter te abre puertas en lo social si sabes elegir bien tus espacios de participación.",
+   "amor": "Un detalle especial o un gesto generoso nutrirá profundamente la confianza en tu relación.",
+   "dinero": "Mantén la discreción sobre tus planes profesionales y cuida la información que manejas.",
+   "salud": "La respiración consciente y el estiramiento aliviarán cualquier tensión acumulada durante la jornada.",
+   "consejo": "Tómate un respiro antes de emitir un juicio."
+  },
+  "escorpio": {
+   "titular": "Conexión con tus sueños",
+   "general": "Los proyectos colectivos y las amistades cobran un gran protagonismo en tu agenda del día. Es el tiempo ideal para depurar tu círculo social y quedarte con quien realmente aporta valor a tu vida. Con Venus en tu signo, proyectas una imagen magnética y segura que atrae lo positivo.",
+   "amor": "Te encuentras en un momento de gran magnetismo personal que no pasará inadvertido para nadie.",
+   "dinero": "Tus relaciones sociales pueden ser el puente hacia nuevas y mejores oportunidades profesionales.",
+   "salud": "Aprovecha tu buena energía para realizar alguna actividad física al aire libre.",
+   "consejo": "Expresa tus ideas con total confianza."
+  },
+  "sagitario": {
+   "titular": "Metas claras y acción",
+   "general": "Es una jornada para concentrarte en tus ambiciones profesionales y en lo que quieres proyectar al mundo. El cuarto menguante te pide soltar responsabilidades ajenas para que puedas avanzar más ligero hacia tus metas. Júpiter favorece tus estudios y tu visión a largo plazo.",
+   "amor": "Es tiempo de sanar el corazón para recibir nuevas experiencias con total apertura y paz.",
+   "dinero": "Toma la iniciativa en tu trabajo; tu determinación es lo que marcará la diferencia hoy.",
+   "salud": "Desconectarte de las pantallas por un rato te ayudará a recuperar la claridad mental.",
+   "consejo": "Simplifica tus tareas para ser más eficiente."
+  },
+  "capricornio": {
+   "titular": "Expansión de tus horizontes",
+   "general": "La Luna te impulsa a buscar nuevos conocimientos y a ampliar tu mirada sobre la realidad. Con el Sol en tu signo, es tu momento de renovar propósitos y fijar las bases de tu nuevo año personal. El cuarto menguante es ideal para descartar creencias que te limitan.",
+   "amor": "Disfrutar de actividades grupales te permitirá conocer facetas muy positivas de los demás.",
+   "dinero": "Invertir en tu formación es el camino más seguro hacia el éxito profesional que buscas.",
+   "salud": "Te sientes fuerte y con ánimo para enfrentar cualquier desafío con buena disposición.",
+   "consejo": "Aprende a distinguir lo importante de lo urgente."
+  },
+  "acuario": {
+   "titular": "Transformación y profundidad emocional",
+   "general": "Te enfrentas a un día de gran intensidad que te invita a transformar aspectos profundos de tu ser. Es el momento de soltar miedos y renegociar acuerdos con los demás de forma honesta y directa. Júpiter bendice tus asociaciones más cercanas con un toque de armonía.",
+   "amor": "La colaboración mutua en metas compartidas fortalecerá mucho el lazo afectivo con tu pareja.",
+   "dinero": "Revisa tus cuentas y organiza tus deudas para ganar la tranquilidad mental que necesitas.",
+   "salud": "Prioriza el descanso reparador para procesar las emociones intensas que vivas hoy.",
+   "consejo": "Un sueño profundo aclara todas las dudas."
+  },
+  "piscis": {
+   "titular": "Armonía en tus vínculos",
+   "general": "El foco está puesto hoy en tus relaciones y en cómo te reflejas en los demás. La Luna frente a tu signo te pide equilibrio y soltar viejos rencores para mejorar la convivencia diaria. Júpiter te brinda mejoras notables en tu ambiente laboral y en tu bienestar general.",
+   "amor": "Busca una conexión que estimule tu intelecto y te ayude a crecer como persona.",
+   "dinero": "Los acuerdos y las sociedades serán fructíferos si te comunicas con total firmeza y claridad.",
+   "salud": "Mantener una rutina equilibrada de descanso y acción te hará sentir en plenitud física.",
+   "consejo": "Enfócate en lo que verdaderamente importa hoy."
+  }
+ },
+ "frases": {
+  "1": "Hoy tu presencia habla más fuerte que tus palabras.",
+  "2": "Valora lo que tienes para que lo nuevo encuentre su espacio.",
+  "3": "Una conversación honesta puede abrir la puerta que tanto buscabas.",
+  "4": "Tu refugio interno es el cimiento de todos tus éxitos externos.",
+  "5": "Permite que tu niño interior guíe tus pasos este día.",
+  "6": "En el orden de tus pequeñas tareas reside tu verdadera libertad.",
+  "7": "Busca el equilibrio entre tus deseos y los de quien te acompaña.",
+  "8": "Soltar el control es la forma más pura de transformarte.",
+  "9": "Mira hacia el horizonte y reconoce que el mundo es vasto.",
+  "10": "Cada paso consciente te acerca a la cima que visualizas.",
+  "11": "Tus sueños crecen cuando los compartes con las personas correctas.",
+  "12": "El silencio es el mejor maestro para entender tu presente."
+ }
+}
