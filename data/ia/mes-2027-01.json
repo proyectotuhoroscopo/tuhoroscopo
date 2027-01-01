@@ -1,0 +1,114 @@
+{
+ "periodo": "Enero de 2027",
+ "generado": "2027-01-01T11:05:33.319Z",
+ "signos": {
+  "aries": {
+   "titular": "Enfoque renovado para tus metas",
+   "general": "Enero comienza invitándote a poner la mirada en tus objetivos profesionales gracias al Sol en tu casa de la carrera. La Luna nueva del 7 de enero marca un punto de partida perfecto para sembrar nuevos proyectos de vida. El 15 de enero, el cuarto creciente en tu signo te impulsará a tomar acción directa para destrabar lo que sentías estancado. Más adelante, la Luna llena del 22 de enero iluminará tus talentos creativos y tus pasiones personales. Finalmente, con la entrada del Sol a Acuario el 20 de enero, la atención se trasladará hacia la colaboración con tus amigos y proyectos a futuro.",
+   "amor": "Con Venus entrando a tu área de expansión el 7 de enero, buscarás vínculos que abran tu mente y te inspiren a crecer. La Luna llena del 22 trae definiciones intensas en tus sentimientos y en el romance. Es un excelente momento para compartir actividades diferentes y renovar la complicidad.",
+   "dinero": "Marte inicia su retrogradación en tu zona laboral el 10 de enero, por lo que conviene revisar tus tareas diarias antes de lanzarte a compromisos nuevos. Evita actuar por impulso y tomate el tiempo necesario para reorganizar tus planes. Tu capacidad de proyectar a futuro se potenciará a partir del 13 de enero con Mercurio en Acuario.",
+   "salud": "Marte retrógrado te pide moderar el ritmo laboral para no desgastar tu energía. Desconectarte de las pantallas y pasar tiempo al aire libre te devolverá la calma. Priorizar el descanso será fundamental para mantener tu fortaleza interior.",
+   "consejo": "Escucha con atención antes de responder.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "tauro": {
+   "titular": "Horizontes amplios y aprendizaje continuo",
+   "general": "El Sol recorre tu casa de la expansión, invitándote a explorar nuevas ideas, estudios o viajes durante las primeras semanas del mes. La Luna nueva del 7 de enero impulsa intenciones vinculadas con tu crecimiento personal y filosófico. Hacia el 15 de enero, el cuarto creciente en Aries te sugiere buscar un espacio de pausa e introspección antes de dar el siguiente paso. El 20 de enero, el Sol ingresa a Acuario para iluminar con fuerza tus metas profesionales más altas. La Luna llena del 22 de enero pondrá el foco en el equilibrio entre tus ambiciones y la vida hogareña.",
+   "amor": "La llegada de Venus a tu zona de intimidad el 7 de enero invita a profundizar la confianza mutua. Hablar con absoluta honestidad te permitirá sanar viejas asperezas con tu pareja o seres queridos. Hacia el cuarto menguante del 29 de enero, cerrarás pendientes para dejar fluir relaciones más sanas.",
+   "dinero": "Tus ideas creativas pueden convertirse en valiosas oportunidades si trabajas en ellas con paciencia. Debido a que Marte se vuelve retrógrado el 10 de enero en tu zona de proyectos personales, debes evitar decisiones apresuradas. Revisa con lupa cada detalle antes de realizar movimientos importantes.",
+   "salud": "Gozas de una buena vitalidad general durante gran parte del período. No obstante, procura no sobrecargarte de actividades y respeta los momentos de descanso. Escuchar a tu cuerpo te evitará tensiones innecesarias.",
+   "consejo": "Mantén la calma ante los imprevistos.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "geminis": {
+   "titular": "Transformación interior y comunicación clara",
+   "general": "Inicias el mes concentrado en tus recursos compartidos y procesos de transformación profunda debido al Sol en tu casa ocho. La Luna nueva del 7 de enero se presenta ideal para sembrar intenciones relacionadas con la estabilidad emocional y los acuerdos compartidos. El 15 de enero, el cuarto creciente en Aries te dará el empuje necesario para dinamizar tus proyectos grupales y amistades. El Sol ingresando a Acuario el 20 de enero ampliará tu visión y despertará el deseo de emprender viajes o estudios. Para cerrar el período, la Luna llena del 22 iluminará conversaciones clave en tu entorno cercano.",
+   "amor": "Venus entra a tu casa de la pareja el 7 de enero, favoreciendo la armonía y la llegada de personas afines si buscas compañía. Se abre una etapa perfecta para entablar diálogos honestos y reforzar complicidades. Disfrutarás de un entendimiento mutuo mucho más fluido.",
+   "dinero": "Hay asuntos del hogar o la vivienda que demandarán tu atención este mes. Dado que Marte comienza su retrogradación el 10 de enero en tu zona familiar, procede con prudencia y no fuerces ningún acuerdo inmobiliario. Ajusta la organización diaria para el cuarto menguante del 29 de enero.",
+   "salud": "Cuentas con la energía idónea para incorporar un nuevo hábito saludable a tu rutina diaria. Procura canalizar tus pensamientos a través de la actividad física o la escritura para despejar la mente. Sostener la constancia te traerá un excelente bienestar.",
+   "consejo": "Una pequeña acción transforma tus planes.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "cancer": {
+   "titular": "Alianzas clave y crecimiento personal",
+   "general": "La energía solar en tu casa siete pone en primer plano las alianzas, la pareja y los acuerdos importantes. La Luna nueva del 7 de enero te invita a iniciar etapas renovadas en tus relaciones interpersonales. El 15 de enero, el cuarto creciente en Aries impulsará tu carrera y te exigirá tomar decisiones valientes para destrabar tus metas. El ingreso del Sol a Acuario el 20 de enero centrará tu atención en temas de transformación y recursos compartidos. La Luna llena del 22 de enero en Leo aportará claridad respecto a tus valores y tu autoestima.",
+   "amor": "Con la llegada de Venus a tu sector del trabajo el 7 de enero, es muy factible que el afecto o el romance surjan en tu rutina cotidiana. Mantener la empatía te permitirá fortalecer los lazos existentes. Aprecia los pequeños detalles que construyen el cariño diario.",
+   "dinero": "Júpiter favorece tus finanzas, brindándote una etapa propicia para fortalecer tus ingresos. No obstante, Marte retrógrado desde el 10 de enero en tu casa de la comunicación pide medir bien las palabras al negociar. No apresures las firmas de contratos y revisa todo con detenimiento.",
+   "salud": "Experimentarás vitalidad y dinamismo a lo largo de las semanas, pero requiere mesura. Asegúrate de desconectar la mente de las preocupaciones diarias para asegurar un descanso reparador. Mantener hábitos ordenados será tu mejor aliado.",
+   "consejo": "Suelta lo que escapa a tu control.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "leo": {
+   "titular": "Claridad personal y brillo renovado",
+   "general": "El comienzo de año te encuentra enfocado en perfeccionar tus rutinas y tu ambiente laboral bajo la luz del Sol en tu casa seis. La Luna nueva del 7 de enero es el momento perfecto para comprometerte con hábitos diarios más saludables. Hacia el 15 de enero, el cuarto creciente en Aries activará tus ganas de expandir tus horizontes intelectuales o planificar proyectos lejanos. La fecha más emotiva llegará el 22 de enero con la Luna llena en tu propio signo, iluminando tu identidad y tus logros personales. El Sol entrando a Acuario el 20 de enero pondrá todo el foco en tus alianzas y relaciones de pareja.",
+   "amor": "La llegada de Venus a tu zona de romance el 7 de enero intensifica la pasión y la creatividad afectiva. Es un período estupendo para disfrutar del juego, la conquista o encender la llama en tu relación. Ábrete a expresar tus sentimientos de forma genuina.",
+   "dinero": "Marte retrocede en tu casa del dinero desde el 10 de enero, advirtiéndote contra gastos innecesarios o decisiones precipitadas. Conviene revisar tus presupuestos antes de asumir nuevos compromisos financieros. Mantén una gestión prudente para proteger tu estabilidad.",
+   "salud": "Tu vitalidad es constante gracias al paso de Júpiter por tu signo, pero es importante cuidar el descanso. Respeta los momentos de relajación para no sobrecargarte con la rutina diaria. Ajustar tus horarios de comida y sueño beneficiará tu organismo.",
+   "consejo": "Escucha activamente a quienes te rodean.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "virgo": {
+   "titular": "Creatividad pausa y equilibrio personal",
+   "general": "Durante las primeras semanas del mes, el Sol en tu casa cinco activa tu creatividad, tu entusiasmo y las ganas de disfrutar. La Luna nueva del 7 de enero en Capricornio es óptima para iniciar proyectos artísticos o dedicados a tu esparcimiento. El cuarto creciente del 15 de enero te pedirá resolver pendientes emocionales o financieros para seguir avanzando. El 20 de enero, con la entrada del Sol a Acuario, la atención regresará al orden de tu trabajo y tu salud cotidiana. Finalmente, la Luna llena del 22 de enero en tu casa doce te invitará a retirarte un momento a descansar y procesar vivencias.",
+   "amor": "Venus en tu zona familiar desde el 7 de enero fomenta la calidez y la búsqueda de paz en tus vínculos más íntimos. Preferirás momentos serenos en el hogar antes que situaciones conflictivas o inciertas. Cultivar la tranquilidad nutrirá profundamente tu vida afectiva.",
+   "dinero": "Marte entra en fase retrógrada en tu propio signo el 10 de enero, recomendando bajar la velocidad y evitar discusiones laborales. Es una etapa ideal para evaluar la dirección de tus proyectos personales en lugar de forzar resultados inmediatos. Canaliza tu dedicación de manera metodológica.",
+   "salud": "Aunque sientas impulso de encarar múltiples tareas, la prudencia es necesaria por el freno marcial en tu signo. Escucha las señales de cansancio de tu cuerpo y bríndate el descanso que requieres. Mantener el orden exterior te ayudará a calmar tu mente.",
+   "consejo": "Ordena tu espacio para aquietar tu mente.",
+   "modelo": "gemini-3.6-flash"
+  },
+  "libra": {
+   "titular": "Calma en casa y nuevos horizontes",
+   "general": "Enero comienza invitándote a replegarte en tu intimidad y nutrir los lazos con tu familia. La Luna nueva del 7 de enero en Capricornio abre una hermosa oportunidad para renovar tu hogar o sembrar proyectos familiares. A partir del 10, con Marte retrógrado en tu casa del descanso, conviene bajar el ritmo y evitar desgastes innecesarios. Hacia el 20 de enero, la entrada del Sol en Acuario despierta tu lado más lúdico y creativo. Finalmente, la Luna llena del 22 en Leo iluminará grandes definiciones en tu círculo social y proyectos a futuro.",
+   "amor": "Con Venus ingresando en tu sector de la comunicación el 7 de enero, las palabras se convierten en tu mayor encanto. A partir del 13, la llegada de Mercurio a tu casa del romance facilita conversaciones chispeantes y encuentros divertidos. Exprésate con soltura y autenticidad.",
+   "dinero": "El cuarto menguante del 29 de enero te ayuda a revisar tus recursos y ordenar gastos que venían pendientes. Con Marte retrógrado en tu zona de introspección, no es momento de acelerar negociaciones ni entrar en fricciones encubiertas. Avanza con discreción y cuida tu estrategia.",
+   "salud": "Tu cuerpo te pedirá pausas más frecuentes durante este mes, especialmente desde el 10 de enero. Prioriza tus horas de sueño y evita sobrecargarte con compromisos que no te corresponden. Mantener un ritmo sereno será tu mejor medicina.",
+   "consejo": "Ordena tu entorno y tu mente encontrará tranquilidad.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "escorpio": {
+   "titular": "Claridad profesional y renovación personal",
+   "general": "La primera mitad del mes activa con fuerza tus intercambios y conexiones cotidianas. Con la Luna nueva del 7 de enero en Capricornio, puedes iniciar un diálogo postergado o comenzar un curso que despierte tu curiosidad. Luego, la entrada del Sol en Acuario el 20 de enero traslada tu energía hacia la intimidad de tu hogar y tus raíces. El punto culminante llega el 22 de enero con la Luna llena en Leo, que ilumina tu vocación y te ofrece claridad sobre tus metas profesionales. Para cerrar el mes, el cuarto menguante en tu signo el día 29 te invita a soltar viejas versiones de ti mismo.",
+   "amor": "A partir del 7 de enero, Venus en tu casa de los recursos te anima a valorar los gestos concretos y la estabilidad afectiva. Demostrar tu cariño a través de detalles prácticos fortalecerá la complicidad con esa persona especial. Hacia fin de mes, el ingreso de Mercurio en Piscis el día 31 avivará el romance con ternura.",
+   "dinero": "Júpiter en lo más alto de tu cielo continúa respaldando tus ambiciones profesionales, pero Marte retrógrado desde el 10 de enero te pide cautela en planes colectivos. Revisa con detalle las funciones de cada persona en tus proyectos en equipo antes de comprometer fondos. El orden paso a paso te garantizará solidez.",
+   "salud": "El cuarto creciente del 15 de enero en tu zona de rutinas te impulsa a ordenar tus hábitos de cuidado diario. Incorpora actividad física regular para canalizar el estrés de tus proyectos. Escucha los mensajes de tu cuerpo sin esperar al agotamiento.",
+   "consejo": "Confía en tu proceso y suelta el control.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "sagitario": {
+   "titular": "Brillo propio y pasos firmes",
+   "general": "Enero pone en foco tu valoración personal y la gestión de lo que verdaderamente te importa. La Luna nueva del 7 de enero te brinda una base perfecta para sembrar metas financieras realistas y organizadas. Además, ese mismo día recibes a Venus en tu signo, lo que renueva tu brillo personal y tu encanto natural. Cuando el Sol ingrese a Acuario el 20 de enero, se agilizarán tus ideas y las ganas de moverte o conectar con gente afín. Finalmente, la Luna llena del 22 de enero en Leo aportará un cierre inspirador vinculado a viajes, estudios o filosofías de vida.",
+   "amor": "Con Venus transitando tu propio signo desde el 7 de enero, tu magnetismo se vuelve irresistible y atrae miradas donde vayas. Aprovecha este período para mimarte, mejorar tu presencia y disfrutar de los encuentros sin ataduras. El cuarto creciente del 15 de enero en tu casa del romance encenderá la pasión y la complicidad.",
+   "dinero": "En el terreno profesional, Marte se vuelve retrógrado en tu casa de metas el 10 de enero, aconsejándote revisar tus estrategias laborales con prudencia. No apresures ascensos ni fuerces negociaciones delicadas durante estas semanas. Evalúa con calma cada paso antes de tomar decisiones de peso.",
+   "salud": "El dinamismo del mes exigirá que equilibres el entusiasmo con descansos reparadores. Hacia el 29 de enero, el cuarto menguante en tu casa de introspección te pedirá desconectar de pantallas y regalarte momentos de soledad. Caminar al aire libre te ayudará a despejar tensiones.",
+   "consejo": "Valora tu tiempo tanto como tus talentos.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "capricornio": {
+   "titular": "Nuevo comienzo y decisiones maduras",
+   "general": "Estás en pleno festejo de tu temporada y es el momento ideal para fijar metas que reflejen quién eres hoy. El 7 de enero, la Luna nueva en tu signo te regala un reinicio personal poderoso para arrancar el año con firmeza. Más adelante, el Sol ingresa a Acuario el 20 de enero, enfocando tu atención en la consolidación de tus recursos materiales. Dos días después, el 22 de enero, la Luna llena en Leo destrabará asuntos emocionales profundos o acuerdos compartidos. Concluirás enero con el cuarto menguante del 29 en Escorpio, excelente para filtrar amistades y proyectos grupales que ya cumplieron su ciclo.",
+   "amor": "El paso de Venus por tu casa doce a partir del 7 de enero te invita a sanar heridas del pasado y buscar tranquilidad emocional. Si estás conociendo a alguien o en pareja, preferirás la intimidad reservada lejos del ruido social. Regálate ternura y comprensión antes de exigir definiciones.",
+   "dinero": "La entrada de Mercurio en Acuario el 13 de enero y del Sol el día 20 activa tu visión comercial y la planificación de tus cuentas. Por otra parte, Marte retrógrado desde el 10 de enero te pide prudencia en trámites lejanos, contratos o planes académicos. Revisa la letra chica de cualquier documento antes de firmar.",
+   "salud": "Tu vitalidad se renueva durante este ciclo de cumpleaños, aunque tu cuerpo agradecerá que no te sobrecargues de responsabilidades. Establece horarios fijos para descansar y alimentarte adecuadamente. Una mente despejada será tu mejor aliada para tomar decisiones acertadas.",
+   "consejo": "Descansa bien para ver las cosas con claridad.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "acuario": {
+   "titular": "Renacimiento personal y acuerdos claros",
+   "general": "Las primeras semanas del mes te invitan a un balance interior necesario mientras el Sol recorre tu zona de introspección. La Luna nueva del 7 de enero en Capricornio te permite cerrar capítulos con gratitud y serenidad. Todo cambia hacia el 20 de enero, cuando el Sol entra en tu signo y da inicio a tu temporada con vitalidad renovada. A esto se suma la impactante Luna llena del 22 de enero en Leo, tu casa de los vínculos, que traerá revelaciones determinantes sobre tu pareja o socios. Terminas el mes con el cuarto menguante del 29 en Escorpio, propicio para ordenar tus prioridades en el ámbito laboral.",
+   "amor": "Con Venus llegando a tu sector de amigos el 7 de enero, los espacios compartidos pueden despertar una complicidad inesperada con alguien cercano. Además, Júpiter bendice tu área de pareja, ampliando las posibilidades de entendimiento y crecimiento mutuo. La Luna llena del 22 de enero marcará un punto de definición sincero en tus relaciones.",
+   "dinero": "Marte se pone retrógrado el 10 de enero en tu casa de finanzas compartidas, sugiriendo cautela con préstamos, deudas o trámites bancarios. Es un excelente período para reestructurar compromisos y no para asumir riesgos innecesarios. Con Mercurio ingresando a tu signo el 13 de enero, tu agudeza mental te ayudará a negociar con inteligencia.",
+   "salud": "Dedica la primera quincena a recargar energías mediante el descanso consciente y la meditación. A partir de tu cumpleaños solar sentirás un impulso renovador para iniciar actividades físicas más activas. Mantén la regularidad en tus hábitos diarios para cuidar tu vitalidad.",
+   "consejo": "Honra tu ritmo sin compararte con nadie.",
+   "modelo": "gemini-3.7-flash"
+  },
+  "piscis": {
+   "titular": "Trabajo en equipo y equilibrio cotidiano",
+   "general": "Enero comienza con una fuerte presencia en tu comunidad y entre tus amistades gracias al Sol en Capricornio. La Luna nueva del 7 de enero te invita a sembrar proyectos colaborativos con personas que comparten tus mismos ideales. Más tarde, el 20 de enero, el Sol se traslada a Acuario, llamándote al retiro reflexivo para cuidar tu mundo interno. La Luna llena del 22 de enero en Leo pondrá bajo la lupa tus rutinas y tu bienestar cotidiano, mostrando qué ajustes son indispensables. Finalmente, el 31 de enero Mercurio ingresa a tu signo, devolviéndote la elocuencia y una renovada claridad mental.",
+   "amor": "Venus ingresa a tu casa profesional el 7 de enero, lo que puede conectar tu vida afectiva con personas admirables de tu entorno laboral. Por otro lado, Marte retrógrado en tu sector de la pareja a partir del 10 de enero aconseja paciencia y diplomacia ante desacuerdos. Evita reaccionar por impulso y busca escuchar con empatía antes de responder.",
+   "dinero": "El cuarto creciente del 15 de enero en Aries te anima a movilizar temas económicos y buscar alternativas prácticas para tus ingresos. Asimismo, Júpiter respalda tus rutinas laborales, generando mejoras en tu día a día en el trabajo. Revisa contratos y convenios con socios sin apuro para evitar malentendidos.",
+   "salud": "La Luna llena del 22 de enero en tu casa de la salud te mostrará con claridad si estás sobrecargando tu cuerpo. Aprovecha para adoptar hábitos alimenticios más equilibrados y respetar tus pausas durante el trabajo. Un paseo diario al aire libre te ayudará a despejar tensiones.",
+   "consejo": "Camina unos minutos al aire libre sin distracciones.",
+   "modelo": "gemini-3.7-flash"
+  }
+ }
+}
